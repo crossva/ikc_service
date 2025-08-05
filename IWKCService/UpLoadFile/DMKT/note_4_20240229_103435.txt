@@ -1,0 +1,3484 @@
+
+envony:
+HeroP1:
+	vac2507@gmail.com google play
+	vac2507 tk game
+HeroP2:
+	vac250701@gmail.com google play
+	Hvac2507 tk game
+
+vhquan.hcm@gmail.com
+pass: chung (email, face) tencty @3com
+AK8Vu4sR3f
+1. luu lai thong tin router: \\10.130.9.9\d$\DATA-NGOCCMH\Working\Mang WAN
+2.  duong dan tai vs: http://sinhvienit.net/forum/sql-server-2008-r2-enterprise-x86-x64-ia64-dvd-english-fshare-1-link-duy-nhat.213089.html
+3. \\10.130.40.40\c$\A. Ben\TL HOC TAP NGHIEP VU\_DE AN LUONG THI DIEM\DE AN LUONG_BEN SOAN\DANH GIA KPIs T3.16
+4. http://localhost:8008/web/database/selector
+5. duong dan tro ve setting: http://localhost:8008/web#view_type=kanban&model=ir.module.module&action=37
+6. http://www.pdfonline.com/convert-pdf/
+7. A4 kich thuoc 1050 x 1485 pixel
+8. Chương trình PC Hunter dùng để gở phần mềm
+9 unistall sql: setup.exe /ACTION=uninstall /INSTANCENAME=MSSQLSERVER2K8
+10;
+	xu li user:
+	http://10.130.2.16/web2014/USER_duyet.aspx 
+	http://10.130.2.16/web2014/USER_nhap.aspx
+
+iware
+https://vinvoice.viettel.vn/
+Tên đăng nhập: 0317555297
+Mật khẩu: 123456aA@
+
+
+duong dan neu bi loi thi lay duong dan nay der vao menu
+http://localhost:8008/web#id=284&view_type=form&model=ir.module.module&menu_id=53&action=37
+
+ttxetnghiemtp
+xetnghiem75
+
+=IF(LEFT(C4,1)="0",RIGHT(C4,LEN(C4)-1),C4)
+
+	
+ict: {'tt_tc_vnd': 3.0, 'ut_dc_eur': 0.0, 'ct_tc_vnd': 0.0, 'ct_cn_usd': 0.0, 'ut_dc_usd': 0.0, 'ct_cn_vnd': 0.0, 
+ 'ut_cn_vnd': 0.0, 'tt_dc_eur': 0.9, 'tt_tc_usd': 1.2, 'tt_cn_usd': 1.2, 'ut_tc_eur': 0.0, 'ftp_period_id': 27, 
+ 'ftp_sales_detail_id': 252, 'tt_dc_usd': 1.2, 'ut_dc_vnd': 0.0, 'ct_dc_vnd': 0.0, 'tt_cn_eur': 0.9, 'ut_tc_usd': 0.0, 
+ 'tt_tc_eur': 0.9, 'ut_tc_vnd': 0.0, 'ct_tc_eur': 0.0, 'ut_cn_usd': 0.0, 'ct_tc_usd': 0.0, 'ut_cn_eur': 0.0, 'ct_dc_eur': 0.0, 
+ 'ct_dc_usd': 0.0, 'ct_cn_eur': 0.0, 'tt_dc_vnd': 3.0, 'data_date': '2016-04-12', 'tt_cn_vnd': 3.0}
+ 
+  {'tt_cn_eur': u'0.90', 'code': 38, 'tt_dc_eur_c': '1', 'ut_dc_usd_c': '1', 'ut_tc_vnd_c': '1', 'ct_dc_eur_c': '1', 
+ 'tt_tc_eur_c': '1', 'ut_tc_usd_c': '1', 'ct_cn_usd_c': '1', 'tt_dc_eur': u'0.90', 'stt': 11, 'tt_cn_eur_c': '0', 
+ 'ut_cn_usd_c': '1', 'ct_cn_vnd_c': '1', 'tt_cn_vnd_c': 1, 'tt_tc_usd': u'1.20', 'name': u'-       Qua \u0111\xeam 
+ (O/N)', 'tt_cn_usd': u'1.20', 'ftp_period_id': 1, 'tt_dc_vnd_c': '1', 'tt_tc_usd_c': '1', 'type': Decimal('2'), 
+ 'tt_tc_vnd': u'5.50', 'ct_dc_usd_c': '1', 'tt_tc_eur': u'0.90', 'ut_tc_eur_c': '1', 'ct_tc_vnd_c': '1', 'ct_tc_usd_c': '1', 
+ 'tt_tc_vnd_c': '1', 'ct_dc_vnd_c': '1', 'ut_dc_vnd_c': '1', 'ut_cn_vnd_c': '1', 'ct_tc_eur_c': '1', 'tt_dc_usd_c': '1', 
+ 'tt_dc_usd': u'1.20', 'ct_cn_eur_c': '1', 'tt_dc_vnd': u'5.50', 'tt_cn_usd_c': '0', 'ut_cn_eur_c': '1', 'data_date': '2016-
+ 04-12', 'tt_cn_vnd': u'5.50', 'ut_dc_eur_c': '1', 'ftp_sales_header_id': 64}
+ 
+ TITLE: SQL Server Setup failure.
+------------------------------
+
+SQL Server Setup has encountered the following error:
+
+Invoke or BeginInvoke cannot be called on a control until the window handle has been created..
+
+------------------------------
+BUTTONS:
+
+OK
+------------------------------
+''
+
+could not get content for in bundle 'web.assets_bankend'
+
+X:\KHACH HANG 2\NGUYEN\95776_so_du_31032016
+
+31010000097515
+
+
+select a.* ;
+from \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\200516ddmast_date.310.dbf , ;
+where 'CA'$ LEFT(ALLTRIM(a.sccode),2) AND a.DDCTYP = 'VND' ; 
+AND a.cifno in ( select cifno from \\10.130.2.10\dulieutho$\DuLieuTho\data\common\td160520.dbf ;
+				)
+
+where 
+
+ {'chi_so_id': (11, 'i'), 'cach_do': (u'S\u1ed1 l\u1ea7n kh\xe1ch h\xe0ng ph\xe0n n\xe0n li\xean quan 
+ \u0111\u1ebfn c\xf4ng t\xe1c t\u01b0 v\u1ea5n, gi\u1ea3i quy\u1ebft h\u1ed3 s\u01a1 vay ho\u1eb7c v\u1ec1 
+ phong c\xe1ch, th\xe1i \u0111\u1ed9 giao d\u1ecbch v\u1edbi kh\xe1ch h\xe0ng', 's'), 'employee_id': (1, 'i'), 
+ 'kpi_employee_id': (11, 'i'), 'period_name': (u'04/2016', 's'), 'kpi_tan_suat_do': (u'Th\xe1ng', 's'), 'ti_trong': (0.05, 
+ 'f'), 'kpi_danh_gia': (0.0, 'f'), 'stt': (11, 'i'), 'kpi_thuc_hien': (0.0, 'f'), 'kpi_tan_suat_danhgia': (u'Th\xe1ng', 's'), 
+ 'period_id': (1, 'i'), 'ghi_chu': (False, 's'), 'employee': (u'Tu\u1ea5n', 's'), 'chi_so_name': (u'S\u01b0\u0323 h\xe0i 
+ lo\u0300ng cu\u0309a kh\xe1ch h\xe0ng (n\xf4\u0323i b\xf4\u0323 v\xe0 b\xean ngo\u0300ai)', 's'), 
+ 'kpi_tieu_chuan': (0.0, 'f')}
+ 
+ 
+ --- Phan import chuong bc02:
+ 1. chuyen đổi cột thành đúng với cột trong hệ thống
+ 2. copy lại ngày với định dạng từ excel là yyyy-mm-dd
+ 
+ 
+ 31/05/2016 12:00:00 SA
+ 
+						<field name="tmcode_id" string="MãKHạn"/>
+						<field name="qmdn_id" string="QMôDNQMôDN"/>
+						<field name="pln_id" string="PLN"/>
+						<field name="odu_id" string="TTNợ"/>
+						<field name="ngaymo" string="NMở"/>
+						<field name="ngayapftp" string="N_FTP"/>
+						<field name="ndcls_tt" string="ĐHLSTT"/>
+						<field name="ndcls_dn" string="ĐHLSTT"/>
+						<field name="n_denhan" string="NĐếnH"/>
+						<field name="n_daohancu" string="NĐHCũ"/>
+						<field name="ngayxxls" string="N XXLS"/>
+						<field name="dkcc_id" string="ĐK02"/>
+						<field name="kydinhgia" string="KĐGLại"/>
+						<field name="madinhgia" string="MãĐG"/>
+						<field name="i_date_before" invisible="1"/>
+						
+						
+56','5','65','65','65','6
+
+=if LEN(L2)=5, RIGHT(L2,2) & "-" & mid(L2,2,2) & "-" & LEFT(L2,1),
+
+
+"4915055"
+"4915055"
+"4915055"
+"8647079"
+"4915055"
+"8647079"
+"4915055"
+
+=IF(LEFT(E3,1)="0",RIGHT(E3,LEN(E3)-1),E3)
+
+
+select a.stt, a.hoten, a.cmnd, a.cifno, b.acctno ; 
+from D:\cauva\ProcessUser\2016-07-15\khachhang.dbf a, ;
+\\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\130716ddmast_date.310.dbf ;
+where a.cifno = b.cifno
+
+Đổi mã SP theo yêu cầu KH
+Mã SP hiện tại CA801TT
+Mã SP chuyễn đổi: CA201TT
+
+Đổi mã SP thành CA201TT
+Đổi mã SP theo yêu cầu KH
+Mã SP hiện tại CA801TT
+
+SELECT ngaykl as datadate, acname, usertd, tenp, acctno, type, cbal, accint, penint, bilint, bilprn, nipdt6, npdt6, FROM \\10.130.2.10\dulieutho$\DuLieuTho\data\COMMON\TD160531.dbf
+
+SELECT a.ngayhl as datadate , a.acname, a.usertd, a.tenp, a.cifno, a.acctno, a.type, a.cbal, a.accint, a.penint, ;
+a.bilint, a.bilprn, a.nipdt6, a.npdt6, ;
+b.acctno as acctno_tg, b.ddctyp, b.cbal, b.oddlim ;
+FROM \\10.130.2.10\dulieutho$\DuLieuTho\data\COMMON\TD160531.dbf a ;
+	left join \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\310516ddmast_date.310.dbf b on a.cifno = b.cifno ;
+where b.ddgrup not in (122, 133)
+
+select a.stt, a.ten, a.cif, a.cmnd, b.acctno
+from
+	D:\cauva\ProcessUser\2016-07-25\khachhang.dbf a left join ;
+	\\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\200716ddmast_date.310.dbf b on a.cif = b.cifno;
+
+	31010370020746
+
+  id serial NOT NULL,
+  create_uid integer, -- Created by
+  code character varying(10), -- Ma
+  create_date timestamp without time zone, -- Created on
+  write_uid integer, -- Last Updated by
+  note character varying(250), -- Ghu chú
+  write_date timestamp without time zone, -- Last Updated on
+  cfmuid character varying(40), -- cfmuid-TT
+  cfsex character varying(40), -- cfsex-GTinh
+  cfidi7 character varying(10), -- cfidi7-NCap
+  cfbird character varying(40), -- cfbird-Ngay sinh 6 so
+  cfbust character varying(10), -- cfbust
+  cfaddr character varying(250), -- D?a ch? - Cfmast
+  cfsic3 character varying(1), -- cfsic3-TT
+  mobil character varying(40), -- mobil-TT
+  cfsic5 character varying(40), -- cfsic5-TT
+  lmdate character varying(40), -- lmdate-TT
+  cfindi character varying(1), -- cfindi
+  cfclas character varying(1), -- cfclas-Lo?i KH
+  cflgid character varying(40), -- cflgid-TT
+  branch character varying(3), -- Chi nhánh
+  datadate character varying(50), -- Ngày update
+  cfna7 character varying(40), -- cfna7-TT
+  cforg6 character varying(10), -- cforg6
+  fax character varying(40), -- fax-TT
+  cfbir6 character varying(40), -- cfbir6-TT
+  cfcitz character varying(3), -- cfcitz-QTich
+  cfna1 character varying(80), -- cfna1-Tên
+  cfna2 character varying(80), -- cfna2-D?a ch?
+  cfidi6 character varying(10), -- cfidi6-NCâp
+  coname character varying(40), -- coname-Tên ch? s? h?u CTy
+  cfssno character varying(40), -- cfssno-CMND
+  dienthoai character varying(40), -- dienthoai-TT
+  name_moved1 integer, -- cfcifn - cifno
+  cfcifn integer, -- S? cif
+  cfirmk character varying(50), -- cfirmk-Noi c?p
+  cfsscd character varying(3), -- cfsscd
+  taxcod character varying(40), -- taxcod-MST
+  cfbirdt character varying(40), -- cfbirdt-Ngay sinh
+  cfsic8 character varying(1), -- cfsic8-DN QD BIDV
+  cfsic2 character varying(1), -- cfsic2-DN L?n
+  cfsic7 character varying(1), -- cfsic7-DN Siêu Nh?
+  email character varying(30), -- cfeadd-email
+  cfuic1 character varying(1), -- cfuic1-Phân lo?i KH FATCA
+  cfuic2 character varying(1), -- cfuic2-TT tuân th? FATCA
+  update_type integer, -- Lo?i update
+  name character varying(250), -- cfcifn - cifno
+	
+ [[u'name', u'ilike', u'thong bao']]
+ 
+D:\NTHHOA\NTHHOA1\XNTT BO CT\ngoaihoi
+
+31010001934271,31010001934280, 31010001934299,31010001934305,31010001934314,31010001934323,31010001934332, 31010001934369,31010001934378,31010001934387,31010001934396,31010001934402,31010001934411,31010001934420
+
+
+NH2KMO0205 TH2KMO0205 DH2KMO0205 NH2KMO0206 TH2KMO0206 DH2KMO0206 NH2KMO0218 TH2KMO0218 DH2KMO0218 NH2KMO0219 TH2KMO0219 DH2KMO0219 NH2KMO0220 TH2KMO0220 DH2KMO0220 NH2KMO0233 TH2KMO0233 DH2KMO0233
+
+select 
+
+31010000103245
+
+SELECT DISTINCT TENP, ACNAME, CIFNO, ACCTNO, orgdt6, afaply FROM D:\cauva\Project\FILEGOP\td2013.dbf WHERE ALLTRIM(type)$ 'NH2KMO0205 TH2KMO0205 DH2KMO0205 NH2KMO0206 TH2KMO0206 DH2KMO0206 NH2KMO0218 TH2KMO0218 DH2KMO0218 NH2KMO0219 TH2KMO0219 DH2KMO0219 NH2KMO0220 TH2KMO0220 DH2KMO0220 NH2KMO0233 TH2KMO0233 DH2KMO0233' ;
+UNION ALL ;
+SELECT DISTINCT TENP, ACNAME, CIFNO, ACCTNO, orgdt6, afaply FROM D:\cauva\Project\FILEGOP\td2014.dbf WHERE ALLTRIM(type)$ 'NH2KMO0205 TH2KMO0205 DH2KMO0205 NH2KMO0206 TH2KMO0206 DH2KMO0206 NH2KMO0218 TH2KMO0218 DH2KMO0218 NH2KMO0219 TH2KMO0219 DH2KMO0219 NH2KMO0220 TH2KMO0220 DH2KMO0220 NH2KMO0233 TH2KMO0233 DH2KMO0233' ;
+UNION ALL ;
+SELECT DISTINCT TENP, ACNAME, CIFNO, ACCTNO, orgdt6, afaply FROM D:\cauva\Project\FILEGOP\td2015.dbf WHERE ALLTRIM(type)$ 'NH2KMO0205 TH2KMO0205 DH2KMO0205 NH2KMO0206 TH2KMO0206 DH2KMO0206 NH2KMO0218 TH2KMO0218 DH2KMO0218 NH2KMO0219 TH2KMO0219 DH2KMO0219 NH2KMO0220 TH2KMO0220 DH2KMO0220 NH2KMO0233 TH2KMO0233 DH2KMO0233'
+
+select distinct TENP, ACNAME, CIFNO, ACCTNO, orgdt6, afaply ;
+from ( ;
+SELECT TENP, ACNAME, CIFNO, ACCTNO, orgdt6, afaply ;
+from D:\cauva\ProcessUser\2016-08-09\2013_2015_30000ty.DBF ;
+union all ;
+SELECT TENP, ACNAME, CIFNO, ACCTNO, orgdt6, afaply ;
+from D:\cauva\ProcessUser\2016-08-09\2013_2015_30000ty.DBF )
+
+A CAU OI, CAI GIUP E VAO 2 MAY IN: 
+\\10.130.3.40
+\\10.130.3.24
+LA IN FILE THONG THUONG
+CON IN BDS VA CHUNG TU GIAO DICH QUA MAY OLIVERTI MA E KO BIET DIA CHI.
+
+	'user_name':fields.char('UserName', size=250,),  # [UserName]
+		'password':fields.char('Password', size=250,),  # [Password]
+		'user_type':fields.char('UserType', size=1,),  # [UserType]
+		'deptid5':fields.char('DeptID', size=5,),  # [DeptID]
+		'tnt_home':fields.char('TntHome', size=1,),  # [TntHome]
+		'kmbh':fields.char('kmbh', size=1,),  # [kmbh]
+		'qttk':fields.char('qttk', size=1,),  # [qttk]
+		'tradeco':fields.char('tradeco', size=1,),  # [tradeco]
+		'dulieutho':fields.char('dulieutho', size=1,),  # [dulieutho]
+		'qltbth':fields.char('qltbth', size=1,),  # [qltbth]
+		'vanban':fields.char('vanban', size=1,),  # [vanban]
+		'sodidong':fields.char('sodidong', size=13,),  # [sodidong]
+		'baomat':fields.char('baomat', size=1,),  # [baomat]
+		'chungkhoa_user_type':fields.char('chungkhoa_user_type', size=1,),  # [chungkhoa_user_type]
+		'phong':fields.char('phong', size=5,),  # [msph]
+		'msph':fields.char('msph', size=5,),  # [msph]
+		'ntn_sinh':fields.date('ntn_sinh',),  # [ntn_sinh]
+		'socmt':fields.char('socmt', size=10,),  # [socmt]
+		'hl':fields.char('hl', size=10,),  # [hl]
+		'deptcode3':fields.char('deptcode3', size=10,),  # [deptcode]
+		'password_qluser':fields.char('password', size=10,),  # [password]
+		'capdo':fields.char('capdo', size=10,),  # [capdo]
+		
+		
+		CONG TY CP DU LICH VA TIEP THI GIAO THONG VAN TAI VIET NAM - VIETRAVEL
+		Tài khoản chuyên dùng vốn đầu tư trực tiếp Việt Nam ra nước ngoài
+
+		
+select a.cif, b.cfname, b.cfbirddt, b.cfssno, b.cfidi6, b.cfna7, b.cfaddr, b.dienthoai, b.mobil, b.email; 
+from D:\cauva\ProcessUser\2016-07-15\khachhang.dbf a left join ;
+\\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\130716ddmast_date.310.dbf b on a.cifno = b.cfcifn
+where 
+select a.cif, b.cfname
+from D:\cauva\ProcessUser\2016-07-15\khachhang02.dbf a left join ;
+\\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\180916cif_all_date.310.dbf b on a.cif = b.cfcifn ;
+where empty(a.cfname)
+
+select a.cif, a.ten, a.ngaysinh, a.cmnd, a.ngaycap, a.noicap, a.diachi, a.dienthoai, a.mobil, a.email, b.acctno, b.acname ;
+from D:\cauva\ProcessUser\2016-09-19\khachhang04.dbf a left join ;
+\\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\180916cif_all_date.310.dbf b on a.cif = b.cifno
+where empty(a.cfname)
+
+word cannot bring up the properties dialog because the printer returned error
+
+
+select a.officer, a.cifno, b.acctno, a.type, a.rm_am ;
+from D:\cauva\ProcessUser\2016-09-29\KHACHHANG a left join \\10.130.2.14\dbfsql$\hdv02_1_270916 b on a.cifno = b.cifno
+
+
+nhanttk2016@gmail.com
+abc123**
+
+anhntn25@bidv.com.
+
+SELECT * FROM ;
+from D:\shared_data\dddhist2016.DBF ;
+WHERE TRACCT IN (SELECT SOSO FROM \\10.130.2.14\dbfsql$\hdv02_1_061016 WHERE phong = 'TK2');
+and year(datadate) = 2016 and month(datadate) = 9
+SELECT SOSO FROM \\10.130.2.14\dbfsql$\hdv02_1_210916 WHERE phong = 'TK2'
+
+KINH GUI CAC PHONG
+
+HOM NAY VAO 10/10/2016 LUC 18H15 TRUNG TAM CONG NGHE 
+THONG TIN THUC HIEN CHUYEN DOI DUONG TRUYEN MANG 
+VA DONG LUON BDS,
+NEN KINH DE NGHI CAC PHONG THUC HIEN KET THUC GIAO DICH
+TRONG NGAY TRUOC 18H15 DE DUOC DAM BAO DU LIEU. 
+
+TT,
+select acname, cifno, actype, sum(cbal) as cbal ;
+from ( ;
+SELECT acname, cifno, actype, cbal ;
+FROM D:\cauva\ProcessUser\2016-10-11\101016cdmast_date.310.dbf ;
+union all ;
+SELECT acname, cifno, actype, cbal ;
+FROM D:\cauva\ProcessUser\2016-10-11\101016ddmast_date.310.dbf ;
+WHERE cbal > 0 );
+GROUP BY acname, cifno, actype
+
+SELECT * ;
+from \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\111016CFMAST.310.dbf ;
+WHERE (LEN(ALLTRIM(STR(CFORG6,10))) = 5 AND SUBSTR(ALLTRIM(STR(CFORG6,10)),4,2) = '16' AND VAL(SUBSTR(ALLTRIM(STR(CFORG6,10)),2,2)) >= 9) OR ;
+(LEN(ALLTRIM(STR(CFORG6,10))) = 6 AND SUBSTR(ALLTRIM(STR(CFORG6,10)),5,2) = '16' AND VAL(SUBSTR(ALLTRIM(STR(CFORG6,10)),3,2)) >= 9);
+cfcifn IN (SELECT cif FROM \\10.130.2.14\dbfsql$\hdv02_1_061016 WHERE phong = 'TD4' or phong = 'DV4');
+
+select a.*, b.acctno ;
+from D:\cauva\ProcessUser\PThe\20161018_khachhang.dbf a left join ;
+\\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\171016ddmast_date.310.dbf b on a.cif = b.cifno
+
+
+31010000000416
+
+ease us: dung de clean chuong trinh
+
+
+=IF(LEN(E3)=5,LEFT(E3,1)& "-" & MID(E3,2,2) & "-" & RIGHT(E3,2),LEFT(E3,2)& "-" & MID(E3,3,2) & "-" & RIGHT(E3,2))
+=IF(LEN(F2)=5,LEFT(F2,1)& "-" & MID(F2,2,2) & "-" & RIGHT(F2,2),LEFT(F2,2)& "-" & MID(F2,3,2) & "-" & RIGHT(F2,2))
+=IF(AND(YEAR(H172)=2012, MONTH(H172)<=10),LEFT(E172,5),"")
+=IF(YEAR(H172)=2012,LEFT(E172,5),"")
+=YEAR(H1581) & "-" & MONTH(H1581) & "-" & DAY(H1581) & E1581
+
+CONG TY CP DU LICH VA TIEP THI GTVT VIET NAM - VIETRAVEL
+
+=IF(LEN(L2)=5,LEFT(L2,1)& "-" & MID(L2,2,2) & "-" & RIGHT(L2,2),LEFT(L2,2)& "-" & MID(L2,3,2) & "-" & RIGHT(L2,2))
+=IF(LEN(K2)=5,LEFT(K2,1)& "-" & MID(K2,2,2) & "-" & RIGHT(K2,2),LEFT(K2,2)& "-" & MID(K2,3,2) & "-" & RIGHT(K2,2))
+
++	Chương trình quản lý thông tin tín dụng bán lẻ  khoa học hơn, theo dõi, đánh giá chi tiết được mục tiêu chất lượng của các giai đoạn trong quá trình giải ngân và trình các cấp có thẩm quyền tủy theo tính chất từng khoản vay. 
++	Số liệu cung cấp chính xác, kịp thời và toàn diện hơn.
+-	Giá trị kinh tế:
++	Giảm thiểu được thời gian và nhân sự đầu tư cho việc nhập dữ liệu thủ công trên file Excel và báo cáo, thống kê, theo dõi. . 
++   Tạo lợi thế cạnh tranh: chương trình hỗ trợ cán bộ QLKH nâng cao chất lượng dịch vụ tư vấn khách hàng tìm dự án phù hợp với khả năng tài chính; giúp các đối tác cảm thấy yên tâm với tốc độ giải ngân mà BIDV đã cam kết.  
+Đối với chi nhánh:
+
+-	Chương trình quản lý toàn bộ quá trình từ lúc tiếp thị khách hàng đến lúc thanh lý hợp đồng tín dụng, bám sát mục tiêu chất lượng từ lúc liên hệ khách hàng để thu thập hồ sơ đến khi quyết định thông báo đồng ý/từ chối cho vay.
+-	Chương trình sẽ thể hiện rõ số lượng hồ sơ khách hàng được phân chia đều cho các phòng cùng nhìn thấy từ đó tạo được tính công bằng minh bạch, tăng cường sự liên kết phối hợp trong công việc giữa các phòng.  
+-	Chương trình quản lý thông tin khách hàng, bao gồm các thông tin về hồ sơ cá nhân, thông tin về hồ sơ khoản vay. Tự động chiết xuất các báo cáo thống kê về dư nợ (cơ cấu tín dụng, tỷ lệ nhóm nợ....), về tài sản đảm bảo (giá trị TSĐB, ngày tái định giá, mua bảo hiểm TSĐB, tái tục mua bảo hiểm).
+2.2 Đối với các Chủ đầu tư/ Đối tác ký hợp đồng hợp tác:
+-	Chương trình dùng để quản lý danh sách các dự án bất động sản/chủ đầu tư và thông tin khách hàng vay. Trên cơ sở đó, chi nhánh sẽ đúc kết và đánh giá được hiệu quả trong việc hợp tác với các chủ đầu tư/chương trình hợp tác.
+-	Chương trình sẽ thống kê, xuất báo cáo cho các đối tác và bản thân Chi nhánh cũng có thể rà soát đối chiếu lại khối lượng hồ sơ cam kết từ các đối tác. Từ đó tạo được sự tương tác hai chiều và phản hồi thông tin liên tục giúp kiểm soát lẫn nhau. 
+
+
+5.	Khả năng áp dụng:
+Tại tất cả các chi nhánh, các phòng có liên quan đến công tác tín dụng.
+6.	Đề xuất nhân rộng:
+Chương trình giai đoạn đầu thí điểm hỗ trợ Chi nhánh quản lý các thông tin về dự án, chủ đầu tư, khách hàng rất hiệu quả nên có thể đề xuất áp dụng mở rộng cho khối KHDN và các phòng thuộc khối tác nghiệp có liên quan đến công tác tín dụng như phòng Quản lý rủi ro và phòng Quản trị tín dụng. 
+7.	Nội dung chương trình: 
+       Phần 1.   Cập nhật thông tin khách hàng: Sau khi tiếp nhận nhu cầu của khách hàng, cán bộ QLKH cập nhật các thông tin của khách hàng vay vốn vào hệ thống. Các thông tin khách hàng bao gồm:
+-	 Thông tin cá nhân: CMND, Hộ khẩu/ KT3, Hợp đồng lao động/Quyết định bổ nhiệm, sao kê tài khoản lương/bảng lương 03 tháng gần nhất của khách hàng, vợ/chồng/người đồng trả nợ (nếu có).
+-	Thông tin về khoản vay : loại sản phẩm, hạn mức, thời gian, lãi suất của khoản vay.
+-	Thông tin về tài sản đảm bảo (nếu có): tên TSĐB, dự án, giá trị TSĐB (theo giá trị định giá của CB QLKH), TSĐB thuộc sở hữu của khách hàng/ bên thứ ba.
+-	Thời gian tiếp nhận hồ sơ theo định dạng dd/mm/yyyy, trong đó có các tick chọn: ngày tiếp nhận hồ sơ đầu tiên, cập nhật tiến độ hồ sơ bổ sung và ngày tiếp nhận đầy đủ hồ sơ.
+-	Thông tin cán bộ QLKH tiếp nhận hồ sơ: họ tên cán bộ, mã nhân viên.
+Phần 2.  Xử lý hồ sơ: Sau khi cập nhật thông tin khách hàng trên chương trình, cán bộ QLKH tiếp nhận và xử lý hồ sơ khách hàng. Trong thời gian 03 ngày, kể từ ngày nhận đủ hồ sơ khách hàng, cán bộ QLKH phải có thông báo đồng ý cho vay hoặc không đồng ý. Các trường hợp không đồng ý cho vay phải ghi rõ các nguyên nhân cụ thể: thu nhập không đủ, không đúng đối tượng, khách hàng không có nhu cầu, …. Các hồ sơ đủ điều kiện cho vay cán bộ QLKH tiến hành nhập ngày ký HĐTD, HĐTC, ngày công chứng vào hệ thống. Cán bộ hỗ trợ tín dụng sau khi nhận đầy đủ hồ sơ từ cán bộ QLKH sẽ nhập thông tin: tên cán bộ hỗ trợ, ngày nhận hồ sơ,  ngày định giá lần đầu, ngày định giá tiếp theo, ngày giải ngân đầu tiên.
+Phần 3.	Lưu trữ hồ sơ: Cán bộ QLKH và cán bộ hỗ trợ tín dụng thực hiện scan, lưu trữ hồ sơ khách hàng trong suốt quá trình xử lý hồ sơ. Hồ sơ khách hàng được lưu trữ tại ổ cứng của Phòng KHCN, tên Folder đặt theo định dạng: CIF – Tên khách hàng ghi in hoa không dấu – số tài khoản vay. Trong mỗi Folder sẽ có 02 file, bao gồm file: scan toàn bộ hồ sơ và file mềm chứa toàn bộ thông tin khoản vay của khách hàng. Các Folder này sẽ được link trực tiếp từ hệ thống để dễ tra cứu.
+Phần 4: 	Thu nợ/ nhắc nợ: Định kỳ trước 07 ngày từ ngày thu nợ hàng tháng, hệ thống sẽ xuất dữ liệu thông báo số tiền thu gốc lãi đến địa chỉ email của khách hàng đã đăng ký trên hệ thống. (Nội dung trong email tương tự nội dung nhắc nợ bằng tin nhắn gửi đến số điện thoại của khách hàng).
+Phần 5: 	Xuất báo cáo :
+-	Danh sách các dự án, chủ đầu tư, đối tượng cho vay: xuất báo cáo tổng hợp danh sách và số lượng theo từng các mốc thời gian định kỳ tuần – tháng – quý.   
+-	Danh sách hồ sơ khách hàng:
++	Xuất báo cáo số lượng hồ sơ đã tiếp nhận từ các chủ đầu tư, hồ sơ tồn đọng chưa giải quyết theo chi tiết từng bộ và có số lượng tổng thể.
++	Xuất báo cáo thống kê số lượng hồ sơ đồng ý cho vay, hồ sơ từ chối cho vay (kèm giải thích nguyên nhân) theo từng mốc thời gian.
++	Xuất báo cáo thống kê những trường hợp quá hạn 03 ngày kể từ khi nhận đủ hồ sơ của khách hàng nhưng vẫn chưa có thông báo quyết định cho vay/từ chối.
++	Xuất báo cáo những khoản vay mới phát sinh trong tuần- tháng- quý.
++	Xuất báo cáo những khoản vay mới phát sinh trong tuần- tháng- quý.
+-	Báo cáo Dư nợ:
++	Xuất báo cáo thống kê các loại hình sản phẩm cho vay tại chi nhánh theo dư nợ và tỷ trọng (%)
++	Xuất báo cáo Phân loại nợ, chất lượng nợ.
++	Báo cáo kiểm soát rủi ro.
+-	Báo cáo tài sản đảm bảo: xuất báo cáo ngày định giá lại TSĐB, mua bảo hiểm cháy nổ cho TSĐB, theo từng tuần – tháng- quý.
+8.	Nguồn dữ liệu :
++ 	Từ 2 file td, tc theo dữ liệu của Tổ điện toán.
++ 	Cán bộ QHKH nhập liệu trong suốt quá trình cho vay.
+9.	Một số điểm cần lưu ý :
+-	Các dữ liệu, thông tin ban đầu của những khách hàng hiện hữu sẽ được cập nhật tự động từ phân hệ SIBS và 2 file td, tc . 
+-	Chỉ user cấp lãnh đạo mới có thể thực hiện chỉnh sửa thông tin sau khi đã thay đổi thông tin hoặc nhập sai tối đa 2 lần. Tổ điện toán có trách nhiệm kiểm tra tính xác thực của thông tin căn cứ theo Remark. (đối với những trường hợp chỉnh sửa từ lần thứ 3 trở lên) 
+-	Định dạng các file xuất báo cáo toàn bộ là Excel. 
+
+
+SELECT distinct 2012, cif, soso, phong FROM \\10.130.2.16\f$\DLTho\hdv_dinhdang_2012.DBF a WHERE cif in (SELECT cifno FROM D:\cauva\ProcessUser\other\20161202_cif.dbf) ;
+union all ;
+SELECT distinct 2013, cif, soso, phong FROM \\10.130.2.16\f$\DLTho\hdv_dinhdang_2013_0101_3110.DBF a WHERE cif in (SELECT cifno FROM D:\cauva\ProcessUser\other\20161202_cif.dbf) ;
+union all ;
+SELECT distinct 2013, cif, soso, phong FROM \\10.130.2.16\f$\DLTho\hdv_dinhdang_2013.DBF a WHERE cif in (SELECT cifno FROM D:\cauva\ProcessUser\other\20161202_cif.dbf) ;
+union all ;
+SELECT distinct 2014, cif, soso, phong FROM \\10.130.2.16\f$\DLTho\hdv_dinhdang_2014_0101_3107.dbf a WHERE cif in (SELECT cifno FROM D:\cauva\ProcessUser\other\20161202_cif.dbf) ;
+union all ;
+SELECT distinct 2014, cif, soso, phong FROM \\10.130.2.16\f$\DLTho\hdv_dinhdang_2014.dbf a WHERE cif in (SELECT cifno FROM D:\cauva\ProcessUser\other\20161202_cif.dbf)
+
+
+CHÚC MỪNG SINH NHẬT PGĐ HỒNG
+CHUC MUNG SINH NHAT PGD TAM
+
+
+NUOC 01/2016|phi moi truong~11603.0|1105.0~23206.00|2210.00~5.0|0~1160.3000000000000000|0.
+ 00000000000000000000~24366.3000000000000000000000|2210.0000000000000000000000~22100.00~2210.00~23206.
+ 00~1160.3000000000000000~0~0~NUOC 01/2016|phi moi truong 01/2016
+            line['tenhanghoa'] = a_all_value[0]
+            line['dongia'] = a_all_value[2]
+            line['tungkhoan'] = a_all_value[3]
+            line['thanhtien'] = a_all_value[4]
+            line['vat'] = a_all_value[5]
+            line['tienvat'] = a_all_value[6]
+            line['thanhtienvat'] = a_all_value[7]
+            line['tongcong'] = a_all_value[8]
+            line['amountvat0'] = a_all_value[9]
+            line['amountvat5'] = a_all_value[10]
+            line['vat5'] = a_all_value[11]
+            line['amountvat10'] = a_all_value[12]
+            line['r_extra'] = a_all_value[13]
+
+			ALTER TABLE [dbo].[ccgtcg_main] ADD  CONSTRAINT [DF_ccgtcg_main_ngayhl]  DEFAULT (getdate()) FOR [ngayhl]
+			go
+			
+SUA LOI RUN TIME: http://10.130.2.7/TK_trunggian/kt_tk_trunggian_nhap.aspx
+
+USE \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\121216ddmast_date.310.dbf
+COPY TO D:\cauva\ProcessUser\all_data_dltho\121216ddmast_date TYPE csv
+USE \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\121216ddmast_date.310.dbf
+BROWSE
+BROWSE FOR ACCTNO = 31010000005989 OR ACCTNO = 31010000384518 OR ACCTNO = 31010001977106 OR ACCTNO = 31010001895156
+SET DATE FRENCH
+SET CENTURY ON
+BROWSE FOR ACCTNO = 31010000005989 OR ACCTNO = 31010000384518 OR ACCTNO = 31010001977106 OR ACCTNO = 31010001895156 OR ACCTNO = 31010001848886
+SELECT OTEXP, * FROM \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\121216ddmast_date.310.dbf WHERE EACCTNO = 31010000005989 OR ACCTNO = 31010000384518 OR ACCTNO = 31010001977106 OR ACCTNO = 31010001895156 OR ACCTNO = 31010001848886
+SELECT OTEXP, * FROM \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\121216ddmast_date.310.dbf WHERE ACCTNO = 31010000005989 OR ACCTNO = 31010000384518 OR ACCTNO = 31010001977106 OR ACCTNO = 31010001895156 OR ACCTNO = 31010001848886
+CLOSE DATABASES
+USE \\10.130.2.10\dulieutho$\DuLieuTho\data\common\ln_loaivay.dbf
+BROWSE
+SET CARRY ON
+CLOSE DATABASES
+USE \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\121216ddmast_date.310.dbf
+BROWSE FOR ACCTNO = 31010001869018
+CLOSE DATABASES
+
+=MID([@EJDESC],FIND("CIFName=",[@EJDESC])+8,FIND(",",[@EJDESC],FIND("CIFName=",[@EJDESC])+8)-FIND("CIFName=",[@EJDESC]))
+=MID([@EJDESC],FIND("OperationMode=",[@EJDESC])+14,FIND(",",[@EJDESC],FIND("OperationMode=",[@EJDESC])+14)-FIND("OperationMode=",[@EJDESC]))
+=MID([@EJDESC],FIND("OperationMode=",[@EJDESC])+14,FIND(",",[@EJDESC],FIND("OperationMode=",[@EJDESC])+14)-FIND("OperationMode=",[@EJDESC])-14)
+
+
+-	Tính năng tra cứu: tra cứu các chương trình/gói chính sách cạnh tranh theo tên/sản phẩm/số công văn, tra cứu giá FTP theo đối tượng/loại tiền/kỳ hạn. …
+-	Tính năng phát hiện các giao dịch lỗ/ giao dịch không đạt NIM như kỳ vọng. 
+-	Tính năng cảnh báo các lỗi thường gặp của giao dịch: giao dịch quá hạn/gia hạn, khách hàng không thỏa mãn điều kiện của gói (Xếp hạng tín dụng), giao dịch hạch toán sai mã sản phẩm của gói…
+-	Tính năng cập nhật:
+o	Cập nhật hàng ngày: giá FTP mua/bán cơ sở/bổ sung
+o	Cập nhật các chương trình/chính sách gói tín dụng ưu đãi
+o	Cập nhật bộ mã sản phẩm của gói
+o	Tra cứu báo cáo 02 (lưu lịch sử hàng ngày để kiểm tra các điều kiện thay đổi)
+o	Tra cứu dữ liệu thô phân hệ LN, và DD (thấu chi)
+
+
+Kiểm tra giá FTP áp cho các khoản vay theo các gói tín dụng đã đúng chưa?
+Kiểm tra các khoản vay có đúng với mức NIM kỳ vọng không?
+Kiểm tra lãi suất các khoản vay có vi phạm sàn, trần của gói không?
+Kiểm tra xem phát vay sai mã sản phẩm của khách hàng thuộc gói không?
+Kiểm tra các kỳ hạn/thời hạn của khoản vay có nằm trong dải kỳ hạn của gói không thông qua mã sản phẩm của khoản vay?
+Kiểm tra việc định hạn tín dụng có phù hợp với gói hay không thông qua mã sản phẩm khoản vay?
+Kiểm tra việc có sai sót trong kỳ định giá hay không?
+
+-	Tính năng tra cứu: tra cứu các chương trình/gói chính sách cạnh tranh theo tên/sản phẩm/số công văn, tra cứu giá FTP theo đối tượng/loại tiền/kỳ hạn. …
+-	Tính năng phát hiện các giao dịch lỗ/ giao dịch không đạt NIM như kỳ vọng. 
+-	Tính năng cảnh báo các lỗi thường gặp của giao dịch: giao dịch quá hạn/gia hạn, khách hàng không thỏa mãn điều kiện của gói (Xếp hạng tín dụng), giao dịch hạch toán sai mã sản phẩm của gói…
+-	Tính năng cập nhật:
+o	Cập nhật hàng ngày: giá FTP mua/bán cơ sở/bổ sung
+o	Cập nhật các chương trình/chính sách gói tín dụng ưu đãi
+o	Cập nhật bộ mã sản phẩm của gói
+o	Tra cứu báo cáo 02 (lưu lịch sử hàng ngày để kiểm tra các điều kiện thay đổi)
+o	Tra cứu dữ liệu thô phân hệ LN, và DD (thấu chi)
+-	Quy trình thực hiện:
+
+
+
+
+
+
+
+
+-	Kiểm tra giá FTP áp cho các khoản vay theo các gói tín dụng đã đúng chưa?
+-	Kiểm tra các khoản vay có đúng với mức NIM kỳ vọng không?
+-	Kiểm tra lãi suất các khoản vay có vi phạm sàn, trần của gói không?
+-	Kiểm tra xem phát vay sai mã sản phẩm của khách hàng thuộc gói không?
+-	Kiểm tra các kỳ hạn/thời hạn của khoản vay có nằm trong dải kỳ hạn của gói không thông qua mã sản phẩm của khoản vay?
+-	Kiểm tra việc định hạn tín dụng có phù hợp với gói hay không thông qua mã sản phẩm khoản vay?
+-	Kiểm tra việc có sai sót trong kỳ định giá hay không?
+
+
+-	Tính năng tra cứu: tra cứu các chương trình/gói chính sách cạnh tranh theo tên/sản phẩm/số công văn, tra cứu giá FTP theo đối tượng/loại tiền/kỳ hạn. …
+Tính năng phát hiện các giao dịch lỗ/ giao dịch không đạt NIM như kỳ vọng. 
+Tính năng cảnh báo các lỗi thường gặp của giao dịch: giao dịch quá hạn/gia hạn, khách hàng không thỏa mãn điều kiện của gói (Xếp hạng tín dụng), giao dịch hạch toán sai mã sản phẩm của gói…
+Tính năng cập nhật:
+Cập nhật hàng ngày: giá FTP mua/bán cơ sở/bổ sung
+Cập nhật các chương trình/chính sách gói tín dụng ưu đãi
+Cập nhật bộ mã sản phẩm của gói
+Tra cứu báo cáo 02 (lưu lịch sử hàng ngày để kiểm tra các điều kiện thay đổi)
+Tra cứu dữ liệu thô phân hệ LN, và DD (thấu chi)
+-	Quy trình thực hiện:
+
+
+
+
+
+
+
+
+Kiểm tra giá FTP áp cho các khoản vay theo các gói tín dụng đã đúng chưa?
+Kiểm tra các khoản vay có đúng với mức NIM kỳ vọng không?
+Kiểm tra lãi suất các khoản vay có vi phạm sàn, trần của gói không?
+Kiểm tra xem phát vay sai mã sản phẩm của khách hàng thuộc gói không?
+Kiểm tra các kỳ hạn/thời hạn của khoản vay có nằm trong dải kỳ hạn của gói không thông qua mã sản phẩm của khoản vay?
+Kiểm tra việc định hạn tín dụng có phù hợp với gói hay không thông qua mã sản phẩm khoản vay?
+Kiểm tra việc có sai sót trong kỳ định giá hay không?
+
+
+Lợi ích về mặt thời gian: giảm thời gian xử lý trên dữ liệu thô, góp phần nhanh chóng tìm hiểu rà soát các nguyên nhân gây sai sót.
+Lợi ích về mặt tác nghiệp: giúp phòng Quản lý tín dụng kiểm soát và rút kinh nghiệm các sai sót tác nghiệp liên quan đến mã sản phẩm, giúp phòng Quản lý khách hàng kiểm soát các điều kiện ràng buộc của từng gói chính sách để lựa chọn phù hợp cho từng đối tượng khách hàng.
+
+Lợi ích về mặt quản lý: giúp các cấp quản lý phòng/ban giám đốc kiểm soát chặt chẽ hiệu quả từng hoạt động, từng giao dịch, từ đó đưa ra các định hướng về sử dụng sản phẩm/chương trình/gói tín dụng do BIDV ban hành một cách hiệu quả nhất. Giúp gia tăng lợi nhuận cho chi nhánh.
+Lợi ích về mặt đào tạo: thông qua tra cứu và sử dụng chương trình, có thể giúp cán bộ hiểu rõ cơ chế vận hành của Cơ chế điều hành vốn BIDV, góp phần giảm thiểu các sai sót trong quá trình tác nghiệp/ trình chính sách cho từng đối tượng khách hàng.
+
+
+
+select distinct cfcifn, cfclas from ;
+(;
+SELECT cfcifn, cfclas FROM \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\251216cfmast.310.dbf ;
+UNION ALL ;
+SELECT cfcifn, cfclas FROM \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\251216cif_all_date.310.dbf ;
+) where cfclas = 'I' or cfclas = '8'
+
+31010000004931
+
+
+dv_col_type_sql
+
+
+31010370034534
+	
+TC
+	
+31010370034534
+	
+310
+	
+KEB HANABANK - CN TP HO CHI MINH
+	
+TK NHTV TTĐP
+
+280601002
+
+310	31010370037047	USD	CA103DI	ĐT trực tiếp NN vào VN	CTY TNHH FRANCO - PA	2990390	Chưa khai báo ML2 tại SWED
+310	31018000000164	VND	CA603FII	ĐT gián tiếp NN vào VN	RICHMON FINANCE SERV	7136504	Chưa khai báo ML2 tại SWED
+
+UPDATE A;
+SET A.cfname1_= B.cfname;
+FROM \\10.130.9.15\c$\IN_PDC\cifacct_DN.dbf A,;
+\\10.130.2.10\dulieutho$\DuLieuTho\data\DLTHO\311216cfmast.310.DBF B;
+WHERE A.ACCTNO = B.ACCTNO AND A.CIFNO = B.CIFNO and empty(cfname1_)
+
+select *;
+FROM \\10.130.9.15\c$\IN_PDC\cifacct_DN.dbf A,;
+\\10.130.2.10\dulieutho$\DuLieuTho\data\DLTHO\311216cfmast.310.DBF B;
+WHERE A.CIFNO = B.cfcifn and empty(cfname1_)
+USE \\10.130.9.15\c$\IN_PDC\cifacct_DN.dbf
+
+31010002420375
+31010002420375
+
+
+Mă
+31001006
+31011003
+31011049
+31012047
+31012057
+31012073
+31013038
+31013066
+31014015
+31014018
+31014068
+31015015
+31015018
+31018012
+31018045
+31021031
+31021058
+31023001
+31023010
+31023056
+31041005
+31041046
+31041048
+31042011
+31060013
+31063017
+31088025
+31099031
+CTY TNHH MTV BAT DONG SAN TRANSIMEX
+31010002495665
+MÃ SẢN PHẨM ĐÚNG: FD2M0300QT
+
+
+
+
+select a.cif, b.acname, b.cfssno ;
+from D:\cauva\ProcessUser\KDThe\20170206_danhsach.dbf a ;
+left join \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\30217cif_all_date.310.dbf b on a.cif = b.cfcifn ;
+left join \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\30217ddmast_date.310.dbf c on a.cif = c.cifno ;
+
+31010000000346
+31010000103467
+
+
+mailto:tuyenltt@ngohanwire.com] 
+
+160438
+
+
+trtktn
+trstat
+deptcode
+
+
+DEP06 	31010002045477 	VND 	5571203 	TRAN THI PHUONG MAI 		TÀI KHOẢN BỊ ĐÓNG 	ACTIVE LẠI TÀI KHOẢN 	ACTIVE LẠI TÀI KHOẢN 	TÀI KHOẢN KHÔNG HOẠT ĐỘNG 
+00	79324-Trần Minh Châu
+
+__export__.dv_col_type_sql
+__export__.dv_col_type_sql
+
+/web/binary/download_document?model=dv.auto.back.run.base&field=data&id=1&filename=cauvoaaaaa.xls
+
+Traceback (most recent call last):
+  File "C:\Program Files (x86)\Odoo 8.0-20141128\server\openerp\addons\fetchmail\fetchmail.py", line 237, in fetch_mail
+  File "C:\Program Files (x86)\Odoo 8.0-20141128\server\.\openerp\api.py", line 237, in wrapper
+  File "C:\Program Files (x86)\Odoo 8.0-20141128\server\openerp\addons\mail\mail_thread.py", line 1165, in message_process
+  File "C:\Program Files (x86)\Odoo 8.0-20141128\server\.\openerp\api.py", line 237, in wrapper
+  File "C:\Program Files (x86)\Odoo 8.0-20141128\server\openerp\addons\mail\mail_thread.py", line 1050, in message_route
+  File "C:\Program Files (x86)\Odoo 8.0-20141128\server\.\openerp\api.py", line 237, in wrapper
+  File "C:\Program Files (x86)\Odoo 8.0-20141128\server\openerp\addons\mail\mail_thread.py", line 829, in message_route_verify
+ValueError: Routing: posting a message without model should be with a parent_id (private mesage).
+
+1967691
+1973074
+
+
+auto_sync_database_from_fox
+sync_data_du_lieu_goc
+
+31010001029195
+
+31022035
+
+
+
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 93332;
+	) AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2019.310.dbf ;
+WHERE (cifno = 93332;
+	) AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G')
+
+	
+	
+Can cu 
+c6ng 
+van 
+s6 
+1382IBIDV-QLRRTT 
+ngay 
+06/03/2017 
+clla 
+BIDV 
+HO 
+v6 
+vi~c 
+K€ 
+ho~ch 
+danh 
+gia 
+giam 
+sat 
+l~n 
+1  HTQLCL 
+ISO 
+9001:2015 
+nam 
+2017 
+clla 
+Tuv 
+Nord 
+Vi~t 
+Nam
+
+copy to "X:\DICH VU 1\Yen\31010000380598\dienluc_16062017" type csv for tracct = 31010000380598
+
+${workspace_loc:Server}
+
+=MID(O2,FIND("CIF",O2)+3, FIND(" ",O2, FIND("CIF",O2)+4) - FIND("CIF",O2)-3)
+
+SELECT a.*, b.cfaddr, b.cfidi6, b.cfna7, c.cdrsra, c.acctno, c.orgbal, c.rate, c.issdt6
+SELECT a.*, b.cfaddr, b.cfidi6, b.cfna7 ;
+FROM D:\cauva\ProcessUser\KDThe\20170710_danhsach_kh.dbf a LEFT join \\10.130.2.10\dulieutho$\DuLieuTho\data\DLTHO\90717CFMAST.310.dbf b ON a.cif = b.cfcifn ;
+left join \\10.130.2.10\dulieutho$\DuLieuTho\data\DLTHO\90717cdmast_date.310.dbf c on a.cif = c.cifno
+
+
+insert into dv_khdn_bs_chung_tu (
+company_name,
+cifno,
+employee_bs_id,
+employee_dn_id,
+id_tai_san,loai_tai_san,
+date_dg,note,quan_he_kh_dc,
+department_input_id ,
+datadate,is_bosung ,is_delete,department_id) 
+values (
+'CTY TNHH XAY D?NG DAN D?NG NAM VI?T',
+'3847478',309,107,
+'N?U CO THI NH?P KHONG THI D? TR?NG','NH?P LO?I TAI S?N',
+'2016-12-20','','(QH KH S? NH?P THONG TIN NAY TREN PH?N M?M)',15,'no',2)
+
+
+
+    Access Rights
+    Preferences
+
+
+select m.*, flc.type_detail as from_type_detail, tlc.type_detail as to_type_detail from ( select sum(sm.qty),sm.from_location_id,sm.to_location_id,sm.product_id,sp.type,sm.inventory_id,sp.sale_order_id  from tw_picking_line sm,tw_picking sp,tw_product pp where  sm.picking_id = sp.id and sm.product_id = pp.id  and sp.state in ('done','waiting')  and sp.date >= '2017-06-01 00:00:00'  and sp.date < '2017-06-30 23:59:59' and (sm.from_location_id = 5 or sm.to_location_id = 5)   
+
+
+group by sm.from_location_id,sm.to_location_id,sm.product_id,sp.type,sm.inventory_id,sp.sale_order_id  ) m left join tw_stock_location flc on m.from_location_id = flc.id left join tw_stock_location tlc on m.to_location_id = tlc.id
+
+
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2004.310.dbf ;
+WHERE (cifno = 5563280;
+	) AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G')
+
+	
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2009.310.dbf ; 
+WHERE (lhacct in (31082000013255, 31082000001986)) ; 
+AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G');
+union all ; 
+
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhacct, lhcur, lhamt, lhefd6, lhuser, lhefth ; FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2010.310.dbf ; WHERE (lhacct in (31082000005720, 31082000045188)) AND ALLTRIM(lhafft)='P'; union all ; SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhacct, lhcur, lhamt, lhefd6, lhuser, lhefth ; FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2011.310.dbf ; WHERE (lhacct in (31082000005720, 31082000045188)) AND ALLTRIM(lhafft)='P' ; union all ; SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhacct, lhcur, lhamt, lhefd6, lhuser, lhefth ; FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2012.310.dbf ; WHERE (lhacct in (31082000005720, 31082000045188)) AND ALLTRIM(lhafft)='P' ;
+
+2947083
+01/01/2007
+31/12/2007
+31010000000391  --> dai qua khong xuat noi
+31010001648138   --> 2007, 2008, 2009, 2010, 2011, 2012, 2013 khong co
+31010001871730   --> 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014 khong co
+31010370006348  --> done
+31010370032671  --> 2007 kong co du lieu
+31010410001346	--> 2007 --> 2015 chua mo tai khoan
+
+upDate a;
+set a.aacarc_NEW = b.aacarc, A.ODIND_NEW = B.ODIND;
+from \\10.130.9.8\d$\Month\plnmoi\TD_493_new\td170831_EDIT_chay_493_new.DBF a,;
+"D:\Month\plnmoi\TD_493_new\THAY_DOI_NHOM_NO_170831.dbf" b;
+where a.cifno = b.cifNO
+		
+		
+SELECT {^2017-08-31} AS NGAYHL, CIFNO,  ACNAME, ODIND,aacarc;
+			FROM D:\Month\plnmoi\TD_493_new\THAY_DOI_NHOM_NO_170831.dbf ;
+			WHERE CIFNO NOT IN( ;
+			SELECT CIFNO FROM ;
+			\\10.130.9.8\d$\Month\plnmoi\TD_493_new\td170831_EDIT_chay_493_new.DBF)
+			
+
+			
+INSERT INTO ;
+		\\10.130.9.8\d$\Month\plnmoi\TD_493_new\td170831_EDIT_chay_493_new.DBF;
+		(NGAYHL, CIFNO, ACNAME, ODIND,aacarc, tenp, userp);
+SELECT {^2017-08-31} AS NGAYHL, CIFNO,  AcCNAME, ODIND,accarc, phong as tenp, userp;
+			FROM D:\Month\plnmoi\TD_493_new\THAY_DOI_NHOM_NO_170831.dbf ;
+			WHERE CIFNO NOT IN( ;
+			SELECT CIFNO FROM ;
+			\\10.130.9.8\d$\Month\plnmoi\TD_493_new\td170831_EDIT_chay_493_new.DBF)
+		
+BROWSE FOR 'TOYO'$TENHG
+
+
+/filestore/nome-db
+D:\source\Workspace\odoo\openerp\filestore\nome-db
+
+
+UPDATE A;
+A;
+SET A.last_lai_d = B.DATADATE;
+A.last_lai_d = B.DATADATE;
+FROM E:\_E\ThanhTraChinhPhu2007_2009\kiemtoan_nhnn_2016\TD161231 A,;
+(SELECT * FROM E:\_E\ThanhTraChinhPhu2007_2009\kiemtoan_nhnn_2016\LNDHIS_CON_DUNO_20161231 D ;
+WHERE DATADATE = (SELECT MAX(DATADATE) FROM E:\_E\ThanhTraChinhPhu2007_2009\kiemtoan_nhnn_2016\LNDHIS_CON_DUNO_20161231 ;
+WHERE D.LHACCT = LHACCT AND LHAFFT = 'I' AND LHDORC = 'C');
+)B;
+)B;
+WHERE D.LHACCT = LHACCT AND LHAFFT = 'I' AND LHDORC = 'C');
+)B;
+)B;
+WHERE DATADATE = (SELECT MAX(DATADATE) FROM E:\_E\ThanhTraChinhPhu2007_2009\kiemtoan_nhnn_2016\LNDHIS_CON_DUNO_20161231 ;
+WHERE D.LHACCT = LHACCT AND LHAFFT = 'I' AND LHDORC = 'C');
+)B;
+)B;
+WHERE D.LHACCT = LHACCT AND LHAFFT = 'I' AND LHDORC = 'C');
+)B;
+)B;
+(SELECT * FROM E:\_E\ThanhTraChinhPhu2007_2009\kiemtoan_nhnn_2016\LNDHIS_CON_DUNO_20161231 D ;
+WHERE DATADATE = (SELECT MAX(DATADATE) FROM E:\_E\ThanhTraChinhPhu2007_2009\kiemtoan_nhnn_2016\LNDHIS_CON_DUNO_20161231 ;
+WHERE D.LHACCT = LHACCT AND LHAFFT = 'I' AND LHDORC = 'C');
+
+UPDATE A;
+A;
+SET A.last_lai_d = B.DATADATE;
+A.last_lai_d = B.DATADATE;
+FROM E:\_E\ThanhTraChinhPhu2007_2009\kiemtoan_nhnn_2016\TD161231 A,;
+(SELECT * FROM E:\_E\ThanhTraChinhPhu2007_2009\kiemtoan_nhnn_2016\LNDHIS_CON_DUNO_20161231 D ;
+WHERE DATADATE = (SELECT MAX(DATADATE) FROM E:\_E\ThanhTraChinhPhu2007_2009\kiemtoan_nhnn_2016\LNDHIS_CON_DUNO_20161231 ;
+WHERE D.LHACCT = LHACCT AND LHAFFT = 'I' AND LHDORC = 'C');
+)B;
+WHERE A.ACCTNO = B.LHACCT
+
+abc123*
+
+31010002107960
+
+CT TNHH TRITECH ENGINEERING
+
+CT TNHH TRITECH ENGINEERING 
+31010370038396
+
+SELECT  trctyp, nhnnnt, SUM(CASE WHEN trdorc = 'D' THEN tramt ELSE 0 END) NO ;
+from  D:\cauva\kiemtoan_2016\glhist_xuat_0816 ;
+GROUP BY trctyp, nhnnnt
+
+ngoai te
+SELECT  trctyp, nhnnnt, SUM(IIF( trdorc = 'D', tramt, 0)) NO, SUM(IIF( trdorc = 'C', tramt, 0)) CO  ;
+from  D:\cauva\kiemtoan_2016\glhist_xuat_0116 ;
+GROUP BY trctyp, nhnnnt;
+ORDER BY trctyp, nhnnnt
+
+VND
+SELECT  trctyp, nhnnvnd, SUM(IIF( trdorc = 'D', tramt, 0)) NO, SUM(IIF( trdorc = 'C', tramt, 0)) CO  ;
+from  D:\cauva\kiemtoan_2016\glhist_xuat_0116 ;
+where trctyp = 'VND';
+GROUP BY trctyp, nhnnvnd;
+ORDER BY trctyp, nhnnvnd
+
+
+SELECT trctyp, gtacct, SUM(IIF( trdorc = 'D', tramt, 0)) NO, SUM(IIF( trdorc = 'C', tramt, 0)) CO ;
+from  D:\cauva\kiemtoan_2016\glhist_xuat_0416 WHERE nhnnvnd = '3699' ;
+group by trctyp, gtacct
+
+SELECT trctyp, nhnnvnd, SUM(IIF( trdorc = 'D', tramt, 0)) NO, SUM(IIF( trdorc = 'C', tramt, 0)) CO ;
+from  D:\cauva\kiemtoan_2016\glhist_xuat_0216 ;
+where trctyp = 'VND' ;
+group by trctyp, nhnnvnd
+
+SELECT  trctyp, nhnnvnd, SUM(IIF( trdorc = 'D', tramt, 0)) NO, SUM(IIF( trdorc = 'C', tramt, 0)) CO  ;
+from  D:\cauva\kiemtoan_2016\glhist_xuat_1216 ;
+where trctyp = 'VND';
+GROUP BY trctyp, nhnnvnd;
+UNION ALL ;
+SELECT  trctyp, nhnnvnd, SUM(IIF( trdorc = 'D', tramt, 0)) NO, SUM(IIF( trdorc = 'C', tramt, 0)) CO  ;
+from  D:\cauva\kiemtoan_2016\ket_chuyen_tai_khoan.dbf ;
+where trctyp = 'VND';
+GROUP BY trctyp, nhnnvnd;
+ORDER BY trctyp, nhnnvnd
+
+datadate, trdesc, tramt, trodrc
+
+INSERT INTO D:\CauVA\kiemtoan_2016\glhist_xuat_out_721_010116_311216.dbf (NGAY, SOTK, MNT, HACHTOAN, PHATSINH, NOIDUNG);
+ 	SELECT DATADATE AS NGAY, SOTK,trctyp as MNT, HACHTOAN, TRAMT AS PHATSINH, TREFTH AS NOIDUNG ;
+ 	FROM D:\CauVA\kiemtoan_2016\glhist_xuat_0116.dbf  ;
+ 	WHERE LEFT(ALLTRIM(SOTK),3) = SOTAIKHOAN
+
+
+---------------------------
+Microsoft Visual FoxPro
+---------------------------
+D:\CauVA\kiemtoan_2016\glhist_xuat_out721010116_311216.dbf
+---------------------------
+OK   
+---------------------------
+---------------------------
+Microsoft Visual FoxPro
+---------------------------
+D:\CauVA\kiemtoan_2016\glhist_xuat_out_721_010116_311216.dbf
+---------------------------
+OK   
+---------------------------
+---------------------------
+Microsoft Visual FoxPro
+---------------------------
+D:\CauVA\kiemtoan_2016\glhist_xuat_0116.dbf
+---------------------------
+OK   
+---------------------------
+INSERT INTO D:\CauVA\kiemtoan_2016\glhist_xuat_out_721_010116_311216.dbf (NGAY, SOTK, MNT, HACHTOAN, PHATSINH, NOIDUNG);
+SELECT DATADATE AS NGAY, SOTK,trctyp as MNT, HACHTOAN, TRAMT AS PHATSINH, TREFTH AS NOIDUNG ;
+FROM D:\CauVA\kiemtoan_2016\glhist_xuat_0116.dbf ;
+WHERE '721'$LEFT(ALLTRIM(SOTK),3)
+
+INSERT INTO D:\CauVA\kiemtoan_2016\glhist_xuat_out_721_010116_311216.dbf (NGAY, SOTK, MNT, HACHTOAN, PHATSINH, NOIDUNG) SELECT DATADATE AS NGAY, SOTK,trctyp as MNT, HACHTOAN, TRAMT AS PHATSINH, TREFTH AS NOIDUNG FROM D:\CauVA\kiemtoan_2016\glhist_xuat_0116.dbf WHERE '721' $LEFT(ALLTRIM(SOTK),3)
+
+
+SELECT sotk,mnt, SUM(IIF( hachtoan = 'NO', tramt, 0)) NO, SUM(IIF( HACHTOAN = 'CO', tramt, 0)) CO ;
+from D:\cauva\kiemtoan_2016\out_dbf\glhist_xuat_out_719_010116_311216.dbf
+
+ 180698011
+ 180898998
+ 180698011
+
+SELECT  trctyp, nhnnnt, SUM(IIF( trdorc = 'D', tramt, 0.000)) NO, SUM(IIF( trdorc = 'C', tramt, 0.000)) CO  ;
+from  D:\cauva\kiemtoan_2016\glhist_xuat_1216 ;
+GROUP BY trctyp, nhnnnt;
+UNION ALL ;
+SELECT  trctyp, nhnnnt, SUM(IIF( trdorc = 'D', tramt, 0.000)) NO, SUM(IIF( trdorc = 'C', tramt, 0.000)) CO  ;
+from  D:\cauva\kiemtoan_2016\ket_chuyen_tai_khoan_005.dbf ;
+GROUP BY trctyp, nhnnnt;
+ORDER BY trctyp, nhnnnt
+
+
+			INSERT INTO ;
+			\\10.130.9.8\d$\Month\plnmoi\TD_493_new\td170930_EDIT_chay_493_new.DBF;
+			(NGAYHL, CIFNO, ACNAME, ODIND,aacarc);
+			SELECT {^2017-09-30} AS NGAYHL, CIFNO,  AcCNAME, ODIND,Accarc;
+			FROM D:\Month\plnmoi\TD_493_new\THAY_DOI_NHOM_NO_170930.dbf ;
+			WHERE CIFNO NOT IN( ;
+			SELECT CIFNO FROM ;
+			\\10.130.9.8\d$\Month\plnmoi\td170930_EDIT_chay_493_new.DBF)		
+			
+
+31010000012475
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2009.310.dbf ;
+WHERE (cifno = 95776 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2010.310.dbf ;
+WHERE (cifno = 95776 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2011.310.dbf ;
+WHERE (cifno = 95776 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2012.310.dbf ;
+WHERE (cifno = 95776 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2013.310.dbf ;
+WHERE (cifno = 95776 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2014.310.dbf ;
+WHERE (cifno = 95776 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2015.310.dbf ;
+WHERE (cifno = 95776 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2016.310.dbf ;
+WHERE (cifno = 95776 ;
+	) AND ALLTRIM(lhafft)='P'
+
+
+http://tbkhancap.bidvportal.vn/Admin/Statistic.aspx
+
+do luong su hai long
+bidv310/abc@2523
+CTY CP GIAI PHAP THANH TOAN DIEN LUC VA VIEN THONG
+
+, c.huong_che_do
+
+LÃI SUẤT SAI: 6.8%/Năm
+MÃ SẢN PHẨM ĐÚNG: CA801TT
+Chọn không đúng mã sản phẩm
+
+LÃI SUẤT SAI: 6.8%/Năm
+LÃI SUẤT ĐÚNG: 7.2%/Năm, a.Hiệu lực từ 05/09/2017
+Không cộng được lãi suất phụ trội
+LÃI SUẤT ĐÚNG: 7.2%/Năm, Hiệu lực từ 08/05/2018
+LÃI SUẤT ĐÚNG: 5.7%/Năm, Hiệu lực từ 08/05/2018
+LÃI SUẤT ĐÚNG: 5.7%/Năm, Hiệu lực từ 08/05/2018, lãi cộng dồn chỉnh sửa từ 2.962.192 thành 3.185.753
+
+MÃ SẢN PHẨM SAI: CA101TT
+MÃ SẢN PHẨM ĐÚNG: CA501TT
+Điều chỉnh mã sản phẩm đúng là tiền gửi tổ chức tài chính trong nước
+
+MÃ SẢN PHẨM SAI: CA708CK
+MÃ SẢN PHẨM ĐÚNG: CA608CK
+
+
+MÃ SẢN PHẨM SAI: CA701TT
+MÃ SẢN PHẨM ĐÚNG: CA601TT
+
+MÃ SẢN PHẨM SAI: CA101TT
+MÃ SẢN PHẨM ĐÚNG: CA501TT
+Chọn sai mã sản phẩm
+
+TÀI KHOẢN BỊ ĐÓNG - CLOSED
+ACTIVED LẠI TÀI KHOẢN
+Tài khoản không duy trì đủ số dư theo quy định
+
+
+WHERE     (noidung LIKE N'%v/v%') AND (noidung LIKE N'%tham gia%')
+
+
+SELECT     TOP 200 id, macv, thuoctinh, ngaybanhanh, ngaynhanvb, idcqbh, idvb, idnhom, sovanban, ngaykyvanban, trichyeu, noidung, nguoichidao, ngaychidao, noidungchidao, nguoinhap, ngaynhap, idtopic, 
+                      status, file1, file2, file3, file4, file5, public_vb, chuyen, ngayhethieuluc, lydo, nguoinhan, donviduthao, nguoikyvanban, noinhanvb, khac, mucdomat, ghichu, duyet_cv, slban, ngayht, loaiuutien
+FROM         vb_main
+WHERE     (sovanban = '')
+ORDER BY id
+
+dtdienlucserver12!@lien
+
+31010001795025
+
+C:\Users\nhanv\AppData\Roaming\mozilla\firefox\Profiles
+
+C:\Users\administrator\AppData\Roaming\mozilla\firefox\Profiles
+
+update bds_ej a
+set deptcode = b.deptcode
+--select *
+from bds_userprofile b
+where extract(YEAR from b.datadate) =2017
+and extract(YEAR from a.ejdate) = 2017
+and b.datadate = a.ejdate::date
+and a.userid = b.userid
+and a.deptcode is null
+31015025
+
+31015025
+
+dO upload_hdv WITH {^2017-12-27}IN common
+
+31022031
+
+Yêu cầu Giao dịch của bạn đã được khởi tạo thành công. Vui lòng ghi nhớ số tham chiếu: 000892852
+
+
+select tmtref, tmissj, tmobam, max(tmblam), max(tmexpj) from \\10.130.9.15\e$\_E\BAOLANH_TF\tfmast_month_2017.dbf ;
+where tmocif in (select cif from D:\cauva\ProcessUser\2018-02-01\20180307_danh_sanh_miengiam_all.dbf) and tmobam >0;
+group by tmtref, tmissj, tmobam
+
+
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2009.310.dbf ;
+WHERE (lhacct = 31082000088615;
+	) AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2010.310.dbf ;
+WHERE (lhacct = 31082000088615;
+	) AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2011.310.dbf ;
+WHERE (lhacct = 31082000088615;
+	) AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2012.310.dbf ;
+WHERE (lhacct = 31082000088615;
+	) AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2013.310.dbf ;
+WHERE (lhacct = 31082000088615;
+	) AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2014.310.dbf ;
+WHERE (lhacct = 31082000088615;
+	) AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2015.310.dbf ;
+WHERE (lhacct = 31082000088615;
+	) AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2016.310.dbf ;
+WHERE (lhacct = 31082000088615;
+	) AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G')
+
+
+43048
+
+31010002130708 cif tk: 10622225
+
+
+SELECT a.* FROM D:\Temp\ddhist10tr_d_t01_t02.DBF a, D:\cauva\kiemtoan_2015\glhist_xuat_280701009_180101_180420.dbf b ;
+where a.datadate = b.datadate ;
+and a.seq = b.trseq ;
+and a.truser = b.trusrn_ ; 
+UNION ALL ;
+SELECT a.* FROM D:\Temp\ddhist10tr_d_t03_t04.DBF a, D:\cauva\kiemtoan_2015\glhist_xuat_280701009_180101_180420.dbf b ;
+where a.datadate = b.datadate ;
+and a.seq = b.trseq ;
+and a.truser = b.trusrn_ 
+
+SELECT a.*,b.TREFTH FROM D:\Temp\ddhist10tr_d_t01_t02.DBF a, D:\cauva\kiemtoan_2015\glhist_xuat_280701006_180101_180420.dbf b ;
+where a.datadate = b.datadate ;
+and a.seq = b.trseq ;
+and a.truser = b.trusrn_ ; 
+AND 'LUONG'$b.TREFTH ;
+UNION ALL ;
+SELECT a.*,b.TREFTH FROM D:\Temp\ddhist10tr_d_t03_t04.DBF a, D:\cauva\kiemtoan_2015\glhist_xuat_280701006_180101_180420.dbf b ;
+where a.datadate = b.datadate ;
+and a.seq = b.trseq ;
+and a.truser = b.trusrn_ ;
+AND 'LUONG'$b.TREFTH ;
+UNION ALL ;
+SELECT a.*, b.TREFTH FROM D:\Temp\ddhist10tr_d_t01_t02.DBF a, D:\cauva\kiemtoan_2015\glhist_xuat_280701003_180101_180420.dbf b ;
+where a.datadate = b.datadate ;
+and a.seq = b.trseq ;
+and a.truser = b.trusrn_ ; 
+AND 'LUONG'$b.TREFTH ;
+UNION ALL ;
+SELECT a.*,b.TREFTH FROM D:\Temp\ddhist10tr_d_t03_t04.DBF a, D:\cauva\kiemtoan_2015\glhist_xuat_280701003_180101_180420.dbf b ;
+where a.datadate = b.datadate ;
+and a.seq = b.trseq ;
+AND 'LUONG'$b.TREFTH ;
+and a.truser = b.trusrn_ 
+
+
+SELECT a.* FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf a, D:\cauva\kiemtoan_2015\glhist_xuat_280701009_180101_180420.dbf b ;
+where a.datadate = b.datadate ;
+and a.lhseqn = b.trseq ;
+and a.lhuser = b.trusrn_ ; 
+UNION ALL ;
+SELECT a.* FROM D:\Temp\ddhist10tr_d_t03_t04.DBF a, D:\cauva\kiemtoan_2015\glhist_xuat_280701009_180101_180420.dbf b ;
+where a.datadate = b.datadate ;
+and a.seq = b.trseq ;
+and a.truser = b.trusrn_ 
+
+
+SELECT a.* FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf a, D:\cauva\kiemtoan_2015\glhist_xuat_280701009_180101_180420.dbf b ;
+where a.datadate = b.datadate ;
+and a.lhseqn = b.trseq ;
+and a.lhuser = b.trusrn_ ; 
+AND 'LUONG'$b.TREFTH ;
+UNION ALL ;
+
+SELECT a.*, b.TREFTH FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf a, D:\cauva\kiemtoan_2015\glhist_xuat_280701006_180101_180420.dbf b ;
+where a.datadate = b.datadate ;
+and a.lhseqn = b.trseq ;
+AND 'LUONG'$b.TREFTH ;
+and a.lhuser = b.trusrn_ ; 
+UNION ALL ;
+SELECT a.*, b.TREFTH FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf a, D:\cauva\kiemtoan_2015\glhist_xuat_280701003_180101_180420.dbf b ;
+where a.datadate = b.datadate ;
+and a.lhseqn = b.trseq ;
+AND 'LUONG'$b.TREFTH ;
+and a.lhuser = b.trusrn_ 
+
+
+
+
+9213593	NGUYEN THANH PHONG
+3637144	NGUYEN THI QUYNH NHU
+5812041	NGUYEN THI DIEM MY
+7877417	HUA THIEN QUOC
+7755446	THAI THI HUONG
+3162564	HA THI HONG TOI
+127057	NGUYEN THIEN NGHIA
+
+
+10992657
+10983488
+10999995
+10992067
+10982872
+
+10962057
+10970429
+10921946
+10956013
+10962114
+10972238
+
+LÃI SUẤT SAI: 6.4%/Năm
+LÃI SUẤT ĐÚNG: 7.0%/Năm
+
+
+		SELECT CIFNO, ACNAME, NG2 AS NGAYA, NG1 AS NGAYB,  0 AS TONG_NGAYA, SUM(CBAL*TIGIA) / 10^6 AS TONG_NGAYB;
+		FROM \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\90518ddmast_date.310.dbf A LEFT JOIN (SELECT MNT, TIGIA FROM \\10.130.2.14\dbfsql$\tigia.dbf WHERE NGAYHL = {^2018-05-09}) B ON B.MNT = A.CURTYP;
+		WHERE CBAL >=0;
+		GROUP BY CIFNO, ACNAME
+		
+		SELECT CIFNO, ACNAME, NG2 AS NGAYA, NG1 AS NGAYB,  0 AS TONG_NGAYA, SUM(CBAL*TIGIA) / 10^6 AS TONG_NGAYB;
+		FROM &FILE_NG1_DD A LEFT JOIN (SELECT MNT, TIGIA FROM &M_TIGIA WHERE NGAYHL = NG1) B ON B.MNT = A.DDCTYP;
+		WHERE CBAL >=0;
+		GROUP BY CIFNO, ACNAME ;
+		UNION ALL ;
+		SELECT CIFNO, ACNAME, NG2 AS NGAYA, NG1 AS NGAYB, SUM(CBAL*TIGIA)/ 10^6  AS TONG_NGAYA, 0 AS TONG_NGAYB;
+		FROM &FILE_NG2_DD A LEFT JOIN (SELECT MNT, TIGIA FROM &M_TIGIA WHERE NGAYHL = NG1) B ON B.MNT = A.DDCTYP;
+		WHERE CBAL >=0;
+		GROUP BY CIFNO, ACNAME ;
+		UNION ALL ;
+		SELECT CIFNO, ACNAME, NG2 AS NGAYA, NG1 AS NGAYB,  0 AS TONG_NGAYA, SUM(CBAL*TIGIA) / 10^6 AS TONG_NGAYB;
+		FROM &FILE_NG1_CD A LEFT JOIN (SELECT MNT, TIGIA FROM &M_TIGIA WHERE NGAYHL = NG1) B ON B.MNT = A.CURTYP;
+		WHERE CBAL >=0;
+		GROUP BY CIFNO, ACNAME ;
+		UNION ALL ;
+		SELECT CIFNO, ACNAME, NG2 AS NGAYA, NG1 AS NGAYB, SUM(CBAL*TIGIA)/ 10^6  AS TONG_NGAYA, 0 AS TONG_NGAYB;
+		FROM &FILE_NG2_CD A LEFT JOIN (SELECT MNT, TIGIA FROM &M_TIGIA WHERE NGAYHL = NG1) B ON B.MNT = A.CURTYP;
+		WHERE CBAL >=0;
+		GROUP BY CIFNO, ACNAME
+		
+		(CIFNO, ACNAME, NGAYA, NGAYB, CLASS_, DOITUONG, PHONG, TENPHONG, TONG_NGAYB,TONG_NGAYA,CLECH, GHI_CHU);
+		
+		
+FILE_NG1_DD = '\\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\120518ddmast_date.310.dbf'
+FILE_NG2_DD = '\\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\130518ddmast_date.310.dbf'
+FILE_NG1_CD = \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\120518cdmast_date.310.dbf
+FILE_NG1_CD = '\\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\120518cdmast_date.310.dbf'
+FILE_NG2_CD = '\\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\130518cdmast_date.310.dbf'
+
+
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2009.310.dbf ;
+WHERE (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2010.310.dbf ;
+WHERE (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G') ;
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2011.310.dbf ;
+WHERE (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G') ;
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2012.310.dbf ;
+WHERE (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G') ;
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2013.310.dbf ;
+WHERE (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G') ;
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2014.310.dbf ;
+WHERE (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G') ;
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2015.310.dbf ;
+WHERE (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G') ;
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2016.310.dbf ;
+WHERE (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G') ;
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G') ;
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G')
+
+
+https://elearning.bidv.com.vn
+
+
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G') AND cifno = 549049;
+UNION ALL;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G') AND cifno = 549049
+
+
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0101_2802.dbf ;
+where cifno = 1596656  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) ;
+or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0103_3004.dbf ;
+where cifno = 1596656  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018.dbf ;
+where cifno = 1596656  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'))
+
+
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0101_2802.dbf ;
+where cifno = 93018  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) ;
+or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0103_3004.dbf ;
+where cifno = 93018  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018.dbf ;
+where cifno = 93018  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or ;
+(!alltrim(TREFTH)$'%Tfr A/c: 31020%'))
+
+
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0101_2802.dbf ;
+where cifno = 378284  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) ;
+or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0103_3004.dbf ;
+where cifno = 378284  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018.dbf ;
+where cifno = 378284  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or ;
+(!alltrim(TREFTH)$'%Tfr A/c: 31020%'))
+
+
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2012.310.dbf ;
+WHERE (cifno = 3461975 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2013.310.dbf ;
+WHERE (cifno = 3461975 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2014.310.dbf ;
+WHERE (cifno = 3461975 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2015.310.dbf ;
+WHERE (cifno = 3461975 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2016.310.dbf ;
+WHERE (cifno = 3461975 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 3461975 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+
+
+
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 9393486 ;
+	) AND ALLTRIM(lhafft)='P';
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 9393486 ;
+	) AND ALLTRIM(lhafft)='P';
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G') AND cifno = 9393486 ;
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G') AND cifno = 9393486 ;
+
+
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0103_3004.dbf ;
+where cifno = 549049  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018.dbf ;
+where cifno = 549049 and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'))
+
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0101_2802.dbf ;
+where cifno = 549049  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) ;
+or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0103_3004.dbf ;
+where cifno = 549049  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018.dbf ;
+where cifno = 549049  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'))
+
+
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0101_2802.dbf ;
+where cifno = 4777549  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) ;
+or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0103_3004.dbf ;
+where cifno = 4777549  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018.dbf ;
+where cifno = 4777549  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'))
+
+
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 9668667 ;
+	) AND ALLTRIM(lhafft)='P';
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 9668667 ;
+	) AND ALLTRIM(lhafft)='P';
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G') AND cifno = 9668667 ;
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G') AND cifno = 9668667
+
+
+(NGAYNHAP = '2018-04-27') AND
+AND (CIFNO = 8639422)
+
+31010002160529 
+
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018.dbf ;
+where cifno = 4777549  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'))
+
+SELECT datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 9668667 );
+UNION ALL ;
+SELECT datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 9668667 );
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 9668667 );
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 9668667 );
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 9668667 );
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 9668667 );
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 9668667 );
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 9668667 );
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 9668667 );
+UNION ALL ;
+
+	
+	
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0101_2802.dbf ;
+where cifno = 4136054  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) ;
+or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0103_3004.dbf ;
+where cifno = 4136054  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018.dbf ;
+where cifno = 4136054  and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'))
+
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0101_2802.dbf ;
+where cifno =  62554   and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) ;
+or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0103_3004.dbf ;
+where cifno =  62554   and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018.dbf ;
+where cifno =  62554   and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'))
+
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0101_2802.dbf ;
+where cifno =  4840506   and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) ;
+or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0103_3004.dbf ;
+where cifno =  4840506   and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018.dbf ;
+where cifno =  4840506   and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'))
+
+
+context.get('active_chuong_trinh_id', False)
+
+31012000057056
+
+DO LAY_CIFNO_TAOMOI_CFMAST_CFMUID_ WITH {^2018-06-15}, {^2018-06-15} in d:\convertcsv2dbf.prg
+
+SELECT IIF(LEN(ALLTRIM(type))=2, 'CHIETKHAU', IIF(ALLTRIM(lhdorc)= 'D', 'GIAI_NGAN', 'THU____NO')) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 9668667 ) AND (ALLTRIM(lhafft)='P' OR LEN(ALLTRIM(type))=2;
+UNION ALL ;
+
+SELECT IIF(LEN(ALLTRIM(type))=2, 'CHIETKHAU', IIF(ALLTRIM(lhdorc)= 'D', 'GIAI_NGAN', 'THU____NO')) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, TIGIA, TYPE, lhefth ;
+FROM D:\cauva\Project\FILEGOP_TD\lndhis_date_2016.310.dbf ;
+WHERE (cifno = 4840506) AND (ALLTRIM(lhafft)='P' OR LEN(ALLTRIM(type))=2);
+UNION ALL ;
+SELECT IIF(LEN(ALLTRIM(type))=2, 'CHIETKHAU', IIF(ALLTRIM(lhdorc)= 'D', 'GIAI_NGAN', 'THU____NO')) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, TIGIA, TYPE, lhefth ;
+FROM D:\cauva\Project\FILEGOP_TD\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 4840506) AND (ALLTRIM(lhafft)='P' OR LEN(ALLTRIM(type))=2);
+UNION ALL ;
+SELECT IIF(LEN(ALLTRIM(type))=2, 'CHIETKHAU', IIF(ALLTRIM(lhdorc)= 'D', 'GIAI_NGAN', 'THU____NO')) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, TIGIA, TYPE, lhefth ;
+FROM D:\cauva\Project\FILEGOP_TD\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 4840506) AND (ALLTRIM(lhafft)='P' OR LEN(ALLTRIM(type))=2)
+
+
+
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0101_2802.dbf ;
+where cifno =  93018 and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) ;
+or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0103_3004.dbf ;
+where cifno =  93018 and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) or (!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0105_3006.dbf ;
+where cifno =  93018 and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) ;
+or ;
+(!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018.dbf ;
+where cifno =  93018 and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) ;
+or ;
+(!alltrim(TREFTH)$'%Tfr A/c: 31020%'))
+
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018_0105_3006.dbf ;
+where cifno =  546088 and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) ;
+or ;
+(!alltrim(TREFTH)$'%Tfr A/c: 31020%'));
+union all ;
+SELECT datadate,tracct as tk,amt as sotien,trctyp as mnt,dorc as psnoco,trefth as ghichu FROM \\10.130.9.50\d$\_E\KetQuaKinhDoanhTinDung\dddhist2018.dbf ;
+where cifno =  546088 and;
+trancd not in (146, 149) and ;
+((AUXTRC  is null) or AUXTRC not in ('3120')) and ;
+((TREFTH   is null) ;
+or ;
+(!alltrim(TREFTH)$'%Tfr A/c: 31020%'))
+
+
+Program Error
+Cancel
+Suspend
+Ignore
+Help
+File '\\10.130.2.16\f$\dltho\dltho2010\11110cdmast_date.310.dbf' does not exist.
+
+Program Error
+Cancel
+Suspend
+Ignore
+Help
+File '\\10.130.2.16\f$\dltho\dltho2010\101110cdmast_date.310.dbf' does not exist.
+
+
+STT	Tên công ty	CIF	STK	Loại tiền
+1	TACN Việt Thắng	546088	31010001738181	VND
+2	Tắc Vân	1224684	31010001738950	VND
+3	Tắc Vân	1224684	31010370033823	USD
+4	Lecade	4777549	31010001714552	VND
+
+D:\HAI\HAI_DATA\1 - KHDN4
+
+SELECT * from \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\glhist042018.dbf WHERE ALLTRIM(STR(gtacct,9))= '5308' ;
+union all ;
+SELECT * from \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\glhist052018.dbf WHERE ALLTRIM(STR(gtacct,9))= '5308' ;
+union all ;
+SELECT * from \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\glhist062018.dbf WHERE ALLTRIM(STR(gtacct,9))= '5308' ;
+union all ;
+SELECT * from \\10.130.2.10\dulieutho$\DuLieuTho\data\dltho\glhist072018.dbf WHERE ALLTRIM(STR(gtacct,9))= '5308'
+
+
+Login failed for user 'dulieutho'. Reason: Not associated with a trusted SQL Server connection.
+vp: 960 /0
+
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2016.310.dbf ;
+WHERE (cifno = 3847426 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 3847426 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 3847426 ;
+	) AND ALLTRIM(lhafft)='P'
+
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 549049;
+	) AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G');
+union all ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 549049;
+	) AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G')
+
+	
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2015.310.dbf ;
+WHERE (cifno = 1963983 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2016.310.dbf ;
+WHERE (cifno = 1963983 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 1963983 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 1963983 ;
+	) AND ALLTRIM(lhafft)='P'
+
+	
+
+	
+	9668667 CTY CP TRUYEN THONG DICH VU PA
+	
+	select count(a.id) as total_table_done
+                    from dv_dlg_get_status_detail a left join dv_sync_to_sql_header b on a.sync_to_sql_header_id = b.id
+                     where b.is_table_dlg = true and b.state = 'done' and a.state = 'done'
+                     and a.dlg_get_status_id = 907
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 8051491 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 8051491 ;
+	) AND ALLTRIM(lhafft)='P'
+
+	
+	fbworkmail.com
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 3461975 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 3461975 ;
+	) AND ALLTRIM(lhafft)='P'
+
+khao sat
+http://10.53.5.71:9083/KSO/traloikhaoSat.action?idks=709
+http://10.53.5.71:9083/KSO/traloikhaosat.action?idks=709
+
+cifno = 7683895 or cifno = 4888766 or cifno = 8777976 or cifno = 4947977 or cifno = 104384 or cifno = 95548 or cifno = 6842792 or cifno = 6906791 or cifno = 2048791 or cifno = 1148898 or cifno = 6438009 or cifno = 6216478 or cifno = 3013192
+
+cif = 7683895 or cif = 4888766 or cif = 8777976 or cif = 4947977 or cif = 104384 or cif = 95548 or cif = 6842792 or cif = 6906791 or cif = 2048791 or cif = 1148898 or cif = 6438009 or cif = 6216478 or cif = 3013192
+
+cn1--> cn2
+cifno = 1954178 or cifno = 108291 or cifno = 2388591 or cifno = 1262229 or cifno = 2824163 or cifno = 4549090 or cifno = 571770 or cifno = 94472 or cifno = 1247407 or cifno = 10626071 or cifno = 9679436 or cifno = 1503367 or cifno = 4505704 or cifno = 1043892 or cifno = 8052067
+
+cif = 1954178 or cif = 108291 or cif = 2388591 or cif = 1262229 or cif = 2824163 or cif = 4549090 or cif = 571770 or cif = 94472 or cif = 1247407 or cif = 10626071 or cif = 9679436 or cif = 1503367 or cif = 4505704 or cif = 1043892 or cif = 8052067
+
+31010370032653 
+
+SELECT IFF((ALLTRIM(lhafft)='I','___THULAI',IIF((ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO')) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2011.310.dbf ;
+WHERE (cifno = 1083114 ;
+	) AND (ALLTRIM(lhafft)='P' or (ALLTRIM(lhafft)='I' or (ALLTRIM(lhafft)='G');
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2012.310.dbf ;
+WHERE (cifno = 1083114 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2013.310.dbf ;
+WHERE (cifno = 1083114 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2014.310.dbf ;
+WHERE (cifno = 1083114 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2015.310.dbf ;
+WHERE (cifno = 1083114 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2016.310.dbf ;
+WHERE (cifno = 1083114 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 1083114 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 1083114 ;
+	) AND ALLTRIM(lhafft)='P'
+
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2011.310.dbf ;
+WHERE (cifno = 1083114 ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+union all;
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2012.310.dbf ;
+WHERE (cifno = 1083114 ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+union all;
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2013.310.dbf ;
+WHERE (cifno = 1083114 ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+union all;
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2014.310.dbf ;
+WHERE (cifno = 1083114 ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+union all;
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2015.310.dbf ;
+WHERE (cifno = 1083114 ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+union all;
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2016.310.dbf ;
+WHERE (cifno = 1083114 ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+union all;
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 1083114 ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+union all;
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 1083114 ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G')
+
+31010000876705 -- 2011
+31010001953896 -- 2016
+31010000876705
+
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 549049 ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G')
+
+UPDATE A;
+	SET A.CIFNO = VAL(B.CUID), A.ACNAME = B.SHRTNM;
+	FROM 	D:\cauva\ProcessUser\2018-06-04\ap_phi_theATM_20181015_CAUVO.DBF A,;
+		D:\cauva\Project\FILEGOP\x1pcms_all.DBF B;
+	WHERE VAL(A.THE) = B.CARDD AND !EMPTY(A.CIFNO)
+	
+	9704180004554010
+	
+	310DES63660
+	
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 3847426 ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+
+duong dan backup pos:
+C:\PostgreSQL\pg10\bin
+
+
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 10141189 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2019.310.dbf ;
+WHERE (cifno = 10141189 ;
+	) AND ALLTRIM(lhafft)='P'
+	) AND ALLTRIM(lhafft)='P'
+
+
+	tknhnnvnd
+	tknhnnnte
+1868837
+
+BACKUP DATABASE THEODOI_TK_TG TO DISK = 'E:\BackupDatabase\THEODOI_TK_TG.bak' WITH COMPRESSION;
+template_khong_xuat_hoa_don.xlsx
+
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO___') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (lhacct in (select lhacct from D:\cauva\ProcessUser\2019-01-01\tai_khoan_kiem_toan.dbf) ;
+	) AND ALLTRIM(lhafft)='P';
+union all ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO___') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (lhacct in (select lhacct from D:\cauva\ProcessUser\2019-01-01\tai_khoan_kiem_toan.dbf) ;
+	) AND ALLTRIM(lhafft)='P';
+union all ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO___') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (lhacct in (select lhacct from D:\cauva\ProcessUser\2019-01-01\tai_khoan_kiem_toan.dbf) ;
+	) AND ALLTRIM(lhafft)='P'
+
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (lhacct in (select lhacct from D:\cauva\ProcessUser\2019-01-01\tai_khoan_kiem_toan.dbf) ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+union all ;
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (lhacct in (select lhacct from D:\cauva\ProcessUser\2019-01-01\tai_khoan_kiem_toan.dbf) ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+union all ;
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2019.310.dbf ;
+WHERE (lhacct in (select lhacct from D:\cauva\ProcessUser\2019-01-01\tai_khoan_kiem_toan.dbf) ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G')	
+<field name="canh_bao" string="CÁC SỐ LIỆU THU NHẬP VÀ THUẾ TẠM TÍNH ĐƯỢC TÍNH ĐẾN THỜI ĐIỂM THÁNG " readonly="1"/>
+
+<group colspan="4">
+
+                        <p style="color:red;">CÁC SỐ LIỆU THU NHẬP VÀ THUẾ TẠM TÍNH ĐƯỢC TÍNH ĐẾN THỜI ĐIỂM THÁNG </p> </group>
+						
+DO TONG_HOP_CHI_TIEU_KHKD_TIEN_GUI_TIEN_VAY_NHIEU_NGAY WITH {^2019-06-10}, {^2019-06-10}IN e:\_e\hdv_dinhdang_copydatahdv_binhquan_2019.prg
+
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO___') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 95776 ;
+	) AND ALLTRIM(lhafft)='P';
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO___') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2019.310.dbf ;
+WHERE (cifno = 95776 ;
+	) AND ALLTRIM(lhafft)='P'
+
+	
+	http://10.130.2.14/VANBAN/filevanban/lleiearning.bidv.com.vn/SabaiWeb/Cloud
+	
+	
+	dlt12(*
+	
+[WEB_BANKING]
+
+DSN=BDS;DESC=MySQL ODBC 3.51 Driver DSN;DATABASE=pbds310;SERVER=10.130.2.1;UID=bds310;PASSWORD=BIDV@1234;PORT=3306;OPTION=3;STMT=;
+
+DSN=dbftosql;SourceDB=D:\common\dbfsql;Deleted=Yes;Collate=Machine;Exclusive=No;BackgroundFetch=Yes;SourceType=DBF;Null=Yes;UID=
+
+capnhatsibor
+Microsoft Visual FoxPro Driver
+
+MBNT_REPORT1 '03','08/082019','08/08/2019','31013','0'
+
+
+get_tygia_bt
+dbo.get_tygia_bt(convert(varchar(10),ngaygiaodich,103),LoaiTienTG1)
+BACKUP DATABASE dbftosql TO DISK = 'D:\BackupDatabase\dbftosql.bak' WITH COMPRESSION;
+BACKUP DATABASE oratosql TO DISK = 'D:\BackupDatabase\oratosql.bak' WITH COMPRESSION;
+
+
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO___') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 94224 ;
+	) AND ALLTRIM(lhafft)='P' and LEN(ALLTRIM(type)) = 2;
+union all;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO___') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2019.310.dbf ;
+WHERE (cifno = 94224 ;
+	) AND ALLTRIM(lhafft)='P' and LEN(ALLTRIM(type)) = 2
+
+	
+SELECT cifno, acname, acctno, MAX(ytdrel) from D:\cauva\Project\FILEGOP\td2018_0101_3009.dbf ;
+WHERE cifno = 94224 AND year(orgdt6) = 2018 AND LEN(ALLTRIM(type))=2 GROUP BY cifno, acname, acctno ;
+union ;
+SELECT cifno, acname, acctno, MAX(ytdrel) from D:\cauva\Project\FILEGOP\td2018.dbf ;
+WHERE cifno = 94224 AND year(orgdt6) = 2018 AND LEN(ALLTRIM(type))=2 GROUP BY cifno, acname, acctno
+
+
+
+select sum(case when left(altrim(str(gtaact,9)),2) = '50' then tramt else 0) ;
+from \\10.130.2.10\d$\Common\dulieutho\DuLieuTho\data\dltho\230919glhist.310.dbf
+
+select LEFT(alltrim(str(gtacct,9)),2) from \\10.130.2.10\d$\Common\dulieutho\DuLieuTho\data\dltho\310819glhist.310.dbf ;
+
+select SUM(IIF(LEFT(alltrim(str(acctgl ,9)),2) = '50',curbal, 0)) tk_50, ;
+SUM(IIF(LEFT(alltrim(str(gtacct,9)),9) = '500102006',tramt, 0)) tk_500102006, ;
+SUM(IIF(LEFT(alltrim(str(gtacct,9)),6) = '500198',tramt, 0)) tk_500198, ;
+SUM(IIF(LEFT(alltrim(str(gtacct,9)),6) = '500109',tramt, 0)) tk_500109, ;
+from \\10.130.2.10\d$\Common\dulieutho\DuLieuTho\data\dltho\310819glhist.310.dbf
+
+select SUM(IIF(LEFT(alltrim(str(acctgl ,9)),2) = '50',curbal, 0)) tk_50, ;
+SUM(IIF(LEFT(alltrim(str(acctgl ,9)),9) = '500102006',curbal, 0)) tk_500102006, ;
+SUM(IIF(LEFT(alltrim(str(acctgl ,9)),6) = '500198',curbal, 0)) tk_500198, ;
+SUM(IIF(LEFT(alltrim(str(acctgl ,9)),6) = '500109',curbal, 0)) tk_500109 ;
+from \\10.130.2.10\d$\Common\dulieutho\DuLieuTho\data\dltho\310519glmast.310.dbf
+
+400102005
+400202001
+400106005
+400104012
+400108012
+400198002
+400198003
+
+
+select SUM(IIF(LEFT(alltrim(str(acctgl ,9)),2) = '50',curbal, 0)) tk_50, ;
+SUM(IIF(LEFT(alltrim(str(acctgl ,9)),9) = '500102006',curbal, 0)) tk_500102006, ;
+SUM(IIF(LEFT(alltrim(str(acctgl ,9)),6) = '500198',curbal, 0)) tk_500198, ;
+SUM(IIF(LEFT(alltrim(str(acctgl ,9)),6) = '500109',curbal, 0)) tk_500109, ;
+SUM(IIF(LEFT(alltrim(str(acctgl ,9)),2) = '40',curbal, 0)) tk_40, ;
+SUM(IIF(LEFT(alltrim(str(acctgl ,9)),9) = '400102005',curbal, 0)) tk_400102005, ;
+SUM(IIF(LEFT(alltrim(str(acctgl ,9)),9) = '400202001',curbal, 0)) tk_400202001, ;
+SUM(IIF(LEFT(alltrim(str(acctgl ,9)),9) = '400106005',curbal, 0)) tk_400106005, ;
+SUM(IIF(LEFT(alltrim(str(acctgl ,9)),9) = '400104012',curbal, 0)) tk_400104012, ;
+SUM(IIF(LEFT(alltrim(str(acctgl ,9)),9) = '400108012',curbal, 0)) tk_400108012, ;
+SUM(IIF(LEFT(alltrim(str(acctgl ,9)),9) = '400198002',curbal, 0)) tk_400198002, ;
+SUM(IIF(LEFT(alltrim(str(acctgl ,9)),9) = '400198003',curbal, 0)) tk_400198003, ;
+from \\10.130.2.10\d$\Common\dulieutho\DuLieuTho\data\dltho\310519glmast.310.dbf
+
+
+chương trình mua bán ngoại tệ
+http://10.130.2.8/MBNT/mbnt_chonin.aspx
+bao cao BM 09 bi lỗi
+
+		'datadate':fields.date('Ngày lasted', ),
+		'ct_sl':fields.float('Sản lượng lasted', digits=(16,2),),
+		'ct_nt':fields.float('Nghiệm thu lasted', digits=(16,2),),
+		'ct_utt':fields.float('Ứng và TT lasted', digits=(16,2),),
+		'ct_dsm':fields.float('DS CV Max lasted', digits=(16,2),),
+		'ct_dscv':fields.float('DS CVay lasted', digits=(16,2),),
+		'ct_dncv':fields.float('DNợ CVay lasted', digits=(16,2),),
+		'ct_slutt':fields.float('SLHT - (UTT + DNV) lasted', digits=(16,2),),
+
+		
+		'datadate':fields.date('Ngày phê duyệt',),
+		'cifno':fields.char('Cifno', size=50,),
+		'name':fields.char('Nội dung', size=250,),
+		'note':fields.char('Ghi chú', size=250,),
+	    'import_file': fields.binary('File import'),
+	    'import_file_name': fields.char('File import name', size=250),
+		'hstd_hop_dong_id':fields.many2one('dv.hstd.hop.dong','Hợp đồng',),
+
+		
+ổi trong quá trình xác nhận: Cif: 77158 - HD: 01/2019/77158/HĐTD; Cif: 12004714 - HD: 01/2019/12004714/HĐTD; 
+
+QLý tín dụng
+
+Macro_economics
+
+Máy lap top địa chỉ:
+
+
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2009.310.dbf ;
+WHERE (cifno = 6916651 ;
+	) AND ALLTRIM(lhafft)='P';
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2010.310.dbf ;
+WHERE (cifno = 6916651 ;
+	) AND ALLTRIM(lhafft)='P';
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2011.310.dbf ;
+WHERE (cifno = 6916651 ;
+	) AND ALLTRIM(lhafft)='P';
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2012.310.dbf ;
+WHERE (cifno = 6916651 ;
+	) AND ALLTRIM(lhafft)='P';
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2013.310.dbf ;
+WHERE (cifno = 6916651 ;
+	) AND ALLTRIM(lhafft)='P';
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2014.310.dbf ;
+WHERE (cifno = 6916651 ;
+	) AND ALLTRIM(lhafft)='P';
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2015.310.dbf ;
+WHERE (cifno = 6916651 ;
+	) AND ALLTRIM(lhafft)='P';
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2016.310.dbf ;
+WHERE (cifno = 6916651 ;
+	) AND ALLTRIM(lhafft)='P';
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno = 6916651 ;
+	) AND ALLTRIM(lhafft)='P';
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 6916651 ;
+	) AND ALLTRIM(lhafft)='P';
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2019.310.dbf ;
+WHERE (cifno = 6916651 ;
+	) AND ALLTRIM(lhafft)='P'
+	
+31013700002739
+31013700002739
+67731
+
+
+SELECT datadate, chbatn, chseqn, chbrn, chisbr, chacct, chatyp, chtran, chamt, chcurr, chdorc, chafft, chefd6, chtell, chuser, chpst6, chtime, grp, chvarf, trtktn, branch, lmdate, lastmdate, group, deptcode, cifno, class_, doituong, ten_kyhan, tigia, phong, nhom ;
+FROM \\10.130.9.15\g$\_E\NIM_\cddhis_date_2014.dbf ;
+WHERE CIFNO = 93038 AND CHDORC = 'C' AND CHAFFT = 'B' ;
+UNION ALL ;
+SELECT datadate, chbatn, chseqn, chbrn, chisbr, chacct, chatyp, chtran, chamt, chcurr, chdorc, chafft, chefd6, chtell, chuser, chpst6, chtime, grp, chvarf, trtktn, branch, lmdate, lastmdate, group, deptcode, cifno, class_, doituong, ten_kyhan, tigia, phong, nhom ;
+FROM \\10.130.9.15\g$\_E\NIM_\cddhis_date_2015.dbf ;
+WHERE CIFNO = 93038 AND CHDORC = 'C' AND CHAFFT = 'B' ;
+UNION ALL ;
+SELECT datadate, chbatn, chseqn, chbrn, chisbr, chacct, chatyp, chtran, chamt, chcurr, chdorc, chafft, chefd6, chtell, chuser, chpst6, chtime, grp, chvarf, trtktn, branch, lmdate, lastmdate, group, deptcode, cifno, class_, doituong, ten_kyhan, tigia, phong, nhom ;
+FROM \\10.130.9.15\g$\_E\NIM_\cddhis_date_2016.dbf ;
+WHERE CIFNO = 93038 AND CHDORC = 'C' AND CHAFFT = 'B' ;
+UNION ALL ;
+SELECT datadate, chbatn, chseqn, chbrn, chisbr, chacct, chatyp, chtran, chamt, chcurr, chdorc, chafft, chefd6, chtell, chuser, chpst6, chtime, grp, chvarf, trtktn, branch, lmdate, lastmdate, group, deptcode, cifno, class_, doituong, ten_kyhan, tigia, phong, nhom ;
+FROM \\10.130.9.15\g$\_E\NIM_\cddhis_date_2017.dbf ;
+WHERE CIFNO = 93038 AND CHDORC = 'C' AND CHAFFT = 'B' ;
+UNION ALL ;
+SELECT datadate, chbatn, chseqn, chbrn, chisbr, chacct, chatyp, chtran, chamt, chcurr, chdorc, chafft, chefd6, chtell, chuser, chpst6, chtime, grp, chvarf, trtktn, branch, lmdate, lastmdate, group, deptcode, cifno, class_, doituong, ten_kyhan, tigia, phong, nhom ;
+FROM \\10.130.9.15\g$\_E\NIM_\cddhis_date_2018.dbf ;
+WHERE CIFNO = 93038 AND CHDORC = 'C' AND CHAFFT = 'B' ;
+UNION ALL ;
+SELECT datadate, chbatn, chseqn, chbrn, chisbr, chacct, chatyp, chtran, chamt, chcurr, chdorc, chafft, chefd6, chtell, chuser, chpst6, chtime, grp, chvarf, trtktn, branch, lmdate, lastmdate, group, deptcode, cifno, class_, doituong, ten_kyhan, tigia, phong, nhom ;
+FROM \\10.130.9.15\g$\_E\NIM_\cddhis_date_2019.dbf ;
+WHERE CIFNO = 93038 AND CHDORC = 'C' AND CHAFFT = 'B'
+
+
+P.KHTC xác nhận giao dịch - chittq
+
+P.KHTC Xác nhận giao dịch
+TRAN THI DIEM CHI
+
+SELECT CIFNO, ACCTNO, ACNAME, USERTD, TENP, 'TD' AS PH FROM \\10.130.2.10\d$\Common\dulieutho\DuLieuTho\data\common\td191124.dbf where cbal != 0 AND LEFT(ALLTRIM(STR(acctno,14)),5)!='31080';
+UNION ALL ;
+SELECT cifno, cifno as acctno, ACNAME, USERP USERTD, TENP, 'TC' AS PH  FROM \\10.130.2.10\d$\Common\dulieutho\DuLieuTho\data\common\tc191124.dbf;
+UNION ALL ;
+SELECT TMOCIF CIFNO, TMTREF ACCTNO, TMACNM ACNAME,USERBDS USERTD, TENP, 'TF' AS PH FROM \\10.130.2.10\d$\Common\dulieutho\DuLieuTho\data\common\tF191124.dbf;
+UNION ALL ;
+SELECT CIF CIFNO, SOSO ACCTNO, TEN ACNAME,PHONG USERTD,TENPHONG TENP, 'HDV' AS PH  from \\10.130.2.14\dbfsql$\hdv02_1_241119
+
+SELECT CIFNO, ACCTNO AS ACCTNO, ACNAME, USERTD, TENP, 'TD' AS PH FROM \\10.130.2.10\d$\Common\dulieutho\DuLieuTho\data\common\td191129.dbf where cbal != 0 AND LEFT(ALLTRIM(STR(acctno,14)),5)!='31080';
+UNION ALL ;
+SELECT cifno, cifno as acctno, ACNAME, USERP USERTD, TENP, 'TC' AS PH  FROM \\10.130.2.10\d$\Common\dulieutho\DuLieuTho\data\common\tc191129.dbf;
+UNION ALL ;
+SELECT TMOCIF CIFNO, TMTREF ACCTNO, TMACNM ACNAME,USERBDS USERTD, TENP, 'TF' AS PH FROM \\10.130.2.10\d$\Common\dulieutho\DuLieuTho\data\common\tF191129.dbf;
+UNION ALL ;
+SELECT CIF CIFNO, VAL(SOSO) ACCTNO, TEN ACNAME,PHONG USERTD,TENPHONG TENP, 'HDV' AS PH  from \\10.130.2.14\dbfsql$\hdv02_1_291119
+
+
+
+select * from \\10.130.2.10\d$\Common\dulieutho\DuLieuTho\data\common\td191130.dbf a,;
+\\10.130.2.10\d$\Common\dulieutho\DuLieuTho\data\common\tc191130.dbf b;
+where a.class_<>'I' and a.cifno = b.cifno and a.usertd<>b.userp
+
+
+http://10.53.2.187:8080/SignPlus/signsecurelogon.do?method=doLogon
+
+
+(94608, 94612, 94573, 94574, 72038, 93908, 5784438, 94366, 94508, 9642958, 11343593, 6759966, 94497, 94498, 65333, 3052396, 3006162, 94601, 94610, 70877, 93742, 75640, 278356, 278366, 278496, 283070, 5123493, 1285632, 94415, 2560186, 2636746, 684491, 2752346, 94538, 1416254, 819707, 4732954, 3890, 5240057, 4749657, 5090281, 5405450, 2505283, 358401, 940924, 6438428, 2486288, 6438496, 82778, 94535, 94405, 10463190, 466016, 12063734, 4354421, 7820333, 7820298, 2070077, 78962, 72029, 94389, 94395, 94401, 94409, 7131504, 5058854, 4459633, 1691576, 94492, 1148844, 1148833, 1176830, 1174616, 5338031, 3006754, 2852297, 2893652, 3208746, 580387, 1377354, 94526, 79243, 82922, 1765052, 447785, 94457, 94545, 94546, 93745, 93746, 93843, 77222, 72467, 94473, 2542895, 2950333, 65340, 3757047, 3593013, 78544, 94286, 94285, 1571369, 113881, 1300844, 1765539, 77281, 1291218, 93764, 278018, 94555, 72376, 72378, 1191492, 1163112, 348388, 7813412, 7811219, 7800015, 7806191, 8165461, 8147358, 82634, 77382, 94616, 1876186, 7061981, 8634022, 333491, 82641, 129502, 130265, 129336, 115859, 1169210, 65404, 94509, 94607, 11342978, 6694926, 4947688, 11340740, 11398767, 111898, 6558719, 3472089, 3472023, 1044525, 2672742, 1374201, 82921, 94109, 94287, 83152, 94591, 123055, 129298, 392138, 1776016, 94324, 73621, 94504, 79456, 1094244, 1086699, 1087883, 129544, 129324, 918154, 1765013, 1440500, 501038, 4465521, 4358389, 4407938, 3410210, 4486897, 1099887, 4319614, 5571904, 5571876, 71976, 75572, 3540, 1174588, 692099, 7195839, 273215, 275229, 94472, 2530882, 2390927, 1354901, 5029659, 94625, 94623, 5775972, 7869781, 1148823, 1142373, 133497, 8646850, 94422, 959511, 93743, 71764, 94543, 77854, 94459, 94462, 131798, 133920, 2357350, 2537714, 1315992, 77840, 93960, 76895, 2969818, 1728915, 3017577, 75330, 94430, 136079, 7198364, 569126, 269078, 93793,)	
+93794, 93795, 278008, 94418, 690226, 3195415, 3195397, 1564943, 115864, 115856, 75187, 94544, 5047793, 749893, 4764849, 94477, 5706418, 5707169, 7200024, 1511161, 1611085, 1328317, 3910722, 5682520, 2184058, 7132504, 7131350, 1788911, 3131486, 1587576, 3138013, 4482031, 3563283, 1176943, 270462, 2781011, 527056, 557793, 8646865, 5916039, 8653577, 8653385, 8661333, 8674769, 8674391, 7838610, 94402, 82632, 4446533, 4446488, 3994379, 93918, 72689, 93919, 94466, 7820249, 5145669, 1582275, 94602, 94603, 94604, 94320, 94576, 2887407, 2885086, 2653813, 94525, 94527, 75336, 763910, 824509, 825633, 826066, 282575, 821568, 94571, 1695225, 94593, 94565, 94566, 2780599, 456725, 2785748, 72061, 94423, 94427, 94426, 72069, 94424, 73596, 63164, 94561, 94562, 94563, 2371047, 2458903, 2458458, 2460153, 2460171, 2457962, 2457960, 2477064, 333626, 2141329, 2329949, 75636, 94537, 94632, 82886, 72719, 93942, 93957, 75337, 94486, 94487, 5571921, 1111578, 496333, 115876, 887788, 3031604, 3109003, 94478, 94481, 4957248, 56730, 82637, 94474, 94417, 1035431, 1034580, 1033987, 4422127, 94511, 72642, 4485731, 2641271, 2533187, 261820, 7149219, 6966749, 3070819, 7131589, 8808252, 8525552, 73535, 745743, 94547, 94548, 94499, 3211124, 5061134, 8632574, 9224032, 275219, 78542, 93804, 93803, 78546, 94572, 11414638, 11436878, 11391014, 11339642, 11344277, 10895451, 78541, 122634, 6717301, 7798851, 7814696, 3771416, 7196298, 4236022, 465525, 93801, 81832, 10726527, 94288, 94556, 1301068, 117839, 78547, 72035, 72721, 94110, 94111, 4891028, 10726531, 4103817, 5087882, 10719856, 10719812, 10726838, 10726948, 123035, 4069707, 5057142, 4766438, 63254, 94321, 94322, 81836, 94520, 72030, 116492, 2797343, 596065, 1857011, 3143895, 94564, 94558, 94559, 94552, 94599, 78562, 4446511, 4446459, 4135033, 4462806, 94400, 2996220, 93968, 77590, 93964, 271323, 7095605, 301756, 1178856, 332853, 378351, 115851, 93772, 81542, 378534, 93773, 115863, 80151, 82633, 58766, 94490, 72429, 1771444, 1818601, 678663, 78496, 4683050, 94496, 75333, 1691560, 572190, 1946944, 115855, 94516, 94517, 94628, 94633, 2781113, 718656, 2620436, 2879982, 2875544, 94483, 94484, 81557, 93780, 93781, 82926, 93909, 93910, 79299, 78543, 575054, 7145343, 94236, 4289958, 82852, 94620, 94621, 94531, 93969, 93970, 94510, 1176921, 1177053, 81558, 94369, 7806122, 7800100, 4359449, 5571963, 2609204, 4942982, 5571987, 123161, 122859, 122858, 94586, 94464, 1086522, 5384353, 3451984, 7814496, 7814413, 79536, 1587124, 4327512, 3612798, 6081445, 1291231, 1291232,
+	1291217, 82628, 81888, 2070126, 2002141, 72757, 2324785, 2326588, 93833, 4959988, 6438446, 6438364, 1234184, 1245531, 1245512, 1291219, 862389, 76917, 7852709, 115931, 3511470, 8632607, 93765, 93767, 94594, 6369356, 8102940, 118698, 347246, 359987, 94613, 3853030, 3852785, 5676389, 10686084, 1135202, 1232709, 3408014, 3385200, 1178787, 1564939, 6438434, 6438176, 3207154, 3713835, 6520817, 3481266, 566168, 6212079, 93741, 620242, 504521, 1839928, 2659749, 453591, 94501, 94540, 94542, 957910, 93750, 93751, 93752, 133492, 94455, 94584, 94582, 53769, 94585, 82442, 93755, 93756, 93757, 921927, 736530, 6438407, 72715, 3195378, 121031, 8808269, 8807341, 8807428, 8808178, 8808216, 94587, 94598, 94588, 94590, 94589, 94106, 94107, 94108, 996682, 996686, 1291237, 6822157, 75335, 82924, 82635, 82631, 2801193, 2789906, 94532, 94533, 94489, 71772, 999973, 94560, 72623, 6037609, 3848155, 3853994, 133927, 134587, 6892, 94493, 79534, 94634, 71978, 94635, 115853, 894293, 94368, 94580, 94581, 94615, 2560264, 77642, 93800, 7198258, 7208053, 7195142, 7179588, 6843284, 270979, 67607, 93789, 93791, 73525, 93792, 4347133, 7820508, 7820410, 7820474, 7097597, 8674419, 1805095, 66054, 644807, 4590000, 3028847, 94578, 127317, 94703, 1802388, 1279204, 93967, 821337, 93784, 93786, 93974, 7095574, 7095679, 93759, 93762, 329456, 824434, 61975, 94475, 82029, 93975, 66090, 77712, 94317, 72427, 1169226, 1169237, 1191550, 5677487, 5706399, 94624, 94629, 94627, 94626, 54540, 75334, 83217, 93763, 93807, 94575, 82630, 94407, 94539, 94609, 68806, 1177015, 1768869, 72690, 82776, 94476, 115850, 94323, 81883, 94605, 6429974, 287156, 323423, 288078, 129615, 3760421, 301394, 7810132, 3403208, 7845418, 58255, 1523330, 8673192, 7719517, 2761651, 643257, 94596, 94597, 79535, 82785, 7197038, 94606, 278362, 272687, 275222, 5836556, 11952173, 11952217, 11946571, 11543345, 6496936, 11970786,
+	12012835, 94162, 95248, 94507, 94465, 82645, 94469, 94471, 909559, 841642, 94463, 76222, 121247, 120896, 8633454, 8633614, 3431008, 8646835, 8632822, 5092966, 94600, 94521, 94522, 94523, 78995, 93753, 94325, 78410, 6438115, 6438465, 6438485, 6438077, 94524, 79170, 1034155, 1034122, 562166, 639524, 93797, 911661, 1162619, 1174631, 1168522, 10674007, 10666919, 10687381, 3074948, 10672735, 696576, 665134, 555717, 764983, 115910, 93965, 93966, 97047, 94528, 94518, 94519, 94403, 93778, 93798, 93758, 94431, 7798880, 7815131, 8856259, 129617, 129501, 1176601, 94513, 94514, 82636, 94454, 77661, 7806680, 7805508, 7811119, 8165019, 3487078, 94506, 342718, 73526, 94630, 94631, 4358405, 4361046, 1791962, 4388717, 1288533, 996703, 94551, 94553, 94554, 959588, 2981321, 94413, 94416, 81596, 73516, 93768, 2496494, 5075883, 8807517, 3396215, 8807545, 94569, 94570, 80165, 94370, 1100163, 7800216, 94163, 94161, 93783, 3817883, 3786998, 3853145, 3877990, 278683, 1194275, 385031, 7197169, 7208114, 7202078, 7189303, 2560219, 2553491, 2553469, 2560690, 996696, 996716, 996683, 108823, 4983955, 94515, 4737589, 4740035, 2947083, 1597037, 4809050, 4740024, 3403687, 1451404, 4190193, 4228186, 3888667, 7095531, 94617, 94618, 94619, 102277, 94419, 1304603, 1038534)
+
+	\\10.130.9.15\e$\_e\thanhtrachinhphu2007_2009 nam
+	
+	attrs="{'required':[('kh_vl','=','y')], 'readonly':[('state', '!=', 'draft'), ('state', '!=', 'khgdv')]}"
+	
+	SELECT a.*,b.phong ;
+	from D:\cauva\ProcessUser\2019-01-01\all_cdmast a , D:\cauva\Project\FILEGOP\hdv_dinhdang_2019.DBF b 
+	where a.cifno = b.cif AND alltrim(STR(a.acctno,9)) = b.soso
+	Program Error
+Cancel
+Suspend
+Ignore
+Help
+File '\\10.130.2.10\dulieutho$\dulieutho\data\dltho\tfphi2020.dbf' does not exist.
+
+
+	
+	7136504
+	31018000000164
+	
+	CA301TT
+
+	
+	4707377 CA601TT
+CA603FII
+
+
+231723
+http://erp.bidv.com.vn
+
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2019.310.dbf ;
+WHERE (cifno = 549049 ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+
+	
+'state':fields.selection([('draft', 'Nháp'), ('khgdv', 'GDV KH'), ('khksv', 'KSV KH'), ('qhgdv', 'GDV QHKH'), ('qhksv', 'KSV QHKH'), ('done', 'Hoàn thành'), ('cancel', 'Hủy'), ], 'Trạng thái',),
+
+1. chỉnh Tỷ lệ bán niêm yết (%) --> Chênh lệch giá niêm yết : 
+	công thức:
+	KH Mua: là lấy giá niêm yết hằng ngày (cột chi nhánh bán) - giá thỏa thuận với khách hàng  --> cột trong DB:[tigia_bds].MUATT
+		select max(lan) max_lan
+		from [dbo].[tigia_bds]
+		where ngay = '2020-01-06'
+
+		select top 100 lan, MUATT, *
+		from [dbo].[tigia_bds]
+		where ngay = '2020-01-06'
+		and lan = 1
+		and CURRCODE = 'USD'
+	KH Bán: là lấy giá niêm yết hằng ngày (cột chi nhánh Mua) - giá thỏa thuận với khách hàng
+	
+chuong trinh mua ban ngoai te	mbnt
+1. Thêm một trường giá niêm yết: mặt định sẽ lấy theo tờ lớn, giá trị chuyễn khoản cho trường hợp chuyễn khoản,  
+--> done
+2. Thêm một trường: tiền mặt hay chuyễn khoản mặt định là chuyễn khoản --> done
+4. Đẩy lại phải bắt nhập lý do --> done
+5. thêm tổng cộng: số lượng, lợi nhuận tại màng hình --> Done
+7. Thêm phần nhập giao dịch của DV3 (không cần kiểm soát duyệt) --> done
+8. Trường hợp nhập HSC cif là 99999999: nhập giống như khách hàng bình thường, nhưng không cần quan hệ khách hàng nhập. không cần kiểm soát viên khtc duyệt cho phép in phiếu khi Bé chi nhập --> done
+9. Xem lại phần hủy khi đã xóa giao dịch trên server --> done
+10. cif bỏ cấu phẩy (không nên bỏ) --> done
+11. ngày giao dịch có thêm giờ phút giây --> done
+12. gdv qhkh khi đẩy qua ksv thì không cho sửa bất kỳ cái gì --> done
+13. Chỉnh sửa phần quan hệ khách hàng thì bắt buột nhập phương thức thanh toán --> done
+14. khi khach hang vang lai thi phan nhap so chuong minh nhan dan chi bat buot tai luc quan he khach hang nhap -- Done
+15. Phương thức và Mục đích là bắt buột phải chọn mặt định để trống phần này bắt buột khi quan hệ khách hàng nhập -- Done
+03. hợp đồng khung sẽ được định nghĩa theo khách hàng do quan hệ khách hàng sẽ nhập
+06. Trạng thái cuối ngày hôm trước --> done
+18. Cài hạng mức cho phía kiểm soát quan hệ khách hàng --> done
+18. Tỉ giá chéo --> done
+17. trường hợp cif không có trong hệ thống thì lưu lại tên cho lần tiếp theo --> done
+18. Chỉnh sửa phần tỷ giá niêm yết khi Bán tại lúc quan hệ khách hàng chọn phương thức thanh toán thì mới chọn được đồng tiền --> done
+21. Phần tiền tương đương nếu là VND thì không hiển thị số lẻ chỉ tính số tiền không có số lẻ thoai --> done
+19. chuyễn thành file pdf --> để sau khi chạy ổn định làm
+16. Đang bị lổi khi đẩy lại thì tỉ giá niêm yết lấy giá trị là tiền usd cái này xem lại tại sao lại như vậy (trường hợp tiền tệ là đồng tiền khác)
+20. Cảnh báo các món tới hạn giống như chương trình cũ
+22. Thực hiện phần theo lô bảng kê --> đang chỉnh sửa phần chi tiết định nghĩa nội dung các cột thể hiện cho đúng --> done
+23. Thực hiện phần hạn mức theo số lượng duyệt vươt số lượng thì cần phải kiểm soát duyệt --> done
+24. chương trình cho tùy chọn hiển thị và phiếu in có thể cho chọn in số thập phân
+25. phần hiển thị bằng chữ số tiền theo số lẻ thì mới hiển thị 2 số sau thập phân như khi có nhiều hơn thì phần số tiền thì làm tròn lên còn phần số thì không thực hiện làm tròn.
+26. Thực hiện phần chương trình theo quy trình mới giao dịch viên sẽ thực hiện giao dịch sau đó gdv kế hoạch tài chính sẽ thực hiện duyệt và kiểm tra thông tin nhập đồng thời có thể nhập lại thông tin tỉ giá ret sau khi nhập xong thì đẩy kiểm soát viên duyệt sau khi kiểm soát viên duyệt thì quan hệ khách hàng mới có  thể in được phiếu giao dịch mua bán ngoại tê. sau khi in chỉ đưa giấy cho kiểm soát ký, kiểm soat quan hệ khách hàng không cần duyệt --> done
+27. Tỷ giá tất toán của phần quan hệ khách hàng thì không bắt buột, còn của khtc thì bắt buột nhập --> done
+28. Tỷ giá thỏa thuận thì khtc không được sửa, khtc chỉ được sửa duy nhất một giá trị là tỉ giá tất toán, lợi nhuận chéo thì tự chỉnh còn lại ra readonly --> done
+29. Hợp đồng khung không có thể có hoặc không? --> done
+30. Cảnh báo
+31. Thực hiện thêm phần tổng giá trị ngoại tệ hsc giao: USD và ngoại tệ khác. hai số liệu này được nhập từ danh mục, và được tính vào trạng thái dựa vào thông tin nhập này. phân giao là khoản từ đến khoản âm đến khoản dương nếu vượt ngoài khoản này thì cảnh báo
+32. Hiện thị các báo cáo: giống như tờ trình về nghiên cứu đề tài
+33. Thực hiện báo cáo tình hình mua bán ngoại tệ với tiền mặt cá nhân: sẽ thực hiện một bảng danh mục lựa chọn đồng tiền báo cáo và ngoài danh mục này là đồng tiền ngoại tệ khác--> tại sao giao dịch 100721	2020-05-11	BÁN       	AUD	2716.00 trong chương trình mới lại không có cần hỏi chi vấn đề này
+34. Thực hiện các báo cáo 
+35. cho phép chỉnh sửa ngày hiệu lực của mbnt
+36. phần báo cáo nghị quyết 11 và chỉ thị 01 thực hiện 3 tổ chức: cá nhân, tổ chức, và nội bộ (999999), D00 là HDV cuối kỳ USD trong báo cáo nhanh
+37. Báo cáo lợi nhuận theo quý thì phòng dựa vào giá trị phòng quản lý khách hàng của HDV 02
+38. Báo cáo doanh số: đang lệch so với kết quả tháng 07 của chi, đã file qua email ngày 12/08/2020 kiểm tra lại phần nội bộ tại lại không có giá trị (nội bộ là cif: 99999999)
+39. báo cáo lợi nhuận: trường hợp đồng tiền không có trong niêm yết của BIDV hội sở chính thì lấy tỉ giá tại chổ giao dịch * số lượng / Tỉ giá trung tâm của ngày cuối tháng (chi gửi file chi tiết các lợi nhuận của tháng 7 để đối chiếu)
+40. Làm thêm phần báo cáo doanh số theo phòng và theo tiền tệ theo mẫu chi gửi (suy nghĩ lấy theo chuong trình cũ)
+
+
+
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2019.310.dbf ;
+WHERE (cifno = 549049;
+	) AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G')
+	
+	133532
+
+chương trình giao nhan chung từ`
+1.phần swift có 2 loại file file oo2, và oo3 chỉnh thành 2 lần import --> 
+2 trường hợp dữ liệu trắng thì chỉ cần dấu check để xác nhận là không có dữ liệu tại ngày hôm đó không cần import --> 
+3.thêm phần các phân hệ không có báo cáo:
+  Thì cho phép một giao dịch viên xác nhận là có chứng từ hay không nếu sau khi đã xác nhận có thì liệt kê trong bảng báo cáo là X tại cột P của file 
+	báo cáo
+4.Trường tại một phân hệ của một gdv mà không có báo cáo vẫn cho phép nhập số lượng chứng từ và sẽ có số lượng báo cáo  = 0, cho phép nhập dùm một user khác
+5. BDS tạm thời cho nhập số chứng từ số báo cáo từ BDS chưa tính --> phần này cũng nhập chỉ lấy danh sách các đơn vị cần nhập thôi bằng hoặc có thể import từ file
+6. Fashe 2 sẽ làm thêm phần link với chương trình bổ sung chứng từ
+7. cách xử lý số liệu cho trường hợp user thuộc phòng giao dịch
+8. Làm thêm chức năng cho phép định nghĩa nhân viên cần in báo cáo
+9. thực hiện mẫu mới theo file 20200618...
+	Chỉ cần một lần import file vào sẽ có đủ thông tin tất cả phân hệ sau đó các gdv sẽ thực hiện nhập vào chương trình từng số lượng tương ứng.
+   --(Thực hiện phần cấu hình sẽ thêm mặt một use nào đó không có trong bảng import mà được thêm vào báo cáo đi với phân hệ tương ứng cần định nghĩa)
+   Thực hiện cho phép nhập thêm một dòng đối với giao dịch viên có phân quyền tổng hợp chứng từ có thể thêm vào một dòng bên dưới tổng kết các giao dịch   
+  --> thực hiện đến phần tạo map dữ liệu ứng dụng sang từng phân hệ báo cáo. bây giờ đến phần thực hiện xử lý xác nhận dữ liệu import vào từng bảng của phân hệ
+10. Thực hiện thêm phần chương trình ứng dụng "Loại giao dịch" -> "CT Khác" nhập cái này sẽ vào cột khác của báo cáo chứng từ Khác
+danh bên trung tâm miền: danhtq	zendesk
+6925.00
+9480.00
+120.00
+125.00
+500.00
+
+tỉ giá từ trang trung ương:
+bidvportal -> ban kinh doanh vo và tiền tệ --> dữ liệu thị trường --> tỉ giá
+
+3141730
+2636746
+1. Với file ngày 20.1, Với nội dung các lý thuyết này thì những dữ liệu sẽ thu thập tại BIDV thì anh sẽ thu thập bằng phương pháp nào và cách xử lý các dữ liệu thu thập thì anh sẽ phân tích như thế nào. Anh trình bày thêm vào trong đề cương ở mục phương pháp thực hiện đề tài thực chi tiết.
+2. Đề tài chọn phân tích rủi ro các năm 2017, 2018, 2019. Vậy phương pháp thu thập với các dữ liệu chuỗi thời gian này có khác nhau hay không, anh đề cập thật chi tiết ở phần đề cương luôn nhé.
+
+chương trình FTP mới data
+\\10.130.9.63\Sharedata\1. P.Ke hoach tong hop\13. DU LIEU FTP HANG NGAY 2020\THANG 2
+I các báo cáo
+Public Folders ‎> Ungdung_ToanNganh ‎> Chương trình áp giá FTP theo kỳ hạn tái định giá/kỳ hạn thu hồi gốc ‎> Report ‎> Báo cáo tĩnh‬
+Báo cáo truy vấn FTP chi tiết hằng ngày
+1. Thực hiện import dữ liệu từ cornogr tất cả phân hệ
+ dd: 80.000 thực hiện theo cơ chế import table theo tháng cứ qua tháng mới thì tạo mới một bảng lưu data, 
+ cd 15.000, gl 1000, cc: 1400, ln 7000, thực hiện phần import theo phân hệ tự tìm ra bảng đúng 
+2. test chéo các tổng group GL max erp, hoặc erp của mỹ
+
+II giá FTP mới
+3. bảng giá FTP mới: Public Folders ‎> Ungdung_ToanNganh ‎> Chương trình xác định giá FTP mới 2018 ‎> Báo cáo‬ 
+4. Thực hiện import file và đưa file vào thư mục trước đã rồi tính -- > đã thực hiện xong phần lấy ngày datadate --> tiếp tục đang kiểm tra phần tạo cây thư mục theo định nghĩa ngày tháng năm cho đúng?? kieemr tra datadate kieu la datetime
+-- đã làm tới phần thêm phân hệ đang chuẩn bị kiểm tra lại phần phân hệ lấy từ excel có nhập đúng không? -- > done
+-- đã làm xong phần code chuẩn bị test chức năng import vào hệ thống. --> done
+
+III.kiểm chuẩn
+1. giới thiệu -->các hoạt động khác --:> đảng --> nhấn chi tiết từng bài thì bị lỗi 
+2. thực hiện cập nhật logo
+3. thay đổi khai báo, thêm phần xác nhận khai báo ở admin.
+4. mã đơn vị 10040 bị trường hợp khai báo tên hóa chất nhưng không nhảy vào hệ thống admin. 
+	thông tin đăng ký tên hóa chất là: grifols.
+5. phần nhập tên hóa chất hiển thị danh sách hóa chất từ admin cho phép chọn
+6. 10260, 10069, 10264
+7. kiểm tra khai báo thông tin của đơn vị không đang ký thoogn số được: 10048/2 p: 10048/2
+8. Kiểm tra lại tại sao một số trường hợp đăng ký thiết bị mặt định của chương trình khác thì mang id thiết bị của một chương trình khác có thể là do lúc set giá trị mặt định tìm không thấy thiết bị mà lấy đại một thiết bị nào đó để đăng ký cho chương trình đó
+9. thực hiện thêm phần mã đăng ký của reqas, và kết quả đơn vị chuẩn chổ thông số mode thể hiện các cấp 
+10. phần của chị Bảo tích phí
+Đang thực hiện đến phần tính lại điểm cho phần chương trình pcr_dl
+mới ghi được câu sql cập nhật thành 0 điểm để bắt đầu tính điểm, cách tính điểm là thực hiện tính điểm nếu tồn tại một cấp thỏa điều kiện thì tính điểm là 1 cho nên chỉ tính những đơn vị có điểm là 0
+11. Thực hiện phát hiện một số lỗi phát sinh như:
+	- Thực hiện chưa điều chỉnh đúng phương pháp, thiết bị so với ran dox 
+	- Thực hiện cảnh báo các thông số mà chưa định nghĩa cấp mode
+	- Thực hiện xuất thông báo các thông số mà chỉ không có xác nhận đối với cấp mode
+12. Nhóm máu đơn vị nhập kết quả không in được phần nhập kết quả	
+IV chương trình thuế
+1. Mã số thuế cho chương trình lương --> done
+2. Phần chương trình PCR khi đổi thiết chị đăng ký hoặc xóa thiết bị đăng ký thì không thể đổi tên bảng phân tích thành máy 1 chổ này phải xem lại làm sao cho đổi khi thiết bị đăng ký tại máy 1 hoặc xóa đi thì cũng phải cập nhật bảng phân tích luôn, kiểm tra lại đơn vị 10061 của HBV không đổi được tại đợt 1 phần thiết bị đăng ký
+thực hiện cho các phòng có thể tìm kiếm theo ngày để tải file về
+
+chương trình phiếu bảo trì
+1. làm phần sort theo số serial của phân nhóm thiết bị
+
+/////////////////
+*****chương trình làm phần hợp đồng đến hạn: ****** ?/
+1. trước khi đến hạn 1 tháng hoặc 2 tuần sẽ gửi email đến lãnh đạo phòng, hoặc người được chỉ định thông báo nhắc hợp đồng đến hạn
+2. thông tin cần quản lý: 
+	- mã tài sản (tự gõ vào) bình thường ký hợp đồng mới thì đến hạn thanh toán thì Trâm sẽ tạo mã tài sản đầu tiên thì mới có mã tài sản còn gia hạn thì mã tài sản không thay đổi: qui trình: quản lý các hợp đồng theo mã tài sản 1 hợp đồng chỉ có một mã tài sản ngay thời điểm ban đầu nếu chưa có mã tài sản thì phòng tchc để trống không cần nhập, sau đó đưa lên Trâm thì trâm sẽ nhập mã tài sản này vào. --> không bắt buột
+	- tên tài sản: chỉ cần nhập vào thời điểm tchc nhập: bắt buột nhập
+	- địa điểm: cần nhập vào thời điểm tchc nhập: bắt buột nhập
+	- chi phí thuê: là số được gán theo từng hợp đồng phục lục lấy giá trị dựa theo ngày max của phụ lục 
+	- kỳ hạn thanh toán: thanh toán hàng tháng hoặc hàng quý hoặc 6 tháng, hoặc năm
+	- số hợp đồng: cần nhập vào thời điểm tchc nhập --> bắt buột nhập
+	- thời hạn hợp đồng: cần nhập vào thời điểm tchc nhập, có nhiều phụ lục gia hạn theo thời gian từ ngày đến ngày mỗi phụ lục có đính kèm 1 file,
+	từ ngày đến ngày tại phụ lục sau khi xác nhận sẽ được đưa lên thời điểm đến hạn của hợp đồng chính lấy giá trị max của đến ngày các phụ lục
+	- thông tin liên hệ: đổi được
+	- ghi chú: không bắt buột
+	* chi tiết các phụ lục sẽ nhập các thông như sau:
+		- từ ngày
+		- đến ngày
+		- phí thuê
+		- sô phụ lục
+		- file đính kèm
+
+* thông tin gửi email bao gồm:
+   - những hợp đồng đến hạn trong vòng 2 tuần, những hợp đồng nào đã xử lý đến hạn thì sẽ không nhắc nữa --> cách làm vào tại chi tiết các mã tài sản nhấn nút xác nhận.
+   Các thông tin gửi:
+		1. Mã tài sản
+		2. Tên tài sản
+		3. ngày đến hạn
+		4. số hợp đồng
+		5. số phụ lục (nếu có)
+
+làm tới phần giá các trường file py header còn file xml chưa chỉnh các trường mới  chưa làm phần đetail
+
+31082000525510
+
+-----------------------------------------------------------------
+****************************************************************
+*****các ý kiến của chi nhánh:**********************************
+1. lấy dữ các phân hệ giao dịch bằng báo cáo tĩnh giống như phần dữ liệu gốc: 
+ dddhist (đã có nhưng chưa hoàn chỉnh), x1phis, cddhis_date, GLHIST_ERP (đã có), glhist, tfhist
+2. cho phép lấy dữ liệu một lần trên 50.000 dòng tại báo cáo động cụ thể là 100.0000 dòng, vì các báo cáo tĩnh khi nhấn tìm kiếm thì được như khi xuất file excel thì bị lỗi vượt quá 50.000 dòng.
+3. Thực hiện xuất được báo cáo dạng CSV dạng data phẳng dữ liệu chứ hiện tại dữ liệu bị chổ không có dữ liệu cho các nhóm dữ liệu cùng tính chất,
+Bên cạnh đó báo xuất định dạng csv nhưng khi xuất ra là dạng file xls.
+4. báo tĩnh liệt kê giao dịch tiền vay đề nghị bổ sung thêm số lhseqn, lhgrup, lhaxtc, lhoods (nhóm nợ hạch toán cân đối)
+	
+-----------------------------------------------------------------
+****************************************************************
+chương trình phân loại nợ:
+1. duong dan chua phan loai no co cic
+	\\10.130.2.15\sharedata$\QLRR\Public\07.Bao cao\Bao cao 493 & TT02 PLN & Trich DPRR\2019
+		\\10.130.2.15\sharedata$\QLRR\Public\01.Bao cao\Bao cao 493 & TT02 PLN & Trich DPRR
+		
+	\\10.130.2.15\o$\PUBHCM\ShareData\QLRR\Public\01.Bao cao\Bao cao 493 & TT02 PLN & Trich DPRR
+2. Đang làm phần đưa dữ liệu CIC vào và xác định lại nhóm nợ theo CIC
+3. Thực hiện đối chiếu nhóm nợ và phân loại nợ từng khách hàng
+--- đang làm phần dữ liệu để nhập file chi tiết các đơn vị thay đổi nhóm so với kỳ trước ( mới đổi tên mà chưa thay đổi thông tin column chưa làm gì hết file xml dv_pln_kqxl_detail_tdoi_nhom.py) --> đã thực hiện xong định nghĩa đối tượng file py, xmnl đã cài xong module --> giờ chuẩn bị làm tiếp tới phần xác nhận đưa vô đối tượng này và hiển thị trên giao diện sau khi xác nhận tính nhóm nợ (nó sẽ cập nhật được tại lúc điều chỉnh và xử lý nhóm nợ)
+Phân loại nợ đang sai khi khách hàng cho trường hợp ngắn hạn nếu tháng trước có nhóm nợ mà tháng này quá hạngthì lấy nhóm nợ cao nhất tại tời thang này với htangs kia
+4. Phân loại nơ phải có 1 trong giá trị: dư nợ, lãi, lãi phạt
+5. những trường hợp cbal và lãi nếu cùng bằng 0 sẽ để nhóm 1
+-----------------------------------------------------------------
+****************************************************************
+chương trình quản tài sản máy móc
+1.	Phòng nhận điều chuyển tài sản không kiểm soát được --> done
+2.	Các lệnh nhập/xuất/điều chuyển chưa được lãnh đạo duyệt --> gdv:nhập rồi in --> sau đó ksv thực hiện hoàn thành để kết thúc quá trình điều chuyễn tài sản
+3.	Sau khi thực hiện điều chuyển tài sản cho phòng sử dụng, trạng thái của máy vẫn còn ở kho chung chi nhánh. --> hiện tại tài sản được qui định tại phòng chứ chưa thực hiện đến kho của từng phòng.
+
+
+/////////////////
+*****Thu phí bảo lãnh định kỳ: ****** của KHDN4
+- yêu cầu: thường phát sinh các bảo lãnh tạm ứng mỗi lần đợt thi công một lần thu phí bão lãnh
+	+ doanh nghiệp muốn thu đúng theo thực tế hàng tháng dựa theo giá trị thực tế của bão lãnh
+    + Thương thu vào ngày 20 hàng tháng tuy nhiên đang bị sót hoặt thu thiếu hay quên.
+	+ Ví dụ KH A ngày 21/04 phát hành một bão lãnh trị giá 100 tỷ khách hàng đề nghị thu phí định kỳ hàng tháng QHKH sé đề xuất kỳ đầu tiên thu phí từ ngày phát từ ngày 21/04 đến hết ngày 20/05 định kỳ các ngày tiếp theo sẽ thu theo hàng tháng. 
+		. đến ngày 20/06 sẽ thu phí trước bl 100ty từ ngày 21/06-20/07
+		. Dựa theo giá trị thực tế của bão lãnh ví dụ đến ngày 10/7 giá trị bão lãnh còn 80 tỷ DN đề nghị tu chỉnh (sẽ không không trả lại cho khách hàng phần đã thu nếu tu chỉnh tăng thì sẽ thu thêm phần giá trị tăng cho đến ngày 20 của kỳ gần nhất). 
+		. đên ngày 20 hàng tháng chương trình sẽ thông báo QHKH có thu phí cho kỳ 21/7-20/08 thu phí 80ty
+		trường hợp đến ngày kỳ cuối cùng chỉ tính phí bão lãnh cho đên ngày hết hạn chứ không phải là ngày 20 hàng tháng
+	+ thời điểm qhkh thực hiện thì chưa có số ref có số ref số ref sẽ được tạo khi qttd thực hiện thì mới có.
+	+ từ số ref sẽ link với giá trị thực tế còn lại là bao nhiêu luôn từ file TF sẽ có giá trị bão lãnh thực tế
+	+ thông tin thể hiện:
+	  . số ref
+	  . ten bão lãnh
+	  . ngày phát hành
+	  . ngày đến hạn
+	  . giá trị bão lãnh
+	  . tên đơn vị thụ hưởng
+	  . cifNO
+	  . tên khách hàng
+	  . loại kỳ thu phí (định kỳ hàng tháng / một lần duy nhất)
+	 + công thức tính phí:
+	    tổng số ngày thực tế * giá trị bão lãnh * mức phí bão lãnh / 365
+		(nếu nhỏ hơn 500K thì thu mức tối thiểu 500k)
+		- mức phí bảo lãnh mặt đình lấy theo lần cuối cùng của khách
+		- nên áp dụng mức phí theo lần nhập phát hành bão lãnh
+	+ trường hợp ban đầu thì thu phí một lần nhưng sau đó tu chỉnh giá trị bl thì chuyễn sang thu phí định kỳ trên phần thay đổi 
+	+ có trường hợp thu phí định kỳ mà thu nhiều kỳ trong một lần (có thể xảy ra thu trong các tháng giữa kỳ)
+	+ trường hợp hết hạn bão lãnh thì hệ thống chỉ chuyễn đổi trạng thái và có thể cho phép tu chỉnh gia hạn bão lãnh
+	+ Trường hợp lấy danh sách các bảo lãnh dựa vào file 
+            blanh_thanh_toan = """select sum(a.tmbosa * b.ti_gia) tin_dung_bl 
+            from dlg_tfmast_month_nb a 
+            left join dv_ti_gia b on a.datadate = b.datadate and a.tmbccy = b.curtyp 
+            where tmdltp = 'PT' and a.datadate = '%s' and a.tmocif = %s """ % (datadate, cifno)
+			31036000509841, 31036000511246
+			blanh_khac = """select sum(a.tmbosa * b.ti_gia) tin_dung_blkhac 
+            from dlg_tfmast_month_nb a 
+            left join dv_ti_gia b on a.datadate = b.datadate and a.tmbccy = b.curtyp 
+            where a.tmpdtp = 'BG' and a.tmdltp not in ('CK','PT') and a.datadate = '%s' and a.tmocif = %s """ % (datadate, cifno)
+			31036000500839 hết hạn 5/8
+	+ Trường tmexpj là ngày hết hạn của bảo lãnh
+	+ thực hiện phát hành mới thì đã làm rồi
+	+ còn phần thực hiện thay đổi điều chỉnh và thực hiện lập phiếu thu theo định kỳ
+4. đề xuất phát hành bảo lãnh: cho phép điều chỉnh được ngày thu phí lần đầu tiên.
+5. Quản trị sẽ nhập số ref khi hạch toán phát hành bảo lãnh (bắt buột phải nhập số ref)
+6. Phiếu thu đề nghị thu phí định kỳ: đổi nguyên tệ thành quy đổi, thêm cột số phí sau cột khoản thời gian, bỏ cột đồng tiền
+7. Biểu phí chung cho tất cả khách hàng trong trường hợp tối thiểu hiện tại là 500,000	
+8. Thực hiện thêm phần tu chỉnh bảo lãnh
+	Thực hiện đến phần add danh sách các bảo lãnh cần thực hiện thu phí: đến phần lấy loại bảo lãnh và mức phí: mức phí được lấy theo nguyên tắt ưu tiên theo lịch sử tài khoản trước, nếu không tìm thấy thì tiến hành tìm trên cif nếu có tồn tại thanh toán nào không nếu có thì lấy mức phí đầu tiên cuối cùng, nếu không có thì set mặt định là 0.5%
+	
+	đã làm đến phần lấy các dữ liệu gốc về tại sao lại không thành công cần kiểm tra lại tại sao lại lấy không được
+	dlg_tfmast_month_nb
+/////////////////
+Chương Trình COVID
+1. Thực hiện đến phần add các lịch trả nợ vào chi tiết tại mục thanh toán để tiến hành thực hiện phân bổ số tiền vào cho từng tháng	  
+đã định nghĩa xong phần các thuộc tính của file import chưa định nghĩa trong object header và menu, file xmle import open erp
+2. công văn 1326
+31082000753029
+
+1/ thực email nhắc chưa kiểm tra file import ftp mới ==> done
+
+/////////////////
+CHƯƠNG TRÌNH HỖ TRỢ BÁN BUÔN:
+1. thời hạn: thêm câu ví dụ: thời hạn: 75 ngày từ ngày "ngày giải ngân"  -> done
+3. kiểm tra lại cif này tại sao lai không có tài sản đảm bảo: 97946 hiện tại đang có các hơp đồng tiền gửi và sổ tiết kiệm --> done
+4. Kiểm tra cif: 4777549 không thông tin tài sản của bên thứ 3 --> done
+6. Phần in danh sách tài sản đảm bảo nếu không muốn in ra thì chọn vào dấu không in tài sản đảm bảo, và khi lần đầu thực hiện thì lần kế tiếp sẽ nhớ cách chọn này nếu muốn thay đổi thì chỉ cần chọn lại --> done
+7. Thực hiện thêm phần quản lý công trình cho phép import, kiểm tra lại việc in các công trình gần nhất --> done
+13. Hạn mức hợp đồng không được nhập dòng trống tự xóa đi --> done
+10. kiểm tra lại chổ chọn in công trình khi không chọn mà vẫn in ra --> done
+14. Phần tích chọn để in công trình thì không được nó vẫn in tất cả --> done
+15. Phần công trình nếu tại chi tiết đã có rồi thì không thực hiện gì cả còn chưa có thì import vào không thực hiện xóa đi cái này phải cẩn thận nhé --> done 
+8. Đề xuất chỉ được xóa khi chưa có sự xác nhận của gdv qhkh --> done
+9. không cho nhập lùi ngày --> done
+16. Thêm phần "bảo lãnh bảo hành" vào danh mục cáo loại bảo lãnh --> done
+18. Cập nhật giá trị thu nợ từ phần thu nợ qua phần giải ngân --> done
+31. thu nợ không cho hiển thị các khế ướt hết hạn và đã tất toán (hết dư nợ và hết lãi, phạt thì sẽ không hiển thị) --> done
+27. Lãi suất bắt buột phải nhập là số và bắt buột phải nhập --> DONE
+28. Sản phẩm, mục đích, lãi suất, mã mục đích, mã sp, thời hạn, biện pháp bảo đảm: bắt buộc nhập --> DONE
+29. Chứng từ trong phần chi tiết các món bắt buộc phải nhập ít nhất một dòng, và các trường tên đơn vị thụ hưởng, số tiền, mục đích bắt buộc phải nhập --> done
+32. cho phép thu trích  thu nợ từ nhiều tài khoản thanh toán, (trường text nhập cho tối đa nhiều ký tự) --> không làm
+30. Phần tổng dư nợ loại bỏ đi trung dài hạn --> kiểm tra lại --> đã thực hiện --> done
+37. phiếu phê duyệt thay triệu VNĐ thành "đồng" --> done
+17. Cho phép KSV xóa công trình. --> done
+20. Tài sản đảm bảo nếu không tìm thấy thì lấy file của ngày trước một ngày nữa --> done
+37. thực hiện phần ngày định giá lại và ngày hết hạn đảm bảo sẽ lưu lại lần cuối cùng từ danh mục tài sản đưa qua --> Done
+11. Ngày đáo hạn của khế ước chưa tự nhảy theo thời gian của vay của đề xuất --> Done
+34. ngày đáo hạn của khế ướt được tính theo công thức của ngày giải ngân +  với giá trị của thời hạn được nhập từ y kiến kh --> Done
+21. Giấy giải ngân chuyễn đổi trường mục đích thành danh mục có thể lựa chọn cho phép qhkh nhập vào chọn cho lần lần kế tiếp -> Done
+36. Trường hợp không có tài sản đảm bảo ở phiếu thẩm tra thì thể hiện là "Khôn --> done
+5. trong trường hợp một món thì phần in chứng từ kèm theo thì bỏ dòng món 1 đi vì chỉ một món nên không cần --> done
+33. Kiểm tra vược hạn mức cho từng dòng tối đa nếu vượt quá thì không cho đẩy duyệt con số còn lại bắt buộc lớn hơn số của lần giải ngân --> done
+41. tỉ lệ tài sản đảm bảo nhân thêm 100 để ra phần trăm. --> done
+42. Nếu có về tài sản đảm bảo ở phiếu thẩm tra trang 2 phần tài sản đảm bảo nếu không có tài sản đảm bảo thì bỏ luôn dòng 	Những điều kiện khác về tài sản đảm bảo (nếu có): Phù hợp --> done
+75: 721 cường hướng dẫn --> done
+76: Hạn mức tính theo giải ngân thu nợ của tại bước cán bộ quan hệ nhập vừa đẩy duyệt cho lanh đạo là được --> done
+78: Các khoản bảo lãnh TF có ngày hết hạn tmocif = 94435 AND tmtref = 31036000468957 tmexpj đã hết hạn 30/08 nhưng vẫn tính vào ngày 31/08 -> done
+79: Tai san dam bao cho them co cho nhap de phan tai san  -> done
+80: Them phân ô nhập điều kiện tính dụng ở phần điều kiện tính dụng bão lãnh cho phần bảo lãnh và vay luôn --> done
+67. tài sản đảm bảo chọn in tất cả --> done
+69: kiểm tra lại cif: 7048015 tại sao chổ nhập hạn mức lại có giá trị false --> chỉnh sửa tất cả  trường hợp nếu copy dữ liệu qua là FALSE thì chuyễn thành rỗng (ví dụ các chổ phần quản trị tab quản trị nhập duyệt) --> done
+70: Chỉ thực hiện đẩy duyệt khi nhập đầy đủ các thông tin của yêu cầu khách hàng --> done
+71: Mục đích vay trong phần phê duyệt thẩm tra, vào phần tài sản nhu hình điện thoại --> done
+72: Ủy quyền hồ sơ không được lưu --> done
+12. Không biết user nhấn như thế nào mà nó tính luôn cái phát vay của lần giải ngân đó luôn nên khi tính ra kết quả nó bị double giá trị file giải ngân --> done
+62. Thực hiện cho vay USD --> done
+40. kiểm tra lại chổ kiểm tra tổng hạn mức --> done
+19. Phần tài sản ưu tiên phải trừ đi dư nợ trung dài hạn và tài sản đảm bão cùng trừ bằng với dư nợ trung dài hạn --> done
+38. Thực hiện lấy dữ liệu từ ODS
+	+ File CFCOLD: Public Folders ‎> Ungdung_ToanNganh ‎> BIDV-ODS Báo cáo thay thế dữ liệu gốc ‎> Chi nhanh ‎> Báo cáo tĩnh ‎> Báo cáo tài sản đảm bảo‬ > Báo cáo chi tiết các tài sản đảm bảo của KH: không tìm thấy mã tài sản 3583999 tài ODS nhưng có ở DLG
+	+ DDHIST: Public Folders ‎> Ungdung_ToanNganh ‎> BIDV-ODS Báo cáo thay thế dữ liệu gốc ‎> Chi nhanh ‎> Báo cáo tĩnh ‎> Báo cáo giao dịch‬ -> Báo cáo Giao dịch tài khoản thanh toán
+	+ lOANMONTH: Hiện tại đang thiếu các khách hàng có status = 8 cần lấy thêm các thông tin khách hàng này
+	   Public Folders ‎> Ungdung_ToanNganh ‎> BIDV-ODS Báo cáo thay thế dữ liệu gốc ‎> Chi nhanh ‎> Báo cáo tĩnh ‎> Báo cáo tiền vay‬ > Báo cáo dư nợ vay khách hàng Chi nhánh 31082000783123 dlg có trong tháng 5 vì tháng 5 đã tất toán. nhưng tháng 6 thì bên ods vẫn xuất ra?? xem tháng 7 có còn các khoản này nữa không?	   
+	+ DDMAST: thì lấy ở Public Folders ‎> Ungdung_ToanNganh ‎> BIDV-ODS Báo cáo thay thế dữ liệu gốc ‎> Chi nhanh ‎> Báo cáo tĩnh ‎> Báo cáo tiền gửi‬ >	Danh sách chi tiết khách hàng tiền gửi --> phần này thì chỉ xuất được hàng 50,000 nên rất hạn chế chỉ filter được khách hàng có số dư lớn hơn 5000000 thì lúc này mới xuất được file
+	+ Thấu chi: Public Folders ‎> Ungdung_ToanNganh ‎> BIDV-ODS Báo cáo thay thế dữ liệu gốc ‎> Chi nhanh ‎> Báo cáo tĩnh ‎> Báo cáo tiền vay‬ > Báo cáo thấu chi --> phần này thì lấy hết được thông tin thấu chi của chi nhánh
+	+ Thiếu file TFMaxmonth: 
+			mã loại sản phẩm TF tương đương với trường tmpdtp
+			Kiểu sản phẩm tương đương với trường tmdltp --> keo dữ liệu động từ IE
+	+ file 210620CFCINS.310 xem ngày hết hạn bảo hiểm
+49. Ngày đến hạn tài sản và ngày định giá lại chưa lưu cho lần tiếp theo --> done
+42. bảo lãnh vay vốn không tính vào hạn mức: 31036000439425, tmdltp = RG, Tất cả bảo lãnh đều không tính vào hạn mức --> done
+43. Bảo lãnh dựa vào ký quỹ từ tài khoản tiền tửi thanh toán dựa vào cột: dpdpos tại file TF có giá trị hay không giá trị này là giá trị ký quỹ sẽ được trừ đi trong tổng hạn mức sử dụng ví dụ bl 1ty ký quỷ 600tr  thì còn lại 400 dùng hạn mức --> done
+44. Số AA của khách hàng tìm cách lấy từ hệ thống --> done
+46. Số dư Hạn mức tín dụng còn lại được sử dụng: 2,425 triệu đồng phiếu phê duyệt ngân hàng số dư chưa đúng --> done
+52: thực hiện thanh toán LC khi là đồng ngoại tệ thì có nhân thêm quy đổi với tỷ giá và đồng thời cộng thêm dung sai để ra hạn mức --> done
+đang làm tới chổ in phiếu phê duyệt ngân hàng phần quản trị
+58: cho phép chỉnh sửa ngày định giá gần nhất --> done
+74: lưu ý khác thẩm tra hồ sơ giải ngân để dưới cái bảng tài sản, thêm mục đích vay vời hồ sơ chứng từ vào hồ sơ giải ngân thẩm tra phần quản trị --> done
+84: Ngày hợp đồng tại sao lại lúc có lúc không ?? nó không lấy được từ hợp đồng --> done
+85: thêm phần ý kiến trình của quản trị tính dụng phần thẩm tra hồ sơ giải ngân --> done
+82: Thêm phần ý kiến trình vào hồ sơ giải ngân --> done
+56: Giải ngân theo ngoại tệ: Ngô han thêm phần lấy tỉ giá của ngày hôm trước.  --> done
+66: thêm cam kết khác vào mục khoản vay giành cho quản trị hồ sơ thẩm tra giải ngân --> done
+63. Phần giấy phê duyệt cho phép nhập không đồng ý số thứ tự, đồng ý theo số thứ tự (), số tiền vay  -->done
+55: thêm phần nội dung trình phần bảo lãnh --> done
+50: cifno 94435 chưa thể hiện thông tin bảo lãnh thanh toán đúng nó chỉ có 195 triệu thôi --> done
+51: giá trị Bảo lãnh thanh toán được tính cho lần giải ngân này đang bị sai khi thuộc bão lãnh khác --> done
+15. Phần đxuất bảo lãnh sau khi có phiếu đề xuất bảo lãnh thì qhkh thực hiện in phiếu đề xuất đồng thời in phiếu thư bảo lãnh tạm thời chỉ làm cho in phiếu trường hợp của ngân hàng. sau đó mang lên quản trị  --> done
+26. Phần bảo lãnh lúc in thư thì có một phần là số hợp đồng, thì hợp đồng này là số hợp đồng của từng dòng chi tiết của thư bảo lãnh đó --> done
+96: thực hiện phần tính giải ngân thu nợ phải trừ là khoản trung dài hạn ví dụ 546088 chăn nuôi việt thắng bị lấy sai giải ngân thu nợ --> check lại cho nay nhe gọi Vĩnh  -> done
+61: Trường hợp gn = 95% thu nợ tờ trình khách hàng: hùng vương: 442693, An giang, V Thắng Long An. Ngày hiệu lực của tính thu nợ phần trăm so với giải ngân  -> done
+88: hồ sơ chứng từ qttd đang hạn chế số ký tự cần nới rộng thêm --> done
+89: Thực hiện danh mục tên khách hàng và địa chỉ cho đúng với hiện tại --> done
+90: giấy đề xuất thu nợ hiển thị đúng tên là phòng GDKH thay vì DV1 như hiện tại còn tên phòng thì để thành KHDN1, ..  -> done
+101: Thực hiện thêm phần nhập số phí phần bảo lãnh như hình file word: "file them so tien phi khu mau thu la khac ngan hang.docx" --> done
+102: bão lãnh 95619 sao có khoản lưu ý khác có phần lưu ý khác chung cho quan hệ khách hàng, có phần lưu ý của khách hàng như hình file chụp năm dưới chổ "hạn mức còn sử dụng" và phần ghi chú chung của bộ phận quan hệ khách hàng -->done
+112: phiếu thẩm tra hsgn sua lai PHẦN CÁC MỚN BẰNG CHỮ, ĐỘ RỘNG CÁC THỐNG NHẤT CHO HẸP LẠI, có dấu 2 chấm --> done
+31. (Khi tính giá trị tỉ lệ tài sản đảm bảo dựa vào bảng tỉ lệ tính theo công thức
+   (tổng (tài sản (i) x tỉ lệ (i)) - dư nợ TDH)) / Tổng (dư nợ nh + lc * tỉ lệ + bltt * tl)
+    (Tỉ lệ được lấy theo bản định nghĩa trên hệ thống dv.hstd.hs.cap.tin.dung)
+105: chỉnh lại phần phiếu thẩm tra các món trong trường hợp có 4 món thì không xóa được món thứ 5 chổ tiền thì thiếu loại tiền tệ --> done
+104: lc có cần điều kiện tính dụng hay không xem lại hỏi như thế nào --> done
+110: Phần tính giá trị tài sản đảm bảo của LC chưa tính cho món này --> done
+107: trường hợp nhập trước món giải ngân trong ngày tiếp theo lúc qua ngày mới thực hiện thì lấy dư nợ bị sai --> đã sửa thành 
+115: phần tỉ giá lấy theo giá bán niêm yết của khách hàng từ bảng tỉ giá của chi nhánh -- > done
+130: 8192235 viet thang long an tỉ lệ tài sản đảm bảo bị sai khi là tổng giá trị tài sản có một phần dùng chung cho dài hạn nên phải trừ phần trung dài hạn ra để đảm bảo giá trị lỉ lệ còn lại cho trung hạn --> done
+131: Thực hiện bảo lãnh giải quyết cho trường hợp các món nhập của ngày cũ mà quản trị hôm nay mới duyệt thì phải tính hạn mức giải ngân trong ngày của ngày hôm nay --> done
+132: copy them bach hoa xanh vao khdn3 voi tk 31010002228278 --> ĐÃ CHÉP VÀO THƯ MỤC KINIH DOANH THẺ RỒI --> DONE
+125: thu nợ cho phép chọn hay nhập một lần nhiều kế ướt chỉ cần dấu tích vào từ lưới danh sách
+126: giải ngân: phần yêu cầu khách hàng phần lãi suất nên để câu text cho nhập không thể để lãi suất do theo quy định ngân hàng --> DONE
+127: giải ngân: Phần thời hạn cho phép nhập số lẻ thập phân ví dụ 5,5 tháng --> DONE
+128: giải ngân: cho phép quan hệ khách hàng in lại tờ trình đề xuất giải ngân khi đã đẩy duyệt quản trị tính dụng -- >DONE
+129: phần bảo lãnh phần phí của khách hàng nên để theo qui định của ngân hàng còn phần quan hệ khách hàng thì thể hiện là các câu lãi suất như hiện tại của phần khách hàng  ->Done
+136: thêm loại bảo lãnh có điều kiện hoặc không điều kiện để phân biệt loại bão lãnh --> done
+86: sửa lổi tính lại tính dụng sẽ tính lại giá trị hợp đồng hạn mức luôn giống như hàm onchange --> phần này chỉ nên thực hiện khi thực hiện một lần lúc nhấn nút tìm kiếm vì khi này nó lấy lại dữ liệu hệ thống nên lâu --> done
+123: hạn mức một phần không tính --> done
+120; Trường hợp giải ngân thu nợ (lndhist) trong lịch sử dữ liệu của ngày hôm trước mà không có dữ liệu thì lấy dữ liệu nhập của chương trình HCM ngày hôm trước cộng vào với lịch sử từ ngày n-2 để tính dữ liệu giải ngân thu nợ --> done
+32. 2 khế ướt 760199, 760551 không hiển thị thu nợ trên cif: 93018 của ngày 11/06
+35. kiểm tra lại trường hợp kh 96756 ngày 20/05/2020 tại sao giá trị đã sử dụng là 102 nhưng dư nợ vay chỉ có 99 như vậy số này bao gồm như thế nào?  -->done
+22. Phần LC ký quỹ: cho phép nhập cùng một đề xuất có thể có nhiều Nguồn vốn đảm bảo thanh toán L/C --> done
+39. Điều kiện tín dụng khi chỉnh sửa ở phần giải ngân thì tự động cập nhật cho lần tiếp theo --> done
+54: Bảo lãnh đến hạn có trường hợp cho phép nhập một câu text "Đến khi ngân hàng" --> done
+57: số dư sản phẩm chiết khấu: có phải mã sản phẩm là: NH1KHM1187?? cần xem lại mã sản phẩm này thuộc loại nào có phải chiết khấu hay không xem trong mpa sản phẩm cấp 6 để biết nội dung tên sản phẩm. AS: cifno: 1224684, 94224 --> đã loại bỏ -->done
+94: Thể hiện đơn vị đồng tiền trên biểu in đề xuất thu nơ. thực hiện loại thu tất toán hay thu nợ một phần vào Ghi chú --> đone
+97: giải ngân ngoại tệ sao in thiếu trường tiền và trị giá phần quan hệ khách hàng --> đone
+99: Thu nợ thêm cột tổng các giá trị thu nợ sau "Tăng trường lãi và thu lãi phạt quá hạn lãi" --> done
+103: thực hiện phần hợp đồng chia sẽ hạn mức cif: 94229 chia cho (5647737, 6750205); điện 2: 93115 chia (93196, 93112, 13690625)  ->đone
+114: phần bảo lãnh cũng phải tính tỉ lệ tài sản đảm bảo theo giá trị cộng thêm giá trị này --> done
+121: tên file tải về nên để tên cif và loai đề xuất có thể thêm lần hay thời gian (cif_loaidexuat_thoi_gian) --> done
+
+--------------------
+2. suy nghĩ thêm thông tin giá trị tối đa tại phiếu đề xuất: ví dụ trong tối đa: cho vay, bão lãnh tối đa: 600,000tr (được lấy từ giá trị tối đa tại hợp đồng của khách hàng).
+Trường hợp có nhiều cái tối đa thì thêm dấu cộng vào 
+13. cho phép người dùng có thể xem tài sản đảm bảo theo cif mà không cần phải tạo đề xuất giải ngân
+14. Kiểm tra lại chổ phân quyền hiện tại đang bị phứt tạp, chỉ nên chọn một cái quyền chổ qttd để user có thể chỉ thực hiện add quyền cho đơn giản
+23. Thực hiện tạo lập lịch thu phí bảo lãnh
+24. Phần thực hiện LC hỗn hợp thì thông tin nhập như thế nào nên và thể hiện như thế nào trên phiếu đề xuất
+25. thực hiện hàm on_change cho từng dòng nguồn thanh toán để tạo ra câu xuất ra cho từng loại nguồn thanh toán
+41. Giá trị tài sản đảm bảo ngày định giá lại không thể hiện đugns vì đã chạy trên croms, vi dụ id ts: 2671814 thể hiện không đúng ngày: 28/10/2020
+45. Tổng tài sàn Tổng TSĐB --> Tổng giá trị TSĐB quy đổi, Tỉ lệ tài sản cho 2 số thập phân
+47. thời hạn vay thì tự công theo ngày của đáo hạn của nhập thời hạn vay thể hiện trên phiếu phê duyệt hiện tại đang mặt định là 6 tháng
+48. cảnh báo khi có sự khác nhau thời vay khác nhau so với thời gian đáo hạn thực tế do trường hợp rơi vào ngày thứ 7 chủ nhật nên phải qua đến ngày thu 2 tiếp theo nên có thể thời khác so với đề xuất. nếu sảy ra thì xuất cảnh báo lổ FTP tại chổ thời hạn vay ở tờ đề xuất và thẩm tra
+53: Thực hiện bảo lãnh không có hợp đồng hạn mức thì thực hiện như thế nào? Thư KHDN3 có xảy ra trường hợp này
+59: cho phép nhập chỉnh tính những món bảo lãnh là hợp đồng hạn mức và món không phải hợp đồng hạn mức
+60: Số dư chiết khấu Tắc vân 1224684, Cơ phát: 94224 liên hệ Hào phòng 2
+64. Phần điều kiện tín dụng có phần nhập cho phép điều chỉnh dư nợ chạy theo điều kiện hiện tại ví dụ như nhập cif: 77158 (xem cái điệu kiện tín dụng dư nợ nó sẽ chạy theo hiện tại)
+65. Phần in ra file tài sản có thêm cột tổng phần trên bản giáy in thẩm tra hồ sở giải ngân 99646
+68: tỉ lệ tài sản đảm bảo sai: 99646
+73: Điều kiện tín dụng chưa thể hiện khong ghi chữ không
+83: Thêm phần thông tin giá trị đã sử dụng và giá trị còn lại theo bảng của hợp đồng hạn mức tín dụng
+81: thêm phần đề xuất tất toán bão lãnh 
+87: thêm phần tu chỉnh LC
+133: tu chỉnh bảo lãnh
+91: giải quyết bài toán bảng dlg_tfmast_month_nb đang hiển thị quá nhiều dữ liệu cần xem lại thế nào? chưa chia được theo từng quý file này được chạy từ dlg_tfmast_month lấy theo phân đoạn, sửa lỗi prefix lấy các giá trị kèm theo chưa động theo thời gian được, phải thực hiện chỉnh sửa lại code để lấy được prefix dữ liệu
+92: quản lý phần hạn mức ký quỹ --> phần này thực hiện theo một khoản ký quỹ riêng theo dõi tay bên ngoài để có thể tính vào hạn mức  của hợp đồng
+93: ngày giải ngân hiệu lực cho phép chỉnh sửa thành ngày tương lai và in ra phiếu đề xuất cũng theo ngày này chứ đừng lấy ngày datadate như hiện tại
+làm đến phần kiểm tra file loanmonth và chuẩn bị cập nhật cifno cho lndhist
+95: bão lãnh thường cuối giờ thì thì không nên sẽ có trường hợp không đẩy duyệt cần suy nghĩ lại cách thực hiện này
+98: cho phép đồng bộ dữ liệu từng thông số
+100: phần nhóm nợ lấy từ file phân loại nợ kéo CIC gần nhất
+106: ĐIỀU KIỆN TÍNH DỤNG PHẦN CHƯA THỰC HIỆN CHO HEIENR THI JTEXXT đang tiến hành
+108: thông tin quản trị tín dụng qhkh không được phép chỉnh sửa
+109: kiểm tra điều kiện tài sản đảm bảo theo sổ tiết kiệm hoặc bất động sản vượt quá một số giá trị phần trăm để kiểm tra điều kiện ràng giống như trường hợp giải ngân 90% thu nợ
+111: Thêm phần ký quỹ tính vào hạn mức
+113: Nghiêm cứu thực hiện thêm phần cho phép add phần hạn từ một file template word vào một file word vào một phần nào đó có trước
+115: Thực hiện thêm phần giải ngân có thể thêm là 10 món giải ngân
+116: Thêm phần thu nợ cho phòng QTTD chỉ có các phần của phòng quản trị không có thông tin quan hệ khách hàng
+117: Thu nợ USD chưa thể hiện đúng đồng tiền
+118: Thực hiện cảnh báo khi dữ liệu gốc chưa đủ khi lấy từ trung ương về
+119: Thực hiện thêm phần đồng bộ giá trị tk từ chương trình BDS với dữ liệu gốc, dựa theo số tiền với cif
+122: cam kết tín dụng có tính vào hạn mức 
+124: Điều kiện tín dụng đang copy lần cuối cùng qua không đúng. cần xem lại phần quản trị tín dụng nhập vào nó không ăn
+134: chan noi viet thang 8192235 the hien so no tai san trung dai han
+135: Thêm trường hợp bão lãnh ký quỹ 100% hạn mức lúc giá trị sẽ không tính vào hạn mức
+136: thu nợ có thêm trường hợp cột phí trả nợ trước hạn, thực hiện làm sao cho lúc có giá trị lúc không có giá trị thì ẩn cái cột đi
+137: thu tiền lãi USD bị làm tròn 2 số 0 nên số tiền thu bị lệch
+138: thực hiện giải ngân theo hợp đồng số dư, lc, bão lãnh phân biệt theo từng hợp đồng
+139: Thực hiện giải ngân công trình chưa lưu lại hợp lý, có lúc tạo 2 dòng, và cho phép xóa đi không biết tại vào chi được duyệt thì mới tạo ra dòng công trình lịch sử phải có check vào thì mới tạo vào lịch sửa
+140; Thực hiện phần 1 tài sản chia khoản cho 2 cif khác nhau theo phần trăm tỉ lệ
+141: MBNT thực hiện thêm phần menu chỉ hiển thị những món chờ duyệt của KHTC
+lam đến hàm tách tính các dư nợ, lc, bl, theo ngày -->đã làm tới phần lấy dư nợ một phần chưa đưa vào hàm trừ 1
+142: ct tài sản: nhap kho neu trung thiet bi thi cho ra mot danh sach các thiết bị trùng và tiến hành cập nhật lại thông tin cho những trường hợp trùng
+143: thêm phần văn bản sửa đổi bổ sung theo ngày dựa theo hợp đồng thêm vào câu thông báo hợp đồng số
+dang check phần tổng giải ngân thu nợ 546088 đang lệch so với số đang kiểm tra 4.113
+145: xem lại thấu chi phương thảo: 31010001900184 bị nhập lộn phòng nó là khoản tài khoản thông thường
+146: Xem lại chương trình ủy nhiệm chi của khách hàng doanh nghiệp
+147: Tài sản được tính dựa vào một cif chính và dựa theo thông tin của khế ướt nào đó cho trung dài hạn, khi chia sẽ hạn mức với khách hàng khác thì phải tính giá trị lại cho hợp lý, giá trị tài sản để đảm bảo sẽ được thay đổi khi dư nợ giảm thì phần shared cho khách hàng khác sẽ được tăng lên
+148: Thực hiện chương trình lãi suất thì phần danh sách lãi suất biểu lãi suất thể hiện giá trị của một template lấy từ ngày đến ngày sau đó sẽ nhập vào một lưới danh sách các cột thể hiện theo thứ tự 
+	. phần khách hàng thông thường: cách thức thực hiện như sau: nhập phần xếp hạn tín dụng được đưa vào phần nhập header, sau khi on change nếu đã tồn tại một cấp trước đã nhập rồi thì copy toàn bộ các mục của phần đó qua và đưa vào lưới để nhập giá trị từng kỳ hạn, còn nếu (mới nhập dòng đầu tiên trong bảng ls)thì phải tạo từng dòng với kỳ hạn từ, kỳ hạn đến nhập ls sau đó nhấn nút add vào để xác nhận sau khi add xong thì phải nhập giá trị từ cho phần kỳ hạn max danh sách đã có cộng 1 và phần đến cũng bằng giá trị này luôn
+	như vậy sẽ thiết kết một bảng lưu tạm xuống và một bảng lưu chính thức ở tab bên kia (chính thức) bảng tạm chỉ lưu lại giá trị xếp hạn hiện tại
+	còn bản chính thức sẽ lưu lại tất cả các dạng xếp hạn tín dụng
+	. Phần khách hàng thuộc đối tượng ưu tiên: thì sẽ định nghĩa theo công văn
+	. Phần biểu lãi suất sẽ được định nghĩa các thông tin từ ngày đến ngày, và theo từng đối tượng khách hàng sẽ định nghĩa mức lãi suất theo qui định
+	header:
+	- Tiền tệ, từ ngày, đến ngày, đối tượng (bao gồm nhiều đối tượng), loại lãi suất (thông thường, đối tượng ưu tiên, khách hàng mục tiêu), 	nhóm cho vay kỳ hạn, ngắn hạn, trung dài hạn, 
+	xếp hạn tín dụng (trường many to one)
+	(dv.dm.dtuong.vvon, dv_dm_dtuong_vvon, 
+	dv.dm.loai.lsuat dv_dm_loai_lsuat, 
+	dv.dm.nhom.cvay dv_dm_nhom_cvay)
+	detail nhập giá trị theo bản:
+	- từ tháng đến tháng, lãi suất cho vay	là giá trị có nhập theo công thức (một trường)và số (một trường). Phần trường theo công thức sẽ link đến một đối tượng đối tượng này có định nghĩa cách lấy lãi suất bao gồm các thông tin sau: (cơ sở, câu sql, para kèm theo, tên gọi, mã)
+	dv.ftp.lsuat.detail.ban dv_ftp_lsuat_detail_ban
+	detail generate:
+	- xếp hạn tín dụng, kỳ hạn, lãi suất số, lãi suất công thức
+	dv.ftp.lsuat.detail.gen dv_ftp_lsuat_detail_gen
+	
+149: phần tất toán bão lãnh: cho phần nhập phí: có thể là miển phí hoặc tính tiền 300 Ngàn ở phiếu in ra
+150: DIC xuất lần cuối chuyễn đổi nợ xấu
+151: thực hiện phần thanh lý tài sản POS
+ (đang code phần thanh lý tài sản chổ button done (chưa thực hiện cài đặt lại 2 đối tượng mới cần phải thực hiện đúng  tên trường và các hàm cần thiết cung như template file import excel))
+152: thực hiện lại phần giá  lấy lịch sử giao dịch
+153: thực hiện thêm phần hợp đồng hạn mức có một bảng thông tin tỷ lệ tài sản được sử dụng cho hợp đồng các món giải ngân
+	Từng món giải ngân là bao nhiêu, tại phần các đề xuất có thêm trường giá phần trăm tỷ lệ sử dụng tài sản để đảm bảo cho khoản giải ngân này là bao nhiêu?
+	như vậy để thực hiện được điều này thì cần một bản lưu lại số tài khoản và giá trị phần trăm tài sản được sử dụng để đảm bảo khoản giải ngân
+	cho các phân hệ luôn: bao gồm TD (file loanmonth), BL (file TFmasmotn), LC (file TFmasmotn))
+	như vậy làm sao biết được những giá trị quá khứ để làm giá trị đầu kỳ
+	Cần một file để lưu lại: số tài khoản, cifno, % sử dụng TSĐB, phân hệ: acctno, cifno, percent_tsdb, hstd_loai_vay_id
+154: tài khoản vay ngoại giá trị trọng số rũi ro, bình thường 0 nếu có thì nhập giá trị phần trăm rũi ro tính thêm vào hạn mức
+155: hồ sơ cần bổ sung được tạo theo món có xác nhận đầy đủ hồ sơ hay chưa?	có sự xác nhận của quản trị để thực hiện xác nhận
+156: phần thông tin bão lãnh có thêm hệ số chuyễn đổi bão lãnh (bình thường sẽ lấy thông tin từ công văn, còn nếu không thì sẽ lấy từ dữ liệu gốc)
+157: tài sản đảm bảo là ký quỹ thì không có trong file cfcold, để đủ điều kiện cho vay thì phải thêm vào danh sách tài sản này để xử ký thêm cho khách hàng này.
+158: lãi suất hiển thị 2 số thập phân
+159: ngày trình của tờ thẩm tra với chấp nhận thì hiển thị ngày thực hiện thực
+160: THỰC HIỆN TẠO THÊM MỘT DÒNG TỈ LỆ TƯƠNG ỨNG VỚI SỐ TÀI KHOẢN: GHI  TRONG HÀM CREATE, EDIT NẾU CÓ NHẬP  THÔNG TIN  TÀI KHOẢN THÌ PHẢI KIỂM TRA VÀ NHẬP MỚI VÀO BẢNG TỈ LỆ
+161: Thực hiện chỉnh sửa phần bảo công trình chưa copy trường trên công trình khi sửa tên, và chỉnh lại thêm qui trình copy giá trị cuối cùng tại những bước duyệt khác nhau chỉ cần đẩy duyệt là được
+162: Mục dích của phần quan hệ khách hàng chưa link được với trong bảng đề xuất
+163: cif: 2724935 trường lộc có 2 hợp đồng vay (Vân KHDN1)
+164: thực hiện phần hạn mức từng công trình: hạn mức giống như hợp đồng
+165: tìm cách thực hiện phần nhập tỉ giá tài thời điểm giao dịch --> done
+166: có một số trường hợp cam kết CK tín vào hạn mức một số không tín vào hạn mức và có tính giá trị tài sản
+167: một số khách hàng có giá trị thẻ tín dụng tín vào hạn mức
+	left join dv_hstd_tle_tsdb_tdung hs on hs.acctno = a.tmtref
+	and (hs.is_cktd_chm is null or hs.is_cktd_chm = False or (hs.is_cktd_chm = True and a.tmdltp = 'CK'))
+168. xem lại trường hợp tài sản mới hoàn toàn mà chưa có trên dữ liệu gốc, thì phải nhập như thế nào vào đề xuất
+169. Tỉ lệ tài sản đảm bão lãnh cột tmtxt4 có chữ VDK, vo dieu kien khong dieu kien (bl không có dk thì tỷ lệ là 1 ngược lại lấy theo quy hiệu lực của ngày hợp đồng để tín vào hạn mức tổng )
+170: MBS không biết tại sao nó lại lấy được giá trị mặt định của hợp đồng khách lên, cái này cẩn phải debug để kiểm tra mới biết được
+171: điều kiện lấy khách hàng rời đi là như thế nào?
+	- năm 2020: 11.800 khách hàng rời đi cách lấy ?
+	- năm 2020: hiện tại 5452: là khách hàng mở mới, trong khi có 4970 là active? phần còn lại thì bị như thế nào lấy danh sách này có phòng
+	- lấy tổng nền từ xưa giờ cho 2 trường hợp trên
+		107.000 nền
+		hiện tại có 56.000 có số dư --> vậy có khoản 40.000 kh rời đi --> tìm danh sách này
+	khách hàng rời đi: là không có bất kỳ số dư về HĐV, tính dư nợ
+	lấy thời điểm 31/12/2020 so với 31/12/2019
+172: thực hiện xóa đăng ký thiết bị từ odoo
+173: thực hiện xuất doanh số phát vay, thu nợ khách hàng 2020, 
+174: thực hiện phần sai lệch mpa dltho, tplv, nhap phòng thấu chi
+175: chỉnh sửa khi lấy lãi sẽ thực hiện hàm round(lai) để làm tròn
+176: thực hiện phần giá trị cảnh báo các khoản chưa nhập vào phân hệ
+177: Số điện thoại Trâm: 0988 080682, IBank, Meta One CIF: 11351831
+178: số hiện trên tất toán bảo lãnh thực hiện cho phép nhập và tìm kiếm bão lãnh
+179: trường hơp bão lãnh tất toán xong nhưng file ods vẫn còn lưu giá trị trên ods và có giá trị cho đến hết ngày thực hiện đóng tài khoản thường là 5 ngày ví dụ khoản 31036000513745 hết hạn ngày 19/03 nhưng đến ngày 24/03
+180: thực hiện upload file cif_tc để cập nhật phòng lên chương trình
+181: cách thức thực hiện phần chương trình dữ liệu sql server:
+	- thực hiện xóa dữ liệu một ngày tính từ ngày lớn hơn dữ liệu cần thiết ví dụ số lượng lưu tối đa 30 ngày thì xóa dữ liệu của ngày 31 đi
+	- thực hiện lưu dữ liệu vào bảng giá trị hiện hành (lưu ý là bảng này lưu số lượng ngày tối đa ứng với số ngày có thể lưu trên bảng nhưng bên cạnh đó có thể lưu một ngày bất kỳ từ trong quá khứ)
+	- thực hiện lưu một phần dữ liệu qua bảng phân đoạn theo tháng, quý, nữa năm, năm
+	- thực hiện chức năng copy dữ liệu một ngày bất kỳ qua bảng hiện hành
+182: Kiểm tra lại trường hợp bị double dòng dữ liệu khi import dữ liệu bị sai rồi tạo mới thêm một dòng nữa phần import ods thì sẽ bị sai nó không xóa được cái cũ
+183: khi chuwa co du lieu goc thi khong cho tao thu no
+184: hiện tại cif 1672202 có ngày đáo hạn danh nghĩa là ngày quá khứ mà tính vào luôn số dư dẫn đến việc đầy hạn mức chổ này cần hỏi lại Tâm để biết chính xác
+185: thực hiện map tài sản với cfcold:
+	- lấy cột Giá trị (CQĐ) giatri_qd = cột giatri ; trường hợp ccdcod (loại tài sản) = G00 , G05 thì lấy giá trị cột là Số tiền bảo lãnh (NT) file tài sản dữ liệu gốc lại lấy giá trị nguyên tệ nên cần xem lại lấy cột nào
+186: quy trình thực hiện file cfcold trước tiên từ dữ liệu gốc sẽ lấy từ file cfcold_all lấy xuống các id tài sản hiện tại --> sau đó sẽ tiến hành tìm trong bản tai_san_dam_bao_all nếu có id tài sản này thì sẽ tiến hành set giá trị print, ngay_dinh_gia, ngay_dinh_gia_next, ngay het hạn bảo hiểm, hệ số áp -> sau mỗi lần thì chương trình sẽ cập nhật lại từ giao diện lên bảng tai_san_dam_bao_all để lưu lại tỉ số áp với các ngày định giá và hết hạn bảo hiểm
+187: bão lãnh:
+	- Thêm phần thông tin địa chỉ dưới người thụ hưởng
+	- Mỗi dòng kế ướt có dòng field biện pháp đảm bảo cho nhập text vào
+	- ý kiến trình chưa add vào phần phiếu đề xuất
+	- Thêm phần nội dung phần ký kiến quan hệ khách hàng giống như của khách hàng
+188: Kiểm chuẩn:
+		phần làm cho chương trình vi sinh:
+		Thực hiện phần phân phối theo mẫu và nhóm đăng ký tại bảng mẩu chi tiết:
+		iwkc_dot_detail sau nếu một mẫu nào đó mà có phân phối cho nhiều nhóm khác nữa thì thực hiện nhập tên mẫu cũng giống như vậy rồi tiếp tục chọn các nhóm còn lại để phân phối (trong phần này khi chọn nhóm thì phải lưu ý là không được chọn nhóm đã được phân phối cho mẫu này rồi)
+		còn về phương pháp thực hiện thì hiển thị thống kê như thế nào
+		- còn bảng iwkc_dang_ky_tb_mau_header sẽ thực hiện lưu kết quả cho từng đơn vị đăng ký tương ứng.
+		- và các liên kết với bảng many to one hoặc onetomany để lưu kết quả của đơn vị
+			+ trường hợp gram thì tạo một trường one2many để đến đối tượng 3 trường combobox để lưu thông tin hình dạng, gram, cách sắp xếp
+			+ trường hợp câu hỏi trắc nghiệm: thì đã có trường many2one dot_detail_chtn để lưu thông tin trả kết quả
+			+ trường hợp afb thì cũng giống như câu hỏi trắc nghiệm có một trường để lưu kết quả 
+			+ trường hợp định danh: thì cũng có một trường one2many để lưu thông tin danh sách các vi khuẩn và kèm theo các nhóm phương pháp. 
+			+ tưng tự phần kháng sinh đồ thì cũng lưu một dòng thuộc tính liên kết với định danh kèm theo nhóm phương pháp tương ứng
+		mật khẩu csql:8060 là csql*admin
+189: Thực hiện phần bảo lãnh có vô điều kiện luôn luôn bằng giá trị là 1 khi tính trọng số rũi ro:
+	- chỉ những hợp đồng hạn mức được ký sau ngày 1/11/2020
+	- chi cho những khoản được phát hành sau ngày 1/11/2020 cả 2 điều kiện trên cùng thực hiện
+	
+/////////////////
+Chương Trình thanh toán hóa đơn
+1/ Thực hiện kiểm tra trùng hóa đơn cho trường hợp các trạng thái nhập khác chưa cần phải thanh toán ở các trạng thái xác nhận trước đó cũng phải kiểm tra luôn không cho nhập
+
+dang chinh cho phieu phe duyet \\10.130.9.101\hosotindung_bk, đang làm phần số tiền nguyên tệ 
+
+/////////////////
+Chương trình đề nghị thu nợ/
+1. Hiển thị dấu phẩy khi nhập số tiền
+2. Thu nợ không biết tại sao sáng thu 1 phần, chiều muốn thu tiếp thì mất luôn khế ướt. ví dụ tại giao dịch của cifno = 93603 kw: 759391
+3. thu tất toán nhưng vẫn thể hiện lãi bằng 0 hỏi bé Hằng DN1 trường hợp này là sao?
+4. Sort lại khế ướt có ngày đến hạn gần nhất hoặc quá hạn gần nhất --> done
+
+chương trình tính số but toán giao dịch viên:
+1. chia làm 2 cách tính chỉ tính những bút toán có kiểm soát viên thực hiện và bút toán vấn tin (INQ) chỉ tính những bút toán có ksv và bút toán vấn tin để làm cơ sở tính bút toán.
+2. thực hiện tính số bút toán theo giao dịch viên theo ksc. Sau đó tính các giá trị số bút toán quy chuẩn: bút toán quy chuẩn được tính là thời gian 5 phút, nếu  thời gian thực hiện cho từng bút toán 
+	
+
+hỏi cách hiển thị như thế nào mà hiện tại 2 báo cáo chi tiết và doanh số hiển thị khác nhau	
+P@ssw0rd
+
+
+
+
+ir_ui_view
+ir_ui_viewir_ui_viewir_ui_viewir_ui_view
+ir_ui_view
+ir_ui_viewir_ui_viewir_ui_viewir_ui_view
+			
+			ir_ui_view
+			
+			openpgpwd
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno = 1303846 ;
+	) AND ALLTRIM(lhafft)='P' ;
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2019.310.dbf ;
+WHERE (cifno = 1303846 ;
+	) AND ALLTRIM(lhafft)='P' ;
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhdorc)= 'D', 'GIAINGAN', 'THUNO') as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2020.310.dbf ;
+WHERE (cifno = 1303846 ;
+	) AND ALLTRIM(lhafft)='P'
+
+
+517195890
+
+http://10.130.2.14/bdstigia1.aspx?kieu=1
+
+31036000527564
+
+datadate, branch, userid, ejdate, ejseqno, jrnlseqno, funcid, subtrancode, prodtype, trantype, supidbds, supidhost, accno1, accno1_convert, accno2, accno2_convert, curraccno1, curraccno2, amt, curramt, cheqno, hoststatus, hostmsg, hostmsg_name, ecstring, ecflag, ibt, total, ejdesc, chgtrancode, chgtrandesc, menuid, glrefno, mnemonic, scenariono, cashdenoecstring, drvndamt, crvndamt, orgseqno, buccurr, paymentmode, charges, chargescurr, chrgcodecurr, cshdiarystr, trxupdtflag, prodtyperm, actttamtn, dramt2, corrbank1, benefbankcode, includescharges, chargepaidby, chrgs, netcharges, totalcharges, nettdramt, benefac, benefname, benefid, issiddate, idplace, benefadd1, benefadd2, remark5, currtype, ttbuyrate, ttsellrate, ttsellrate2, deptcode
+
+
+31010000001127
+
+
+select *
+from res_users
+
+RTD.TV.2012.WU247.msp
+
+89921
+89677
+
+19-135 QD xep loai chat luong cac tap the Ban TV Dang uy CS truc thuoc DUK DNTW nam 2020
+27 Ke hoach Boi duong, giao duc LLCT cho CB, DV nam 2021
+
+thị phương
+10.53.253.137:10039/wps/portal/Home
+
+31010002433133
+
+10.53.39.102:8080
+129298
+6717301
+
+file mansav.prg -> cfaddr
+file common --> all
+
+SELECT IFF((ALLTRIM(lhafft)='I','___THULAI',IIF((ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO')) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2021.310.dbf ;
+WHERE (cifno = 442693 ;
+	) AND (ALLTRIM(lhafft)='P' or (ALLTRIM(lhafft)='I' or (ALLTRIM(lhafft)='G')
+
+
+SELECT IFF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2021.310.dbf ;
+WHERE (cifno = 442693 ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or (ALLTRIM(lhafft)='G'))
+	
+de tai nghien cuu:
+1085
+1554
+
+don vi 10264 bvmyduc
+
+Pass giải nén: www.tienichmaytinh.net
+
+TITLE: Microsoft SQL Server Management Studio
+------------------------------
+
+Restore of database 'ngoaikiem_real' failed. (Microsoft.SqlServer.Management.RelationalEngineTasks)
+
+------------------------------
+ADDITIONAL INFORMATION:
+
+System.Data.SqlClient.SqlError: BACKUP LOG cannot be performed because there is no current database backup. (Microsoft.SqlServer.SmoExtended)
+
+For help, click: https://go.microsoft.com/fwlink?ProdName=Microsoft+SQL+Server&ProdVer=15.0.18092.0+((SSMS_Rel).190228-0027)&LinkId=20476
+
+------------------------------
+BUTTONS:
+
+OK
+------------------------------
+TITLE: Microsoft SQL Server Management Studio
+------------------------------
+
+A tail-log backup of the source database will be taken. View this setting on the Options page.
+
+------------------------------
+BUTTONS:
+
+OK
+------------------------------
+
+
+D:\01OANH\OANH\PGDNGT\PGDNGOGIATU\covid19
+
+04/06/2021
+
+
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI______', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2019.310.dbf ;
+WHERE (cifno = 549049;
+	) AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI______', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2020.310.dbf ;
+WHERE (cifno = 549049;
+	) AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)= 'I', 'THULAI______', 'THULAIQUAHAN') as THULAI, datadate, lhacct, lhefth, lhamt ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2020.310.dbf ;
+WHERE (cifno = 549049;
+	) AND (ALLTRIM(lhafft)='I' OR ALLTRIM(lhafft)='G')
+	
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2013.310.dbf ;
+WHERE (cifno in (8192235, 93893, 8079543, 95378, 442693, 4313185, 1963983, 549049, 5689911, 12088033, 8802713) ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2014.310.dbf ;
+WHERE (cifno in (8192235, 93893, 8079543, 95378, 442693, 4313185, 1963983, 549049, 5689911, 12088033, 8802713) ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2015.310.dbf ;
+WHERE (cifno in (8192235, 93893, 8079543, 95378, 442693, 4313185, 1963983, 549049, 5689911, 12088033, 8802713) ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2016.310.dbf ;
+WHERE (cifno in (12088033, 442693, 8192235) ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2017.310.dbf ;
+WHERE (cifno in (12088033, 442693, 8192235) ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2018.310.dbf ;
+WHERE (cifno in (12088033, 442693, 8192235) ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2019.310.dbf ;
+WHERE (cifno in (12088033, 442693, 8192235) ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2020.310.dbf ;
+WHERE (cifno in (12088033, 442693, 8192235) ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G');
+UNION ALL ;
+SELECT IIF(ALLTRIM(lhafft)='I','___THULAI',IIF(ALLTRIM(lhafft)='G','THULAI_QH', IIF(ALLTRIM(lhdorc)= 'D', '_GIAINGAN', '____THUNO'))) as LoaiVay, datadate, lhseqn, lhuser, lhacct, lhcur, lhamt, lhefth ;
+FROM \\10.130.9.15\e$\_E\ThanhTraChinhPhu2007_2009\lndhis_date_2021.310.dbf ;
+WHERE (cifno in (12088033, 442693, 8192235) ;
+	) AND (ALLTRIM(lhafft)='P' or ALLTRIM(lhafft)='I' or ALLTRIM(lhafft)='G')
+
+---------------------------
+Error
+---------------------------
+TEN HAM, DayDuLieu_CDMAST_DATE_SQLSERVER_2_16!!!
+---------------------------
+OK   
+---------------------------
+---------------------------
+Error
+---------------------------
+TEN HAM, DayDuLieu_CFCOLD_SQLSERVER_2_16!!!
+---------------------------
+OK   
+---------------------------
+---------------------------
+Error
+---------------------------
+TEN HAM, DayDuLieu_CFMAST_SQLSERVER_2_16!!!
+---------------------------
+OK   
+---------------------------
+cifno, acname, ma_sp madoka, ma_loai_tf masanfam, acctno_brn ref
+update a;
+set a.cifno = val(b.cifno), a.acname = b.acname, a.tmpdtp = left(b.madoka,2) , a.tmdltp = b.masanfam, a.nhomq12_13 =b.ref,;
+a.tmexpj = b.ddenhan, a.tmissj =b.dbatdau, a.tmbusj = b.dphathanh;
+from d:\_e\baolanh_tf\glcopydata_taitrothuongmai_m0311.dbf a,;
+d:\cauva\ods2021_2903_2903_tfmast.dbf b;
+where YEAR(a.datadate) = 2021 AND !'Chuyen doi ban te cuoi ngay'$trdesc AND  EMPTY(a.cifno) AND ALLTRIM(a.trsys)='TFCS' and ;
+!empty(b.acctno) and alltrim(a.acctno) = LEFT(ALLTRIM(b.acctno),LEN(ALLTRIM(b.acctno))-4) and !empty(a.acctno)
+CLOSE DATABASES
+
+update a;
+set a.nhom= b.nhom, a.userbds = b.userbds, a.tenp = b.phong;
+from \\10.130.9.50\D$\_E\BAOLANH_TF\glcopydata_taitrothuongmai_m0311.dbf a,;
+\\10.130.2.10\dulieutho$\DuLieuTho\data\common\DanhSachKhachHang_TD1_TD2_TD3_PHANNHOM_NEW.dbf b;
+where a.cifno = b.cif AND EMPTY(A.NHOM) AND !EMPTY(B.NHOM) AND !EMPTY(A.CIFNO) AND  ALLTRIM(a.trsys)='TFCS'
+brow  FOR YEAR(datadate) = 2021 AND !'Chuyen doi ban te cuoi ngay'$trdesc AND datadate>={^2021-03-22} and EMPTY(userbds)
+BROWSE FOR cifno =  9449731
+brow  FOR YEAR(datadate) = 2021 AND !'Chuyen doi ban te cuoi ngay'$trdesc AND datadate>={^2021-03-22} and EMPTY(userbds)
+
+update a;
+set a.nhom= b.nhom, a.userbds = b.userbds, a.tenp = b.phong;
+from \\10.130.9.50\D$\_E\BAOLANH_TF\glcopydata_taitrothuongmai_m0311.dbf a,;
+\\10.130.2.10\dulieutho$\DuLieuTho\data\common\DanhSachKhachHang_TD1_TD2_TD3_PHANNHOM_NEW.dbf b;
+where a.cifno = b.cif AND EMPTY(A.NHOM) AND !EMPTY(B.NHOM) AND !EMPTY(A.CIFNO) AND  ALLTRIM(a.trsys)='TFCS'
+brow  FOR YEAR(datadate) = 2021 AND !'Chuyen doi ban te cuoi ngay'$trdesc AND datadate>={^2021-03-22} and EMPTY(userbds)
+BROWSE FOR cifno =  9449731
+brow  FOR YEAR(datadate) = 2021 AND !'Chuyen doi ban te cuoi ngay'$trdesc AND datadate>={^2021-03-22} and EMPTY(userbds)
+
+brow  FOR YEAR(datadate) = 2021 AND !'Chuyen doi ban te cuoi ngay'$trdesc AND datadate>={^2021-03-22} and EMPTY(userbds)
+CLOSE DATABASES
+USE d:\_e\baolanh_tf\glcopydata_taitrothuongmai_m0311.dbf
+brow  FOR YEAR(datadate) = 2021 AND !'Chuyen doi ban te cuoi ngay'$trdesc AND  EMPTY(cifno) AND ALLTRIM(trsys)='TFCS'
+REPLACE ALL acctno WITH SUBSTR(ALLTRIM(trdesc),AT("-",ALLTRIM(trdesc))+1, LEN(ALLTRIM(trdesc))-1)  FOR YEAR(datadate) = 2021 AND !'Chuyen doi ban te cuoi ngay'$trdesc AND EMPTY(acctno ) AND EMPTY(cifno) AND ALLTRIM(trsys)='TFCS'
+REPLACE ALL acctno WITH SUBSTR(ALLTRIM(trdesc),AT("-",ALLTRIM(trdesc))+1, LEN(ALLTRIM(trdesc))-1)  FOR YEAR(datadate) = 2021 AND !'Chuyen doi ban te cuoi ngay'$trdesc AND EMPTY(acctno ) AND EMPTY(cifno) AND ALLTRIM(trsys)='TFCS'
+
+MC21B00148/310   tim trong file ods doka GL   
+
+18/06/2021
+
+http://10.53.6.162:9600/bi/v1/disp
+09/07/2021
+
+31010000849169
+31010000849169
+http://www.xemtivimienphi.net/xem-kenh-vtvcab19-truc-tuyen-truc-tiep.html
+687s5d
+7568
+C4u@1803
+
+1429407	CTY CP XD SO 1 --> phong 1
+
+thực hiện nhập công ty cung cấp mẫu hóa chất cho chươn gtrinhf định nhóm máu
+05/11/2021
+
+update dlg_tfmast_month_nb set tmpdtp = 'LC', tmbosa = tmbosa_cn where (tmtenc = 'BRBR' ) AND datadate = 'dinhdang_date' ;
+update dlg_tfmast_month_nb set tmpdtp = 'LC', tmbosa = tmbosa_cn where (tmtenc = 'BRUP' ) AND datadate = 'dinhdang_date' ;
+http://10.53.7.148:9081/examinee/index.htm
+
+1. chương trình xác doanh số lương của khách hàng đi ngoài hệ thống để kéo khách hàng về
+File lương của bà của kiều
+File trung gian có số tổng của từng công ty
+
+10.53.7.148:9081/examinee/index.htm
+
+chương trình tài sản:
+1. cho phép cập nhập số thẻ từ file import excel
+2. Cho phép phòng điều chuyển mới được xác nhận nhận tài sản khí điều chuyển tài sản
+
+kiểm chuẩn:
+trường hợp không xác định giá trị ấn định so sánh hay giá trị không xác nhận thì có lập biểu đồ shewhart hay nồng độ hay không?
+
+3729888A54
+iware@3Com0620
+
+re	Reactive		
+in	Inconclusive		
+no	Non-Reactive
+
+Thực hiện phần kiểm chuẩn cho chương trình Huyết thanh học Viêm gan BC
+- Về template thì thực hiện cứ mỗi page thì thể hiện tổng 2 nội dung định tính và định lượng tùy theo trường hợp mà giá trị xử lý sẽ cho kết quả định tính hay định lượng hoặc cho cả 2 thể hiện trên trang này
+- Phần nhập thông tin định tính thì lấy giá trị kết luận của tại thông số giá trị này sẽ đi với mỗi thông số và được lưu tại kết quả kết luận : thong_so_ket_luan_id
+- còn phần xử lý kết quả:
+	+ phần xử lý cho định tính thì vào tab Kết quả xử lý - bảng: iwkc_xl_mau_ket_qua
+	+ Phần xử lý định lượng thì vào tab KQ cấp xử lý - bảng: iwkc_xl_mau_ket_qua_thong_so_mode
+1. lỗi kiểm tra đã chưa nhập định tính mà chỉ nhập mỗi định lượng chương trinnf PCR 
+[30/05/2022 15:59:07] Vo Cau: rule của em là thế nào ta
+[30/05/2022 15:59:16] Vo Cau: vậy nếu có tham gia định tính
+[30/05/2022 15:59:23] Vo Cau: thì phải bắt buot nhập
+[30/05/2022 15:59:31] Vo Cau: nhập định tính
+[30/05/2022 15:59:43] Vo Cau: còn định lượng nhập cugnx được hay không nhập cũng được hen
+[30/05/2022 16:00:12] Quỳnh Chi: dạ định lượng bắt buộc nhập đối với trường hợp kq định tính là dương tính
+[30/05/2022 16:00:34] Vo Cau: ồ
+[30/05/2022 16:00:46] Quỳnh Chi: còn đó giờ dưới ngưỡng phát hiện thì anh có để cho ngta ko nhập kq đc rồi hay sao á
+[30/05/2022 16:01:00] Quỳnh Chi: do nhiều đơn vị hỏi em sao dưới ngưỡng phát hiện ko nhập đc định lượng
+- Phần này đồng bộ đăng ký đơn vị mới của chương trình BC mã đơn vị 3312 tại sao lại không có trong đăng ký của BC kiểm  tra lại chổ này tại sao tại sao lâu lâu lại có mấy cái lỗi này chán vậy vậy đừng có mắt mấy cái lỗi này nữa huhuuhuhuhuhuhu
+- thực hiện đồng bộ thu phí ở admin luôn không phải nhấn nút nữa,--> vãi cả ghi chương trình
+- 	à mà PCR vẫn còn 1 lỗi mà từ năm ngoái tới giờ em phải sửa tay
+	là nếu đơn vị nào sử dụng 2 máy thì biểu đồ nó lại bị lỗi
+	2 report của 2 máy sẽ có hình tam giác thể hiện kết quả y chang nhau
+	vd: nếu máy 1 là 2.28, máy 2 là 2.30 thì cả 2 report sẽ có biểu đồ đều chỉ ở điểm 2.18 luôn
+	em sửa tay xong up lên lại đó giờ
+	à mà PCR vẫn còn 1 lỗi mà từ năm ngoái tới giờ em phải sửa tay
+	là nếu đơn vị nào sử dụng 2 máy thì biểu đồ nó lại bị lỗi
+	2 report của 2 máy sẽ có hình tam giác thể hiện kết quả y chang nhau
+	vd: nếu máy 1 là 2.28, máy 2 là 2.30 thì cả 2 report sẽ có biểu đồ đều chỉ ở điểm 2.18 luôn
+	em sửa tay xong up lên lại đó giờ
+	dạ hiện tại có 10061 là 2 máy
+	với 50879
+	mà sáng nay em sửa biểu đồ của HBV xong upload bản em sửa lên rồi anh
+	còn HCV thì 10061 chỉ chạy 1 máy, còn 50879 đang sai á
+	chắc mai em sửa
+
+SYSTEM32	
+CxUIUSvc64.exe
+may chi huong cai may
+10.130.4.140
+sqlncl.1
+
+limk optimis
+http://10.53.6.9:81/Optimist8/
+http://10.53.6.9:81/Optimist8/Home
+
+
+9696510
+http://hddt.bidv.com.vn/CustomerSumInv/Create/
+http://hddt.bidv.com.vn/CustomerSumInv/Create/
+
+
+
+(LEFT([Tài khoản GL giao dịch],4) IN ('2806', '2807', '2808', '2809'))
+(LEFT([Tài khoản GL giao dịch],2) IN ('20', '21', '22', '23', '24', '25', '26', '27', '29') or LEFT([Tài khoản GL giao dịch],3) IN ('281', '282', '283', '284', '285', '286', '287', '288', '289') or LEFT([Tài khoản GL giao dịch],4) IN ('2800', '2801', '2802', '2803', '2804', '2805'))
+
+abs([Giá trị giao dịch nguyên tệ]) > 100000
+abs([Giá trị giao dịch nguyên tệ]) <= 100000
+
+dientoan
+
+http://10.53.253.137:10039/wps/portal
+http://10.53.253.90:10039/wps/portal 
+
+server mail\mail_thread
+10.53.7.117
+
+Chỉ dẫn xác nhận của LC
+
+
+quy trình thực hiện phần báo cáo thương bình xã hội
+1. Tại bộ phận tiếp nhận sẽ check vào mục giấy giới thiệu thương binh xã hội và không check vào thu phí
+   bp Tiếp nhận --> Yêu cầu thăm khám --> Tạo mới --> chọn benejnh .. nhập t hông tin rồi sẽ có thông tin xuất hóa đơn --> check vào giấy giới thiệu thương binh xã hội
+   vi dụ: ma đăng nhập: phamcongtuoc
+3. Hằng ngày bộ phần kế toán sẽ vào thống kê và tổng kết số tiền để thực hiện thanh thống kê tổng kết 
+   ví dụ mã đăng nhập: hongthao
+   có mục thống kê hằng ngày để biết chi tiết số tiền và danh sách khách hàng ngày hôm đó
+4. báo sĩ sẽ thực hiện khám bổ sung phần chỉ định khám lâm sàn
+   hoangphuong
+   
+4. cuối mỗi tháng nhập từ ngày đến ngày để lấy thông tin các khách hàng trong tháng có giấy giới thiệu để tổng kết số tiền xuất thuong xh
+
+
+=SUMIF('\\10.130.2.15\o$\PUBHCM\ShareData\QTTD\[Kiem soat GN-TN 2022.xlsx]05.10.22'!$B:$B,C11,'\\10.130.2.15\o$\PUBHCM\ShareData\QTTD\[Kiem soat GN-TN 2022.xlsx]05.10.22'!$J:$J)
+145624
+153694
+LGTTKH_NEW
+
+
+002_phieu_xn_ld_th_xh.docx
+
+DH2KMO0239
+TH2KMO0239
+
+kiểm chuẩn thực hiện đến phần xl tự động định lượng xử lý riêng cho các chương trình định lượng bên ngoại kiểm để không bị đụng với chương trình mới vg_bc chỉ có phương pháp
+
+1000
+
+cƯƠNG CHẾ THUẾ	
+1 - THÊM SỐ DƯ TÀI KHOẢN LÚC VẤN TIN RA --> done
+2 - làm cho trường hợp yêu cầu cung cấp nhiều số tài khoản mỗi dòng ra thông tin chi nhánh --> done
+3 - hiển thị ngày công đên lên đầu ngày dữ liệu hiện xuống thông tin khác--  -> done
+4 - in ra phiếu thì không cần điênn ngày mà để điền tay --> done
+5 - cho phép qlrr tự xử lý rồi in báo cáo --> done
+6 - thêm màng hình lọc các khoản còn hết hạn xử lý --> done
+7 - thêm cột hết hạn xử lý màng hình tree --> done
+
+-->
+Thực hiện phần chương trình lãi lỗ FTP cho phần lỗ hiện tại không thể hiện đúng bị rơi vô trường hợp cảnh báo nim <0.75
+
+
+LƯU Ý:
+EMAIL MÌNH PHẢI TỰ CHUYỂN THÀNH CHỬ THƯỜNG
+
+ _add_days([Ngày giao dịch], 7) >= current_date
+ 
+Quy mô Dư nợ dự kiến  Chi nhánh đến ngày 05/12/2022 đạt 23,336 tỷ đồng, dư nợ giảm ròng 52 tỷ so với ngày 04/12/2022						
+						
+						
+
+_update_reserved_quantity
+
+550111001
+
+
+Đề tài:
+1. Đề tài dư nợ cuối ngày
+2. Đề tài ODS
+3. Đề tài công văn cưỡng chế thuế
+	- Thêm ngày văn bản cho Trân nhập
+	- 
+4. 
+
+
+, VÀ VIỆC KÉO THẢ  ĐỂ LẤY DỮ LIỆU THƯỜNG XUYÊN
+71048 khi xóa thiets bị đăng ký bị báo lỗi: huyethoc / hhcsql2021
+xóa thiết bị không cần thiết. cho phép xóa nhiều
+- Vi sinh tại sao nhóm đăng ký lại không ăn dược vào cho chu kỳ mới vậy hixhixx
+
+
+
+thực hiện việc xác nhận khai báo khi qua bên cũ thì phải tìm thêm thông số nếu đã tồn tại rồi thì thực hiện cập nhật nếu chưa thì 
+
+http://localhost:8011
+csql*admin
+
+https://doo-staging.auracircle.vn/web/login#menu_id=440&cids=1&action=654&model=mrp.production&view_type=list
+https://doo.auracircle.vn/web/login#menu_id=383&cids=1&action=371&active_id=172&model=stock.move.line&view_type=list
+https://doo.auracircle.vn/web/login#menu_id=4&cids=1&action=90&model=res.config.settings&view_type=form
+
+
+Đang xử lý, không biết lỗi gì mà không cho remote
+
+Đang xử lý CN Máy trạm không bị lỗi gì mà cứ báo lỗi hoài không xử lý nổi
+Đang xử lý Đã cài endpoint và vẫn cứ báo lỗi
+Đang xử lý Máy mới cài đầy đủ mà vẫn báo lỗi
+
+
+1-1. CN.Máy trạm tuân thủ cài đặt NAC Agent 
+Máy trạm đã cài đặt NAC Agent 
+None 
+03/07, 08:36:47 
+
+ 
+1-2. CN.Máy trạm tuân thủ tham gia Domain 
+Máy trạm đã tham gia Domain 
+None 
+03/07, 08:36:47 
+
+ 
+1-3. CN.Máy trạm tuân thủ cài đặt, sử dụng Antivirus 
+Máy trạm tuân thủ cài đặt, sử dụng Antivirus 
+None 
+03/08, 10:36:54 
+
+ 
+1-4. CN.Máy trạm tuân thủ cập nhật bản vá Windows 
+Máy trạm không còn được hỗ trợ cập nhật bản vá 
+None 
+03/13, 07:33:59 
+
+ 
+1-5. CN.Máy trạm tuân thủ chỉ sử dụng 1 card mạng 
+Máy trạm tuân thủ chỉ sử dụng 1 card mạng 
+None 
+03/07, 08:36:47 
+
+ 
+1-6. CN.Máy trạm tuân thủ đăng nhập bằng tài khoản Domain 
+Máy trạm tuân thủ đăng nhập bằng tài khoản Domain 
+None 
+03/07, 08:36:4
+
+Bảo hiểm hưu trí trự nguyện
+Theemn phần Tổng thu nhập chịu thuế bằng tổng thu nhập - tông các khoản không chịu thuế
+
+File tổng hợp đồng tín dụng không sẽ có thông tin liên kết tài sản với số facility
+
+dot_detail_id
+
+1: Về chương trình tổng phân tích nước tiểu: 
+	Đang bị là do thời điểm đồng bộ chuyển qua đăng ký mới bị trùng thêm đăng ký thiết bị do việc sai xót giữa đăng ký chương trình hệ thống cũ với chương trình thuộc hệ thống mới
+	--> giải pháp là rà soát lại toàn bộ các đăng ký bị trùng sau đó hệ thống tự xóa các kết quả trùng này
+2. Các chương trình đang bị lỗi khi đơn vị thay đổi thiết bị, phương pháp, đơn vị đo:
+   Phần xác nhận thay đổi khai báo chưa có phần cập nhật đúng vào đợt đang triển khai, do việc chuyễn qua hệ thống mới bị sai phần này --> Đang thực hiện rà soát lại toàn bộ code phần xác nhận thay đổi khai báo sau đó chỉnh sửa lại cho đúng với khai báo tương ứng với kết quả của đợt muốn thay đổi khai báo
+3. Phần nhập kết quả hay bị lỗi là do hệ thống cũ sẽ bị quá tải khi phần admin thực hiện một chức năng chạy tốn nhiều tài nguyên của máy tính dẫn đến các chức năng khác ảnh hưởng 
+    --> Phần này iware sẽ nghiên cứu chuyễn phần nhập kết quả qua hệ thống mới để tránh tình trạng nhập kết quả khi hệ thống xử lý bên cũ bị quá tải
+	
+	
+	
+	map_don_vi_do
+	
+	
+	006_LAY_AMRM_HANG_THANG_DE_AP_PHONG
+
+	31010002789641
+
+
+_add_days([Ngày dữ liệu], 3) = current_date
+_add_days(to_date(substring([Ngày dữ liệu],7,4) + '-'  + substring([Ngày dữ liệu],4,2) + '-' + substring([Ngày dữ liệu],1,2), 'YYYY-MM-DD'), 3) = current_date
+
+
+JKIGHhhh
+
+Kính gửi anh chị
+Do có một số thay đổi về cách thức đào tạo COREBAKING PROFILE mới:
+Phòng KHTC trân trọng thông báo anh chị lịch đào tạo sẽ được thay đổi như sau:
+- Phân hệ CIF: sẽ được PHÒNG DVKH quay lại một clip tổng quan ngắn gọn, sẽ được cập nhật vào đường dẫn: \\10.130.9.115\core_banking\DAO_TAO_TAI_CN và Group Viper PILOT CN. Clip hướng dẫn sẽ bắt đầu tải lên từ ngày 14/06/2023 anh chị các phòng có liên quan (theo tờ trình ngày Kế hoạch đào tạo triển khai core 06/06 tại Chi Nhánh) thực hiện tham khảo và tự đào tạo trong 2 ngày: 14/06 và 15/06. Đến ngày 16/06 vào lúc 18h:00 tại hội trường lầu 3 sẽ giải đáp toàn bộ thắc mắc về phân hệ CIF cho các anh chị.
+- Vào lúc 18h:00 Ngày 14/06/2026 tại phòng GDKH sẽ đạo tạo kèm (theo thực hành trên máy tính) về các phân hệ TELLER, Tiền gửi. Kính đề nghị anh chị các phòng: Phòng GDKH, Nhóm GDKH các PGD, Phòng DVKQ nghiêm túc tham gia đào tạo.
+(Lưu ý Các phòng không thuộc đối tượng bắt buột vẫn có thể tham gia nếu muốn)
+Kính đề nghị anh chị Lãnh đạo phòng Thông báo đến các cán bộ trong phòng để kịp thời tham gia các khóa đào tạo.
+(Do kế hoạch đào tạo thay đổi nên Lịch đào tạo sẽ thông báo đến các anh chị trước một ngày.)
+Trân trọng
+
+select *
+from dv_vp_gdnghi_header
+where id = 24656
+
+U/ml
+
+
+
+
+9,892,838
+
+THUE VOO PHAAN 
+DANH SÁCH HÓA ĐƠN để thực hiện truy vấn chi tiết bảng kê
+CHI HIEN:
+133428
+@htll456
+
+
+chương trình hóa đơn:
+1. Thiếu báo cáo liệt kê chi tiết các bảng kê hóa đơn, liệt kê bản kê này phải có thêm thông tin của mã số hóa đơn nào.
+2.
+
+
+TPTV
+
+KC thue GTGT dau vao khau tru toan bo
+
+30.63
+
+
+22,845,294.00
+
+
+about:blankabout:blankabout:blank
+
+pmh-common.apps.ttptnhs.ldapudtest.com
+
+
+
+3890
+so dien thoai
+=VLOOKUP(C2,[CIF_PRF_01_02_03_04_310.xlsx]CIF_PRF_01_310!$E:$AP,20,0)
+email 
+=VLOOKUP(C2,[CIF_PRF_01_02_03_04_310.xlsx]CIF_PRF_01_310!$E:$AP,26,0)
+so fax
+=VLOOKUP(C2,[CIF_PRF_01_02_03_04_310.xlsx]CIF_PRF_01_310!$E:$AP,29,0)
+=VLOOKUP(C2,[CIF_PRF_01_02_03_04_310.xlsx]CIF_PRF_01_310!$E:$AP,29,0)
+=VLOOKUP(C2,[CIF_PRF_01_02_03_04_310.xlsx]CIF_PRF_01_310!$E:$AP,29,0)
+=VLOOKUP(C2,[CIF_PRF_01_02_03_04_310.xlsx]CIF_PRF_01_310!$E:$AP,33,0)
+
+
+=IF(S2="","",SEARCH(SUBSTITUTE(S2,"'",""),I:I))
+=IF(I2=””,0,LEN(I2)-LEN(SUBSTITUTE(I2,"/",""))+1)
+Giữ ALT + F11 phím để mở Cửa sổ Microsoft Visual Basic cho ứng dụng.
+Sau đó nhấn vào Chèn > Mô-đunvà dán macro sau vào Cửa sổ mô-đun.
+
+Function LastpositionOfChar(strVal As String, strChar As String) As Long
+LastpositionOfChar = InStrRev(strVal, strChar)
+End Function
+=lastpositionofchar(A2, "-")
+=LEFT(I2,lastpositionofchar(I2, "/")-1)
+=IF(AC2="", "",LEFT(AC2,lastpositionofchar(AC2, "/")-1))
+CAN RA SOAT
+KO SAI
+
+=RIGTH(D2,LEN(D2)- lastpositionofchar(D2, " "))
+
+=IF(I2="", "",RIGHT(I2,LEN(I2)-lastpositionofchar(I2, "/")))
+
+C:\Users\huongtt2\AppData\Local\Microsoft\Outlook
+
+https://10.53.114.21:9444/ProcessPortal/login.jsp
+
+
+các vấn đề cần giải quyết thanh toán đường truyền evn hcm
+- Đầu mối thanh toán chi phí là evn hay bidv
+- hợp đồng đường truyền vieetjtel 
+- biên bản bàn giao đường truyền với TTCN
+
+
+tài khoản 550305003 chuyên về đường truyền
+
+=IF(g3="",0,LEN(g3)-LEN(SUBSTITUTE(g3,"/",""))+1)
+=IF(q3="",0,LEN(q3)-LEN(SUBSTITUTE(q3,"/",""))+1)
+
+CTY CP INNO DESIGN	1	'0902810281	1	0
+
+830810	LA THI HOA
+
+
+
+=IF(J3="",0,LEN(J3)-LEN(SUBSTITUTE(J3,"/",""))+1)
+
+=IF(r3="",0,LEN(R3)-LEN(SUBSTITUTE(R3,"/",""))+1)
+
+công văn 13534 chương trình chứng từ sao kê menu 200
+
+
+ods_loanmonth_cur:
+Đổi trường từ float sang char:
+		'type_phi_tcham':fields.char('Loại phí trả chậm', size=50,),
+
+
+
+(?pLoaiGT?  = 1 and abs([Số tiền giao dịch]) >= ?pSoTien?) or
+(?pLoaiGT? = 2 and abs([Số tiền giao dịch]) <= ?pSoTien?)
+
+
+date([Presentation].[RPT_PST_ENTR_PRFL].[Ngày dữ liệu]) <= date(?pTo_Date?)
+date([Presentation].[RPT_PST_ENTR_PRFL].[Ngày dữ liệu]) >= date(?pFr_Date?)
+
+	chuong_trinh_chu_ky_id = fields.Many2one('iwkc.chuong.trinh.chu.ky',string='Chương trình chu kỳ',translate=False,)
+	don_vi_id = fields.Many2one('iwkc.don.vi',string='Đơn vị',translate=False, required = True)
+	ngay_dang_ky = fields.Date('Ngày ĐK', translate=False, required = True)
+	b_tinh_trang_dong_phi = fields.Integer('Tình trạng đóng phí', translate=False,)
+	b_tinh_trang_ho_so = fields.Integer('Tình trạng hồ sơ', translate=False,)
+	nhom_don_vi_id = fields.Many2one('iwkc.nhom.don.vi',string='Nhóm đơn vị',translate=False,)
+	b_pxn_tham_chieu = fields.Boolean('P.XNghiệm TChiếu', translate=False,)
+	ngay_dong_phi = fields.Date('Ngày đóng phí', translate=False,)
+	b_tinh_trang_dong_phi_mau_ngoai_kiem = fields.Boolean('TT Đóng phí ngoại kiểm', translate=False,)
+	b_tinh_trang_gia_han = fields.Integer('Tình trạng gia hạn', translate=False,)
+	ngay_gia_han = fields.Date('Ngày gia hạn', translate=False,)
+	note_gia_han = fields.Char('Ghi chú gia hạn',translate=False, size=250,)
+	dang_ky_tb_header_id = fields.One2many('iwkc.dang.ky.tb.header', 'dang_ky_id', string=_('Chi tiết các thiết bị'),)
+	dang_ky_tb_header_draft_id = fields.One2many('iwkc.dang.ky.tb.header.draft', 'dang_ky_id', string=_('Chi tiết các thiết bị nháp'),)
+	has_thiet_bi = fields.Boolean('Có đăng ký thiết bị',translate=False, help="Dùng để lưu lại trạng thái có thiết bị hay không rồi chuyễn qua trực tiếp đăng ký chi tiết")
+	madangki_old = fields.Integer('Mã ĐK old', translate=False,)
+	code_don_vi = fields.Char('Mã đơn vị',translate=False, size=250, )  
+	thiet_bi_vs_id = fields.Many2many('iwkc.thiet.bi.vs', 'iwkc_dang_ky_thiet_bi_vs', 'dang_ky_id', 'thiet_bi_vs_id',  string='Thiết bị vsinh', copy=True, translate=True,)
+	moi_truong_id = fields.Many2many('iwkc.moi.truong', 'iwkc_dang_ky_moi_truong', 'dang_ky_id', 'moi_truong_id',  string='Môi trường', copy=True, translate=True,)
+	dang_ky_nhom_pphap_ddanh_id = fields.One2many('iwkc.dang.ky.nhom.pphap.ddanh', 'dang_ky_id', string='Nhóm Phương pháp Định danh', copy=True, translate=True,)
+	dang_ky_nhom_pphap_ksd_id = fields.One2many('iwkc.dang.ky.nhom.pphap.ksd', 'dang_ky_id', string='Nhóm Phương pháp KSĐ', copy=True, translate=True,)
+	dang_ky_nguon_tlieu_id = fields.One2many('iwkc.dang.ky.nguon.tlieu', 'dang_ky_id', string=_('Nguồn tài liệu'),)
+	dang_ky_tt_khac_id = fields.Many2one('iwkc.dang.ky.tt.khac',string='Thông tin đăng ký khác',translate=False, required = False)
+	nam_trien_khai = fields.Integer(related='chuong_trinh_chu_ky_id.nam_trien_khai', store = True, readonly=True, copy=False, string= 'Năm triển khai')  
+	chuong_trinh_name = fields.Char(related='chuong_trinh_chu_ky_id.chuong_trinh_id.name', store = True, readonly=True, copy=False, string= 'Chương trình')  
+	chuong_trinh_chu_ky_code = fields.Char(related='chuong_trinh_chu_ky_id.code', store = False, readonly=True, copy=False, string= 'Mã chương trình')  
+	state = fields.Selection([('draft', 'Chờ xác nhận'), ('done', 'Xác nhận'), ], 'Trạng thái', translate=False,)
+
+
+dict: {'chuong_trinh_chu_ky_id': 580, 'don_vi_id': 792, 'ngay_dang_ky': '2023-10-21', 'b_tinh_trang_dong_phi': 0, 
+ 'b_tinh_trang_ho_so': 0, 'b_pxn_tham_chieu': False, 'state': 'done', 'has_thiet_bi': True}
+ 
+ 
+ CIF: CHI NHÁNH 310 ĐẦU MỐI, CHI NHÁNH ĐỒNG NAI QUẢN LÝ: 378281
+ dv.xncd.all.data
+ 
+ 
+ update dv_xncd_all_data set mst = right(mst,-1) where left(mst,1)  = ''''
+ 280701005
+ Hồ sơ cầu va hộ chiếu
+ 
+ Số hồ sơ 	G01.108.000.000-231122-00127
+Tài khoản 	052081007866
+
+\\10.130.9.112\pnvon\ShareData_may_Hangnk\21. GiamSatNHNN_2023\Phong_KHTC_Tap_Hop
+
+ket noi mssql from posgrest
+https://nicholaide.github.io/postgresql/2017/12/20/foreign-data-wrapper.html
+
+
+ngôn ngữ perl
+https://www.postgresql.org/docs/12/plperl.html
